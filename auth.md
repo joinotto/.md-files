@@ -1,4 +1,4 @@
-# Auth
+# Auth.md
 
 joinotto.com does not currently expose a public API requiring
 agent authentication or registration.
