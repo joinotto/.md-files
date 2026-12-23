@@ -1,8 +1,29 @@
-Title: ¿Cuándo se envían los formularios W-2? Lo que los creadores necesitan saber
+# ¿Cuándo salen los W-2? Una guía para creadores sobre el trámite de la temporada de impuestos
 
-URL Source: https://joinotto.com/es/blog/when-do-w-2-come-out
+Publicado
 
-Markdown Content:
+16 de marzo de 2026
+
+Impuestos
+
+Escrito por [Rakhi](https://joinotto.com/es/author/rakhi?utm_source=es-blog-when-do-w-2-come-out&utm_medium=page_link&utm_campaign=interlinking&utm_content=rakhi) • Actualizado 16 de marzo de 2026
+
+Resumen
+
+Descubra cuándo se envían los formularios W-2, qué hacer si falta el suyo y cómo organizarse para los impuestos. | Otto. La temporada de impuestos tiene...
+
+Verifica la normativa fiscal
+
+Los umbrales fiscales, las fechas de presentación, las reglas de deducción y la orientación del IRS pueden cambiar con el tiempo. Antes de actuar según la información de "¿Cuándo salen los W-2? Una guía para creadores sobre el trámite de la temporada de impuestos", confirma la fuente oficial o la documentación más reciente del proveedor. Fue publicado el 16 de marzo de 2026. En particular, revisa cualquier consejo relacionado con la temporada de impuestos tiene una forma de sorprenderte. en un momento estás cerrando acuerdos de marca y publicando contenido, y al siguiente estás mirando tu.
+
+#### 📌 Puntos clave
+
+* ¿Cuándo debería recibir su W-2: si trabajó en un trabajo tradicional en algún momento durante 2024, su empleador está obligado legalmente a enviar su Formulario W-2...
+* ¿Qué sucede si su W-2 no llega: si llega febrero y no ha recibido su W-2 de un trabajo que tuvo el año pasado, no espere.
+* ¿Puede presentar sus impuestos sin un W-2: técnicamente sí, aunque requiere más pasos.
+* ¿Qué información hay realmente en un W-2: su W-2 es una instantánea de su año con un empleador específico.
+* Qué verificar al revisar su W-2: obtener su W-2 no es el final del proceso.
+
 La temporada de impuestos tiene una forma de sorprenderte. En un momento estás cerrando acuerdos de marca y publicando contenido, y al siguiente estás mirando tu bandeja de entrada esperando formularios en los que apenas recuerdas haberte registrado. Si tuvo un trabajo W-2 el año pasado junto con sus ingresos de creador, o si es nuevo en el mundo de los impuestos sobre el trabajo por cuenta propia, aquí encontrará todo lo que necesita saber sobre los W-2 y qué esperar en esta temporada de presentación de declaraciones.
 
 ## ¿Cuándo debería recibir su W-2?
@@ -11,7 +32,9 @@ Si trabajó en un trabajo tradicional en algún momento durante 2024, su emplead
 
 Entonces, si estabas haciendo malabarismos con un trabajo de medio tiempo mientras creabas tu canal, o tenías un rol de tiempo completo que dejaste para convertirte en creador de tiempo completo, ese W-2 ya debería estar en tus manos o esperando en tu cuenta de nómina.
 
-Si trabajó por cuenta propia el año pasado, es decir, acuerdos de marca, patrocinios, AdSense, ingresos de afiliados o cualquier combinación de plataformas que le pagaron directamente, es probable que no reciba ningún formulario W-2. En lugar de eso, obtendrás un[1099-NEC](https://joinotto.com/tax/forms/1099-nec)de cualquier marca o plataforma que le haya pagado más de $ 600, y posiblemente un[1099-K](https://joinotto.com/tax/forms/1099-k)de procesadores de pagos como PayPal o Stripe si sus transacciones cruzaron ciertos umbrales. Esos formularios deberían llegar a principios de febrero.
+Si trabajó por cuenta propia el año pasado, es decir, acuerdos de marca, patrocinios, AdSense, ingresos de afiliados o cualquier combinación de plataformas que le pagaron directamente, es probable que no reciba ningún formulario W-2. En lugar de eso, obtendrás un[1099-NEC](https://joinotto.com/tax/forms/1099-nec?utm_source=es-blog-when-do-w-2-come-out&utm_medium=page_link&utm_campaign=interlinking&utm_content=tax-form-1099-nec)De cualquier marca o plataforma que le haya pagado más de $ 600, y posiblemente un[1099-K](https://joinotto.com/tax/forms/1099-k?utm_source=es-blog-when-do-w-2-come-out&utm_medium=page_link&utm_campaign=interlinking&utm_content=tax-form-1099-k)De procesadores de pagos como PayPal o Stripe si sus transacciones cruzaron ciertos umbrales.
+
+Esos formularios deberían llegar a principios de febrero.
 
 Para los creadores, esta es en realidad una de las distinciones más importantes que deben comprender. Un W-2 significa que ya se retuvieron impuestos de cada cheque de pago en su nombre. Un 1099 significa que no lo fueron y que usted es responsable de reservar y pagar esos impuestos usted mismo. Esa diferencia tiene un impacto real en lo que debes en abril.
 
@@ -21,13 +44,13 @@ Si llega febrero y no ha recibido su W-2 de un trabajo que tuvo el año pasado, 
 
 Si su empleador no puede o no quiere proporcionarle su W-2, comuníquese con el IRS al**1-800-829-1040**. Necesitarás tener listo lo siguiente:
 
-*   El nombre completo y la dirección de su empleador.
-*   Su número de teléfono
-*   Su número de identificación de empleador, si lo tiene
+* El nombre completo y la dirección de su empleador.
+* Su número de teléfono
+* Su número de identificación de empleador, si lo tiene
 
 Como último recurso, puede presentar el Formulario 4852, que es un sustituto del W-2. Este formulario le permite estimar sus salarios e impuestos retenidos en función de su talón de pago final de 2024 para que su declaración no se detenga debido a la falta de un documento.
 
-**Bonificación:**[17 cancelaciones de impuestos para personas influyentes y creadores de contenido](https://joinotto.com/es/blog/tax-write-offs-influencers-content-creators)
+**Bonificación:** [17 cancelaciones de impuestos para personas influyentes y creadores de contenido](https://joinotto.com/es/blog/tax-write-offs-influencers-content-creators?utm_source=es-blog-when-do-w-2-come-out&utm_medium=page_link&utm_campaign=interlinking&utm_content=tax-write-offs-influencers-content-creators)
 
 ## ¿Puede presentar sus impuestos sin un W-2?
 
@@ -57,7 +80,7 @@ Su W-2 es una instantánea de su año con un empleador específico. Esto es lo q
 
 Para los creadores que también recibieron ingresos W-2, vale la pena saber que sus ingresos como trabajador independiente se manejan de manera completamente separada. Las ofertas de su marca y los ingresos de la plataforma no aparecen en ningún W-2. Estos fluyen a través de su formulario 1099 y su Anexo C, donde también puede deducir sus gastos comerciales, incluidos su equipo, oficina en casa, suscripciones de software y más.
 
-**Bonificación:**[Cómo obtener un certificado de liquidación de impuestos](https://joinotto.com/es/blog/tax-clearance-certificate)
+**Bonificación:**[Cómo obtener un certificado de liquidación de impuestos](https://joinotto.com/es/blog/tax-clearance-certificate?utm_source=es-blog-when-do-w-2-come-out&utm_medium=page_link&utm_campaign=interlinking&utm_content=tax-clearance-certificate)
 
 ## Qué verificar al revisar su W-2
 
@@ -77,10 +100,10 @@ Desafortunadamente, el robo de W-2 es una preocupación real. Los formularios W-
 
 Si sospecha que su W-2 ha sido comprometido:
 
-1.   Envíe un correo electrónico al IRS a[pérdida de datos@irs.gov](mailto:dataloss@irs.gov)con el asunto "Pérdida de datos W2"
-2.   Incluya su información de contacto para que el IRS pueda hacer un seguimiento
-3.   Actualice la contraseña de su cuenta en línea del IRS inmediatamente
-4.   Siga los pasos adicionales que el IRS proporcione en su respuesta.
+1. Envíe un correo electrónico al IRS a[pérdida de datos@irs.gov](mailto:dataloss@irs.gov)con el asunto "Pérdida de datos W2"
+2. Incluya su información de contacto para que el IRS pueda hacer un seguimiento
+3. Actualice la contraseña de su cuenta en línea del IRS inmediatamente
+4. Siga los pasos adicionales que el IRS proporcione en su respuesta.
 
 Un W-2 robado también puede indicar un robo de identidad más amplio. Considere colocar una alerta de fraude o un congelamiento de crédito en las principales agencias de crédito y controle sus cuentas de cerca en las semanas siguientes.
 
@@ -96,14 +119,18 @@ Si es un creador con ingresos diversificados, el W-2 es solo una parte de su doc
 
 **Formulario 1095-A**si compró un seguro médico a través del Mercado de seguros médicos. Necesitará este específicamente para completar su declaración de impuestos. Si obtuvo cobertura a través de su empleador o directamente a través de una compañía de seguros, puede recibir un 1095-B o 1095-C, pero no necesita esperar a que se presenten.
 
-**Bonificación:**[10 deducciones fiscales que no sabías que podías reclamar como creativo](https://joinotto.com/es/blog/10-most-overlooked-tax-deductions)
+**Bonificación:**[10 deducciones fiscales que no sabías que podías reclamar como creativo](https://joinotto.com/es/blog/10-most-overlooked-tax-deductions?utm_source=es-blog-when-do-w-2-come-out&utm_medium=page_link&utm_campaign=interlinking&utm_content=10-most-overlooked-tax-deductions)
 
 ## Cómo Otto AI ayuda a los creadores a lograrlo todo
 
 Para la mayoría de los creadores, el desafío no es un único formulario W-2. Es la combinación de ingresos W-2, ingresos 1099, gastos comerciales deducibles, impuestos estimados trimestrales y la complejidad general de ser un trabajador autónomo en un negocio que no se parece en nada a un trabajo tradicional.
 
-Otto AI (joinotto.com) se creó específicamente para este tipo de situación de ingresos. La plataforma se conecta a sus cuentas y le ayuda a realizar un seguimiento de sus cancelaciones en tiempo real durante todo el año, para que no tenga que luchar en abril tratando de recordar si ese kit de iluminación fue un gasto comercial. Cuando llega el momento de presentar la declaración, el equipo respaldado por CPA de Otto revisa su declaración antes de enviarla, lo que significa que usted obtiene un par de ojos profesionales sobre sus números sin pagar las tarifas tradicionales de CPA.
+Otto AI (joinotto.com) se creó específicamente para este tipo de situación de ingresos. La plataforma se conecta a sus cuentas y le ayuda a realizar un seguimiento de sus cancelaciones en tiempo real durante todo el año, para que no tenga que luchar en abril tratando de recordar si ese kit de iluminación fue un gasto comercial.
+
+Cuando llega el momento de presentar la declaración, el equipo respaldado por CPA de Otto revisa su declaración antes de enviarla, lo que significa que usted obtiene un par de ojos profesionales sobre sus números sin pagar las tarifas tradicionales de CPA.
 
 Ya sea que haya tenido un formulario W-2 este año, una pila de formularios 1099 o una combinación de ambos, Otto lo maneja todo en un solo lugar. Presentación federal, presentación estatal, planificación trimestral, seguimiento de cancelaciones y apoyo de personas que realmente entienden lo que ganan y gastan los creadores.
 
 Hacer sus impuestos a tiempo comienza con saber qué formularios esperar y cuándo esperarlos. Ahora que ya lo tienes cubierto, el siguiente paso es asegurarte de tener un sistema para todo lo que viene después.
+
+### [Rakhi](https://joinotto.com/es/author/rakhi?utm_source=es-blog-when-do-w-2-come-out&utm_medium=page_link&utm_campaign=interlinking&utm_content=rakhi)

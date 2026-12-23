@@ -1,9 +1,10 @@
-Title: South Dakota Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in South Dakota (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-sd
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how South Dakota photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment and Gear
-------------------
+## Equipment and Gear
 
 Cameras, Lenses, and Accessories
 
@@ -34,8 +34,7 @@ Computers, monitors, and external hard drives used for editing are deductible. I
 
 $
 
-Studio and Home Office
-----------------------
+## Studio and Home Office
 
 Studio Rent and Utilities
 
@@ -49,8 +48,7 @@ Claim $5/sq ft (up to 300 sq ft) without itemizing expenses. South Dakota recogn
 
 $
 
-Travel and Transportation
--------------------------
+## Travel and Transportation
 
 Business Mileage
 
@@ -64,8 +62,7 @@ Deduct 100% of lodging for overnight business trips. Meals are 50% deductible (1
 
 $
 
-Professional Development
-------------------------
+## Professional Development
 
 Workshops and Certifications
 
@@ -79,8 +76,7 @@ Deduct memberships to Professional Photographers of America (PPA) and subscripti
 
 $
 
-Marketing and Client Expenses
------------------------------
+## Marketing and Client Expenses
 
 Website and Digital Advertising
 
@@ -94,8 +90,7 @@ Deduct up to $25 per client annually for gifts (e.g., branded USB drives). Luxur
 
 $
 
-State-Specific Tax Laws
------------------------
+## State-Specific Tax Laws
 
 Sales Tax on Digital vs. Tangible Products
 
@@ -115,8 +110,7 @@ Sales to accredited schools are tax-exempt if payment comes directly from the in
 
 $
 
-IRS Compliance
---------------
+## IRS Compliance
 
 Depreciation vs. Section 179
 
@@ -130,8 +124,7 @@ Retain receipts, mileage logs, and contracts for 3 years. Digital timestamps (e.
 
 $
 
-Legal and Financial
--------------------
+## Legal and Financial
 
 LLC Annual Fees
 
@@ -145,8 +138,7 @@ QuickBooks Online and TurboTax Self-Employed subscriptions are deductible. South
 
 $
 
-Federal & State Interaction
----------------------------
+## Federal & State Interaction
 
 Federal & State Interaction
 

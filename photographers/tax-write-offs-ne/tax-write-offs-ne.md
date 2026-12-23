@@ -1,9 +1,10 @@
-Title: Nebraska Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in Nebraska (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-ne
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Nebraska photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -30,8 +30,7 @@ Routine maintenance (cleaning, tune-ups, part replacements) and software like Li
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio and office expenses in Nebraska
 
@@ -47,8 +46,7 @@ If a room in your home is used exclusively and regularly for business, deduct a 
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -64,8 +62,7 @@ Trips for shoots or conferences allow deduction of airfare, hotels, rental cars,
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors and assistants
 
@@ -81,8 +78,7 @@ If you hire W-2 employees, deduct wages, employer-paid taxes, and benefits. You 
 
 $
 
-Training, Education & Professional Development
-----------------------------------------------
+## Training, Education & Professional Development
 
 Deductions for training, education & professional development
 
@@ -98,8 +94,7 @@ Dues for groups like PPA, subscriptions to trade magazines or editing platforms,
 
 $
 
-Marketing, Advertising & Website Costs
---------------------------------------
+## Marketing, Advertising & Website Costs
 
 Deductions for marketing, advertising & website costs
 
@@ -115,8 +110,7 @@ Website creation, hosting, domain fees, online portfolios (e.g., SmugMug), and e
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing & permits
 
@@ -132,8 +126,7 @@ City business licenses, home business permits, LLC registration, and special pho
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for props, backdrops & consumable supplies
 
@@ -149,8 +142,7 @@ Items like printer ink, photo paper, batteries, cleaning supplies, packaging, an
 
 $
 
-Bank Fees, Loan Interest & Financial Expenses
----------------------------------------------
+## Bank Fees, Loan Interest & Financial Expenses
 
 Deductions for bank fees, loan interest & financial expenses
 
@@ -172,8 +164,7 @@ Tax prep, bookkeeping, and legal service fees related to your business are deduc
 
 $
 
-Other (State-Specific Programs)
--------------------------------
+## Other (State-Specific Programs)
 
 Nebraska-specific credits and tax benefits
 

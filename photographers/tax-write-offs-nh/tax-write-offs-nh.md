@@ -1,9 +1,10 @@
-Title: New Hampshire Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in New Hampshire (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-nh
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how New Hampshire photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -36,8 +36,7 @@ Short-term gear rentals (lighting kits, lenses, etc.) are fully deductible. NH h
 
 $
 
-Studio/Office Rent, Utilities & Insurance WV
---------------------------------------------
+## Studio/Office Rent, Utilities & Insurance WV
 
 Deductions for studio and office expenses in WV
 
@@ -59,8 +58,7 @@ Liability, property, and equipment insurance premiums are fully deductible. This
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -82,8 +80,7 @@ Meals during business travel are 50% deductible. This includes meals at NH resta
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors and assistants
 
@@ -105,8 +102,7 @@ If you have employees, wages and payroll taxes are deductible. However, employee
 
 $
 
-Training, Education & Professional Development
-----------------------------------------------
+## Training, Education & Professional Development
 
 Deductions for training, education & professional development
 
@@ -128,8 +124,7 @@ Memberships in groups like PPA, trade magazines, online tutorial sites, and prof
 
 $
 
-Marketing, Advertising & Website Cost
--------------------------------------
+## Marketing, Advertising & Website Cost
 
 Deductions for marketing, advertising & website cost
 
@@ -151,8 +146,7 @@ Logo design, business cards, brochures, and sample albums for display are market
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing & permits
 
@@ -174,8 +168,7 @@ Attorney or accountant fees tied to business setup, contracts, or compliance are
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for props, backdrops & consumable supplies
 
@@ -197,8 +190,7 @@ Use the de minimis rule (up to $2,500 per item) to expense props instead of depr
 
 $
 
-Bank Fees, Loan Interest & Financial Expenses
----------------------------------------------
+## Bank Fees, Loan Interest & Financial Expenses
 
 Deductions for bank fees, loan interest & financial expenses
 
@@ -220,8 +212,7 @@ Currency conversion fees, accounting software, bookkeeping services, or payroll 
 
 $
 
-Other Deductions (Niche & State-Specific)
------------------------------------------
+## Other Deductions (Niche & State-Specific)
 
 Deductions for niche and state-specific expenses
 

@@ -1,9 +1,10 @@
-Title: Wisconsin Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in Wisconsin (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-wi
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Wisconsin photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -30,8 +30,7 @@ Repairs and gear rentals are fully deductible in the year paid. Keep invoices an
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio and office expenses in Wisconsin
 
@@ -47,8 +46,7 @@ Electricity, internet, business phone lines, and property insurance are deductib
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -64,8 +62,7 @@ Business-related travel costsâ€”flights, lodging, rental cars, and 50% of mealsâ
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors and assistants
 
@@ -81,8 +78,7 @@ Short-term help like day assistants or stylists is deductible. If workers are em
 
 $
 
-Training, Education & Professional Development
-----------------------------------------------
+## Training, Education & Professional Development
 
 Deductions for training, education & professional development
 
@@ -98,8 +94,7 @@ Dues for professional groups and photography-related subscriptions are deductibl
 
 $
 
-Marketing, Advertising & Website Costs
---------------------------------------
+## Marketing, Advertising & Website Costs
 
 Deductions for marketing, advertising & website cost
 
@@ -115,8 +110,7 @@ Web design, hosting, domain fees, SEO, and branding costs are deductible. Wiscon
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing & permits
 
@@ -132,8 +126,7 @@ Business licenses, park shoot permits, and drone registrations are deductible. W
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for props, backdrops & consumable supplies
 
@@ -149,8 +142,7 @@ Supplies like printer ink, batteries, hard drives, and cloud storage are deducti
 
 $
 
-Bank Fees, Loan Interest & Other Financial Expenses
----------------------------------------------------
+## Bank Fees, Loan Interest & Other Financial Expenses
 
 Deductions for bank fees, loan interest & financial expenses
 
@@ -172,8 +164,7 @@ Business-related legal, accounting, and consulting fees are deductible. Wisconsi
 
 $
 
-Other (Niche or State-Specific Deductions)
-------------------------------------------
+## Other (Niche or State-Specific Deductions)
 
 Deductions for other niche or Wisconsin-specific deductions
 

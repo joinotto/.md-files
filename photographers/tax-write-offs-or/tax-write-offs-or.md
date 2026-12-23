@@ -1,9 +1,10 @@
-Title: Oregon Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in Oregon (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-or
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Oregon photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -30,8 +30,7 @@ Routine repairs and maintenance, like lens cleaning or firmware updates, are ded
 
 $
 
-Studio/Office Rent, Utilities & Insurance OR
---------------------------------------------
+## Studio/Office Rent, Utilities & Insurance OR
 
 Deductions for studio and office expenses in OR
 
@@ -47,8 +46,7 @@ Deduct utilities like electricity, water, internet, and phone if used for busine
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -64,8 +62,7 @@ Travel to shoots or conferences—airfare, hotels, car rentals, and 50% of meals
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors and assistants
 
@@ -75,8 +72,7 @@ Pay for second shooters, editors, or assistants is deductible. File 1099-NEC for
 
 $
 
-Training, Education & Professional Development
-----------------------------------------------
+## Training, Education & Professional Development
 
 Deductions for training, education & professional development
 
@@ -92,8 +88,7 @@ Membership fees for photography groups and trade publications are deductible. On
 
 $
 
-Marketing, Advertising & Website Cost
--------------------------------------
+## Marketing, Advertising & Website Cost
 
 Deductions for marketing, advertising & website cost
 
@@ -109,8 +104,7 @@ Deduct web hosting, domains, templates, SEO tools, and subscriptions for platfor
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing & permits
 
@@ -126,8 +120,7 @@ Deduct business registration fees, shoot permits, and certifications required to
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for props, backdrops & consumable supplies
 
@@ -137,8 +130,7 @@ Consumables like props, backdrops, photo paper, and batteries are deductible. Ex
 
 $
 
-Bank Fees, Loan Interest & Financial Expenses
----------------------------------------------
+## Bank Fees, Loan Interest & Financial Expenses
 
 Deductions for bank fees, loan interest & financial expenses
 
@@ -154,8 +146,7 @@ Interest paid on business loans or equipment financing is deductible. Personal i
 
 $
 
-Other (Miscellaneous & General Deductions) OR
----------------------------------------------
+## Other (Miscellaneous & General Deductions) OR
 
 Deductions for other miscellaneous and general deductions OR
 

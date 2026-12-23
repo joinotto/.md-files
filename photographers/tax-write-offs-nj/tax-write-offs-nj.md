@@ -1,9 +1,10 @@
-Title: New Jersey Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in New Jersey (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-nj
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how New Jersey photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -30,8 +30,7 @@ Repairs for cameras or lighting, as well as rental equipment for temporary shoot
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio and office expenses
 
@@ -47,8 +46,7 @@ NJ permits the federal home office deduction using either the simplified method 
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -64,8 +62,7 @@ Travel for client shoots, conferences, or training is deductible. NJ follows fed
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors and assistants
 
@@ -81,8 +78,7 @@ Employee wages and employer-paid NJ payroll taxes are deductible. Register with 
 
 $
 
-Education & Professional Development
-------------------------------------
+## Education & Professional Development
 
 Deductions for training, education & professional development
 
@@ -98,8 +94,7 @@ Dues for industry associations (like PPA or APA) are deductible. NJ allows these
 
 $
 
-Marketing, Advertising & Website
---------------------------------
+## Marketing, Advertising & Website
 
 Deductions for marketing, advertising & website cost
 
@@ -115,8 +110,7 @@ Web design, hosting, SEO tools, and visual branding assets are deductible. NJ fo
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing & permits
 
@@ -132,8 +126,7 @@ NJ business registration, city permits, or vendor fees are deductible. NJ requir
 
 $
 
-Props, Backdrops & Supplies
----------------------------
+## Props, Backdrops & Supplies
 
 Deductions for props, backdrops & consumable supplies
 
@@ -149,8 +142,7 @@ Printer ink, photo paper, packaging, batteries, and USB drives are fully deducti
 
 $
 
-Banking, Interest & Payment Processing
---------------------------------------
+## Banking, Interest & Payment Processing
 
 Deductions for bank fees, loan interest & financial expenses
 
@@ -166,8 +158,7 @@ Stripe, PayPal, bank service fees, and merchant account charges are deductible. 
 
 $
 
-Other (State-Specific or Niche Deductions)
-------------------------------------------
+## Other (State-Specific or Niche Deductions)
 
 New Jersey-specific and niche tax deductions
 

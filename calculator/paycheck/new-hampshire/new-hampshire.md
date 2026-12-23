@@ -1,17 +1,16 @@
-Title: New Hampshire Paycheck Calculator | Estimate Take-Home Pay
+# New Hampshire Paycheck Calculator
 
-URL Source: https://joinotto.com/calculator/paycheck/new-hampshire
+If you're working in the Granite State and want a clear view of your actual take-home pay, the New Hampshire paycheck calculator by Otto AI is your go-to tool.
 
-Markdown Content:
-Use Otto AI New Hampshire paycheck calculator to estimate your 2025 net income. No state income tax, accurate deductions for clear financial planning.
+## WORK INFO
 
-Type Hourly Salary
-
-Annual Salary
+Type
 
 $
 
-$20K$200K
+$20K $200K
+
+$
 
 Your estimated semi-monthly take home pay:
 
@@ -19,59 +18,47 @@ $2,022.85
 
 ### Paycheck Breakdown
 
-Gross Pay (semi-monthly):$2414.67
+Gross Pay (semi-monthly): $2,414.67
 
-Federal Income Tax:-$207.09
+Federal Income Tax:-207.09
 
-Social Security (6.2%):-$149.71
+Social Security (6.2%):-149.71
 
-Medicare (1.45%):-$35.01
+Medicare (1.45%):-35.01
 
-Net Pay (semi-monthly):$2022.85
+State Income Tax:-0.00
+
+Pre-tax Deductions:-0.00
+
+Post-tax Deductions:-0.00
+
+Net Pay (semi-monthly): $2,022.85
 
 #### Annual Summary
 
 Gross:$57,952
 
-Net:$48,548.432
+Net:$48,548
 
-Total Taxes:$9,403.568
+Total Taxes:$9,404
 
 Effective Rate:16.2%
 
-Disclaimer: This calculator provides estimates for informational purposes only. Actual paycheck amounts may vary based on additional factors and local regulations. For precise calculations, consult a tax or payroll professional.
+## Where is your money going?
 
-Where is your money going?
---------------------------
-
-*   FICA and State Insurance Taxes
-*   Post-Tax Deductions
-*   Take Home Salary
-*   Taxes
-
-Gross Paycheck: $
-
-2415
+Gross Paycheck: $2,415
 
 Taxes
 
-16.2
+16.2%
 
-%
-
-$
-
-392
+$392
 
 FICA and State Insurance Taxes
 
-7.6
+7.6%
 
-%
-
-$
-
-185
+$185
 
 Post-Tax Deductions
 
@@ -81,64 +68,76 @@ $0
 
 Take Home Salary
 
-83.8
+83.8%
 
-%
+$2,023
 
-$
+Disclaimer: This calculator provides estimates for informational purposes only. Actual paycheck amounts may vary based on additional factors and local regulations. For precise calculations, consult a tax or payroll professional.
 
-2023
+## Most Paycheck Friendly Places
 
-Paycheck Calculator By States
------------------------------
+Explore an interactive map view of paycheck friendliness across the U.S. using official county data from the U.S. Census ACS and USDA ERS. Toggle between ranking criteria to see how income growth, purchasing power, unemployment, and semi-monthly paycheck levels shape local results.
 
-New Hampshire Paycheck Calculator
----------------------------------
+Currently showing
 
-If you're working in the Granite State and want a clear view of your actual take-home pay, the New Hampshire paycheck calculator by Otto AI is your go-to tool. Get a detailed breakdown of your earnings after federal tax deductions and other contributions, even in a state with no general income tax. Whether you're paid hourly or salaried, Otto AI calculator simplifies your finances by showing what's deducted from your paycheck and what lands in your bank account.
+**Paycheck Friendliness (2025)** New Hampshire
 
-Otto AI interactive map highlights the most paycheck friendly counties across the U.S. Zoom between states and the national map to see specific data points for each region, or toggle between the four ranking criteria in our analysis to visualize how each factor impacts the rankings, including Semi-Monthly Paycheck, Purchasing Power, Unemployment Rate, and Income Growth.
+[Back to US Map](https://joinotto.com/calculator/paycheck)
 
-### Understanding Taxes on Your New Hampshire Paycheck
+Least
 
-One of the financial advantages of working in New Hampshire is the absence of a broad state income tax. However, that doesn’t mean you’re free from all deductions. Your paycheck will still be reduced by:
+Most
 
-*   **Federal Income Tax:** Based on your income level, marital status, and withholdings.
-*   **FICA Taxes:** 6.2% for Social Security and 1.45% for Medicare. If your income is over $200,000, you’ll pay an extra 0.9% in Medicare tax.
-*   **Pre-Tax Deductions:** Contributions to 401(k), HSA, FSA, and employer-sponsored health insurance may be deducted before taxes are applied.
+### Top 10 New Hampshire Counties for Paycheck Friendliness (2025)
 
-Although New Hampshire doesn't impose tax on earned wages, it does tax interest and dividend income above certain thresholds. That said, most workers enjoy higher take-home pay compared to income-taxing states. Otto AI NH paycheck calculator uses all the latest tax data to give you an accurate, instant estimate of your net income.
+2025 edition. Income and rent use ACS 2024; unemployment uses USDA county data for 2023.
 
-### How to Use the New Hampshire Paycheck Calculator
+| Rank | County, State | Income Growth | Purchasing Power | Unemployment Rate | Semi-Monthly Paycheck | Score |
+|---|---|---|---|---|---|---|
+| 1 | Belknap, NH | 5.46% | 3.31 | 2.10% | $3,865.96 | 84.46 |
+| 2 | Rockingham, NH | 3.87% | 2.92 | 2.30% | $4,930.46 | 76.36 |
+| 3 | Merrimack, NH | 3.26% | 2.97 | 1.90% | $4,041.83 | 75.88 |
+| 4 | Carroll, NH | 4.22% | 3.01 | 2.30% | $3,602.63 | 75.42 |
+| 5 | Grafton, NH | 5.05% | 2.83 | 1.90% | $3,677.54 | 74.05 |
+| 6 | Sullivan, NH | 6.49% | 2.78 | 1.90% | $3,369.08 | 72.08 |
+| 7 | Hillsborough, NH | 3.10% | 2.66 | 2.30% | $4,314.38 | 68.23 |
+| 8 | Cheshire, NH | 2.87% | 2.72 | 2.30% | $3,472.04 | 65.15 |
+| 9 | Strafford, NH | 2.32% | 2.48 | 2.10% | $3,690.42 | 61.81 |
+| 10 | Coos, NH | -1.30% | 2.74 | 2.60% | $2,403.21 | 38.05 |
 
-*   Your gross income (annual or hourly wage)
-*   Your pay frequency (weekly, biweekly, semimonthly, or monthly)
-*   Filing status (single, married, etc.)
-*   Number of allowances or dependents
-*   Any voluntary deductions like retirement contributions or health premiums
+## Paycheck Calculator By States
 
-Otto AI then does the rest—instantly generating your net pay with clear line-by-line deductions.
+[Alabama](https://joinotto.com/calculator/paycheck/alabama) [Alaska](https://joinotto.com/calculator/paycheck/alaska) [Arizona](https://joinotto.com/calculator/paycheck/arizona) [Arkansas](https://joinotto.com/calculator/paycheck/arkansas) [California](https://joinotto.com/calculator/paycheck/california) [Colorado](https://joinotto.com/calculator/paycheck/colorado) [Connecticut](https://joinotto.com/calculator/paycheck/connecticut) [Delaware](https://joinotto.com/calculator/paycheck/delaware) [District of Columbia](https://joinotto.com/calculator/paycheck/district-of-columbia) [Florida](https://joinotto.com/calculator/paycheck/florida) [Georgia](https://joinotto.com/calculator/paycheck/georgia) [Hawaii](https://joinotto.com/calculator/paycheck/hawaii) [Idaho](https://joinotto.com/calculator/paycheck/idaho) [Illinois](https://joinotto.com/calculator/paycheck/illinois) [Indiana](https://joinotto.com/calculator/paycheck/indiana) [Iowa](https://joinotto.com/calculator/paycheck/iowa) [Kansas](https://joinotto.com/calculator/paycheck/kansas) [Kentucky](https://joinotto.com/calculator/paycheck/kentucky) [Louisiana](https://joinotto.com/calculator/paycheck/louisiana) [Maine](https://joinotto.com/calculator/paycheck/maine) [Maryland](https://joinotto.com/calculator/paycheck/maryland) [Massachusetts](https://joinotto.com/calculator/paycheck/massachusetts) [Michigan](https://joinotto.com/calculator/paycheck/michigan) [Minnesota](https://joinotto.com/calculator/paycheck/minnesota) [Mississippi](https://joinotto.com/calculator/paycheck/mississippi) [Missouri](https://joinotto.com/calculator/paycheck/missouri) [Montana](https://joinotto.com/calculator/paycheck/montana) [Nebraska](https://joinotto.com/calculator/paycheck/nebraska) [Nevada](https://joinotto.com/calculator/paycheck/nevada) [New Hampshire](https://joinotto.com/calculator/paycheck/new-hampshire) [New Jersey](https://joinotto.com/calculator/paycheck/new-jersey) [New Mexico](https://joinotto.com/calculator/paycheck/new-mexico) [New York](https://joinotto.com/calculator/paycheck/new-york) [North Carolina](https://joinotto.com/calculator/paycheck/north-carolina) [North Dakota](https://joinotto.com/calculator/paycheck/north-dakota) [Ohio](https://joinotto.com/calculator/paycheck/ohio) [Oklahoma](https://joinotto.com/calculator/paycheck/oklahoma) [Oregon](https://joinotto.com/calculator/paycheck/oregon) [Pennsylvania](https://joinotto.com/calculator/paycheck/pennsylvania) [Rhode Island](https://joinotto.com/calculator/paycheck/rhode-island) [South Carolina](https://joinotto.com/calculator/paycheck/south-carolina) [South Dakota](https://joinotto.com/calculator/paycheck/south-dakota) [Tennessee](https://joinotto.com/calculator/paycheck/tennessee) [Texas](https://joinotto.com/calculator/paycheck/texas) [Utah](https://joinotto.com/calculator/paycheck/utah) [Vermont](https://joinotto.com/calculator/paycheck/vermont) [Virginia](https://joinotto.com/calculator/paycheck/virginia) [Washington](https://joinotto.com/calculator/paycheck/washington) [West Virginia](https://joinotto.com/calculator/paycheck/west-virginia) [Wisconsin](https://joinotto.com/calculator/paycheck/wisconsin) [Wyoming](https://joinotto.com/calculator/paycheck/wyoming)
 
-### What Makes Otto AI NH Salary Calculator Unique?
-
-*   Designed for hourly and salaried employees
-*   Fully up to date with 2025 federal tax brackets
-*   Mobile-friendly for on-the-go estimates
-*   Allows detailed deductions (401(k), HSA, FSA, health insurance)
-*   Perfect for job offers, budgeting, and financial planning
-*   Accurate results using real-time tax rates and contribution limits
-
-If you've ever wondered how much tax is taken out of my paycheck in New Hampshire, Otto AI gives you the transparency you need.
-
-From Formation to Tax Filing,
-
-Otto AI Takes Care of It All
------------------------------------------------------------
+## From Formation to Tax Filing, Otto AI Takes Care of It All
 
 Everything you need to manage, organize, and grow your business with ease.
 
-New Hampshire Paycheck Calculator FAQs
---------------------------------------
+### [Entity Management](https://joinotto.com/entity-management)
+
+Easily handle formation, incorporation, S Corp setup, and compliance.
+
+### [Invoicing](https://joinotto.com/invoicing)
+
+Create, send, and manage invoices. Track payments and assure timely cash flow.
+
+### [Bookkeeping](https://joinotto.com/bookkeeping)
+
+Automate your bookkeeping, track expenses, and stay tax-ready year-round.
+
+### [Taxes](https://joinotto.com/tax)
+
+Simplify your taxes with automated tracking, write-off identification, and accurate estimations.
+
+### [Reports](https://joinotto.com/reporting)
+
+Get clear, real-time financial insights and professional-grade reports for your business.
+
+### [AI Accounting Software](https://joinotto.com/accounting)
+
+All in one accounting software for small businesses to handle your books, taxes, invoices, and contracts.
+
+## New Hampshire Paycheck Calculator FAQs
 
 New Hampshire does not tax earned wages. However, it does tax interest and dividend income above certain thresholds. For most employees, this means no state income tax on your paycheck.
 
@@ -152,9 +151,6 @@ Absolutely. You can add pre-tax contributions to 401(k), HSA, FSA, and health in
 
 Generally, yes. Since New Hampshire doesn’t tax wages, your take-home pay tends to be higher than in states with income tax.
 
-Streamline Accounting, Invoicing, and Contracts with Otto AI
-------------------------------------------------------------
+## Streamline Accounting, Invoicing, and Contracts with Otto AI
 
 Start using Otto AI today to send professional invoices, manage your contracts, and keep your accounting organized—all in one powerful platform.
-
-[Go Home](https://paycheck-calculator-updated.pages.dev/)

@@ -1,9 +1,10 @@
-Title: South Carolina Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in South Carolina (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-sc
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how South Carolina photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -30,8 +30,7 @@ Repair costs and rental fees for gear are fully deductible. Save invoices and re
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio and office expenses in South Carolina
 
@@ -47,8 +46,7 @@ Deduct utilities like internet, phone, and insurance based on business-use perce
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -64,8 +62,7 @@ Out-of-town travel costs—airfare, hotels, transport, and 50% of meals—are de
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors and assistants
 
@@ -81,8 +78,7 @@ If you hit employee thresholds, SC may require workers’ comp coverage. Fees fo
 
 $
 
-Training, Education & Professional Development
-----------------------------------------------
+## Training, Education & Professional Development
 
 Deductions for training, education & professional development
 
@@ -98,8 +94,7 @@ Fees for photography memberships and relevant trade subscriptions are deductible
 
 $
 
-Marketing, Advertising & Website Costs
---------------------------------------
+## Marketing, Advertising & Website Costs
 
 Deductions for marketing, advertising & website cost
 
@@ -115,8 +110,7 @@ Deduct costs for domain registration, web hosting, design services, SEO tools, a
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing & permits
 
@@ -132,8 +126,7 @@ Local business licenses, SC Retail License, and location-specific shoot permits 
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for props, backdrops & consumable supplies
 
@@ -149,8 +142,7 @@ Items like printer ink, memory cards, cloud storage, and USBs are deductible. SC
 
 $
 
-Bank Fees, Loan Interest & Financial Expenses
----------------------------------------------
+## Bank Fees, Loan Interest & Financial Expenses
 
 Deductions for bank fees, loan interest & financial expenses
 
@@ -166,8 +158,7 @@ Interest on business loans, lines of credit, and credit cards is deductible. SC 
 
 $
 
-Other (Miscellaneous & State-Specific)
---------------------------------------
+## Other (Miscellaneous & State-Specific)
 
 Deductions for other niche or South Carolina-specific deductions
 

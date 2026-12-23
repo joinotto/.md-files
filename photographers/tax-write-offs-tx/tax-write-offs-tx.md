@@ -1,9 +1,10 @@
-Title: Texas Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in Texas (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-tx
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Texas photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -42,8 +42,7 @@ Expenses for gear maintenance, repairs, cleanings, and replacement parts are ded
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio and office expenses
 
@@ -65,8 +64,7 @@ Business-use insurance (property, liability, renters) and office security system
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for business-related travel and transportation
 
@@ -82,8 +80,7 @@ Deduct travel expenses for shoots or conferences: airfare, lodging, 50% meals, t
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for contract labor and employee expenses
 
@@ -99,8 +96,7 @@ If hiring staff, wages, payroll taxes, and benefits are deductible. Texas follow
 
 $
 
-Education & Professional Development
-------------------------------------
+## Education & Professional Development
 
 Deductions for professional development and training
 
@@ -116,8 +112,7 @@ Dues to groups like PPA and trade magazine subscriptions are deductible. Texas a
 
 $
 
-Marketing, Advertising & Website
---------------------------------
+## Marketing, Advertising & Website
 
 Deductions for marketing and online presence
 
@@ -133,8 +128,7 @@ Hosting, domains, design, portfolio listings, and SEO are deductible. Texas trea
 
 $
 
-Insurance, Licensing & Permits
-------------------------------
+## Insurance, Licensing & Permits
 
 Deductions for business insurance and permits
 
@@ -150,8 +144,7 @@ LLC filings, business licenses, and photography permits are deductible. Texas fo
 
 $
 
-Props, Backdrops & Supplies
----------------------------
+## Props, Backdrops & Supplies
 
 Deductions for props and studio supplies
 
@@ -167,8 +160,7 @@ Costs for client deliverables (prints, albums) are deductible as COGS or expense
 
 $
 
-Financial Expenses & Loan Interest
-----------------------------------
+## Financial Expenses & Loan Interest
 
 Deductions for financial expenses and loan interest
 
@@ -184,8 +176,7 @@ Deduct interest on loans, credit lines, or financed equipment used for business.
 
 $
 
-Business Taxes & Fees
----------------------
+## Business Taxes & Fees
 
 Deductions for business-related taxes and fees
 
@@ -195,8 +186,7 @@ Deduct property taxes on business assets, employer taxes, and regulatory fees. S
 
 $
 
-Legal & Professional Services
------------------------------
+## Legal & Professional Services
 
 Deductions for legal and professional services
 
@@ -206,8 +196,7 @@ Fees to attorneys, CPAs, consultants, and software subscriptions are deductible.
 
 $
 
-Startup & Organization Costs
-----------------------------
+## Startup & Organization Costs
 
 Deductions for startup and organization costs
 

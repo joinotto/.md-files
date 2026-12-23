@@ -1,9 +1,10 @@
-Title: Delaware Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Delaware (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-de
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Delaware photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear Deductions
----------------------------
+## Equipment & Gear Deductions
 
 Deductions for photography equipment and related gear
 
@@ -48,8 +48,7 @@ For Section 179 or bonus depreciation, ensure assets are used over 50% for busin
 
 $
 
-Studio/Office Rent, Utilities & Insurance in Delaware
------------------------------------------------------
+## Studio/Office Rent, Utilities & Insurance in Delaware
 
 Deductions for studio and office expenses
 
@@ -83,8 +82,7 @@ Studios operating in Delaware must have a valid state business license ($75/year
 
 $
 
-Travel & Transportation in Delaware
------------------------------------
+## Travel & Transportation in Delaware
 
 Deductions for travel and transportation expenses
 
@@ -118,8 +116,7 @@ Auto and travel expenses reduce your income tax—but not your Gross Receipts Ta
 
 $
 
-Subcontractors & Assistants Deductions
---------------------------------------
+## Subcontractors & Assistants Deductions
 
 Deductions for contracted labor
 
@@ -153,8 +150,7 @@ Contract labor expenses reduce income tax but do not reduce Delaware Gross Recei
 
 $
 
-Training & Professional Development in Delaware
------------------------------------------------
+## Training & Professional Development in Delaware
 
 Deductions for training & professional development
 
@@ -188,8 +184,7 @@ Delaware honors all federally allowed education deductions. There’s no special
 
 $
 
-Marketing & Advertising Costs
------------------------------
+## Marketing & Advertising Costs
 
 Deductions for marketing & advertising
 
@@ -223,8 +218,7 @@ Delaware treats all ordinary marketing expenses as fully deductible. No advertis
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for insurance & licenses
 
@@ -258,8 +252,7 @@ Delaware imposes a 0.3983% tax on gross revenue, after excluding the first $100,
 
 $
 
-Props, Backdrops & Consumable Supplies (Business Use)
------------------------------------------------------
+## Props, Backdrops & Consumable Supplies (Business Use)
 
 Deductions for supplies & consumables
 
@@ -293,8 +286,7 @@ Delaware has no sales tax. If supplies are purchased out-of-state and taxed, tha
 
 $
 
-Bank Fees, Loan Interest & Financial Credits
---------------------------------------------
+## Bank Fees, Loan Interest & Financial Credits
 
 Deductions for financial expenses
 

@@ -1,9 +1,10 @@
-Title: Nevada Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in Nevada (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-nv
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Nevada photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment and Technology Expenses
----------------------------------
+## Equipment and Technology Expenses
 
 Photography Gear, Lighting, Computers, Software, and Props. Section 179 and depreciation rules apply.
 
@@ -60,8 +60,7 @@ Items purchased specifically for photoshoots, including backdrops, are deductibl
 
 $
 
-Studio and Office Expenses
---------------------------
+## Studio and Office Expenses
 
 Studio rental, home office, utilities, supplies, and furniture. Includes NV-specific home office deduction guidance.
 
@@ -95,8 +94,7 @@ Desks, chairs, and filing cabinets used for business can be depreciated or deduc
 
 $
 
-Travel and Transportation Expenses
-----------------------------------
+## Travel and Transportation Expenses
 
 Vehicle expenses, parking, tolls, business travel, and meals. Includes NV-specific state mileage rates.
 
@@ -130,8 +128,7 @@ Meals While Traveling
 
 $
 
-Marketing and Advertising Costs
--------------------------------
+## Marketing and Advertising Costs
 
 Website, SEO, ads, business cards, and portfolio materials. Includes both digital and traditional marketing.
 
@@ -159,8 +156,7 @@ Demo albums, prints, and portfolio materials used to showcase your work to poten
 
 $
 
-Professional Services and Legal Fees
-------------------------------------
+## Professional Services and Legal Fees
 
 Accounting, legal, and insurance costs for your business.
 
@@ -182,8 +178,7 @@ Business liability insurance and equipment insurance premiums are deductible. Ph
 
 $
 
-Business Operations
--------------------
+## Business Operations
 
 Banking, registration, licenses, and subcontractor fees.
 
@@ -205,8 +200,7 @@ Payments to second shooters, assistants, or editors are deductible. For payments
 
 $
 
-Education and Professional Development
---------------------------------------
+## Education and Professional Development
 
 Workshops, conferences, and association dues.
 
@@ -228,8 +222,7 @@ Membership fees for photography associations are deductible.
 
 $
 
-Nevada State-Specific Considerations
-------------------------------------
+## Nevada State-Specific Considerations
 
 Important NV tax rules for photographers, including sales tax, self-employment tax, and state-specific exemptions.
 
@@ -257,8 +250,7 @@ Certain equipment, props, and materials used to produce tangible photographs for
 
 $
 
-Documentation and Compliance Requirements
------------------------------------------
+## Documentation and Compliance Requirements
 
 Best practices for audit-proofing your deductions and staying compliant.
 

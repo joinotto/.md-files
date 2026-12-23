@@ -1,9 +1,10 @@
-Title: Kentucky Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Kentucky (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-ky
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Kentucky photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -30,8 +30,7 @@ Gear repairs, cleanings, and rentals (like lenses or backdrops) are fully deduct
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio and office expenses
 
@@ -47,8 +46,7 @@ Deduct a portion of rent, utilities, and home insurance if you use a space exclu
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -64,8 +62,7 @@ Travel for photography jobs or training—such as airfare, hotels, and 50% of me
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors and assistants
 
@@ -81,8 +78,7 @@ Wages, employer-paid payroll taxes, and benefits are deductible if you hire empl
 
 $
 
-Education & Professional Development
-------------------------------------
+## Education & Professional Development
 
 Deductions for training, education & professional development
 
@@ -98,8 +94,7 @@ Membership fees for organizations like PPA or local photography groups are deduc
 
 $
 
-Marketing, Advertising & Website
---------------------------------
+## Marketing, Advertising & Website
 
 Deductions for marketing, advertising & website cost
 
@@ -115,8 +110,7 @@ Website design, domain names, hosting, and SEO tools are deductible. Kentucky tr
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing & permits
 
@@ -132,8 +126,7 @@ Fees for Kentucky business licenses, city permits, or location shooting permissi
 
 $
 
-Props, Backdrops & Supplies
----------------------------
+## Props, Backdrops & Supplies
 
 Deductions for props, backdrops & consumable supplies
 
@@ -149,8 +142,7 @@ Ink, paper, USB drives, batteries, and cleaning wipes are all deductible. Kentuc
 
 $
 
-Banking, Interest & Payment Processing
---------------------------------------
+## Banking, Interest & Payment Processing
 
 Deductions for bank fees, loan interest & financial expenses
 
@@ -166,8 +158,7 @@ Stripe, PayPal, Square, and bank service fees are deductible. Kentucky treats th
 
 $
 
-Other (State-Specific or Niche Deductions)
-------------------------------------------
+## Other (State-Specific or Niche Deductions)
 
 Kentucky-specific and niche tax deductions
 

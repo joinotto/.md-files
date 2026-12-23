@@ -1,17 +1,16 @@
-Title: North Dakota Paycheck Calculator | ND Take-Home Pay
+# North Dakota Paycheck Calculator
 
-URL Source: https://joinotto.com/calculator/paycheck/north-dakota
+Otto AI North Dakota Paycheck Calculator gives you a simple and fast way to estimate your take-home pay based on salary, deductions, and the latest tax rates in 2025.
 
-Markdown Content:
-Use Otto AI North Dakota paycheck calculator to estimate your 2025 take-home pay. Calculate net salary after taxes, deductions, and benefits easily.
+## WORK INFO
 
-Type Hourly Salary
-
-Annual Salary
+Type
 
 $
 
-$20K$200K
+$20K $200K
+
+$
 
 Your estimated semi-monthly take home pay:
 
@@ -19,59 +18,47 @@ $2,022.85
 
 ### Paycheck Breakdown
 
-Gross Pay (semi-monthly):$2414.67
+Gross Pay (semi-monthly): $2,414.67
 
-Federal Income Tax:-$207.09
+Federal Income Tax:-207.09
 
-Social Security (6.2%):-$149.71
+Social Security (6.2%):-149.71
 
-Medicare (1.45%):-$35.01
+Medicare (1.45%):-35.01
 
-Net Pay (semi-monthly):$2022.85
+State Income Tax:-0.00
+
+Pre-tax Deductions:-0.00
+
+Post-tax Deductions:-0.00
+
+Net Pay (semi-monthly): $2,022.85
 
 #### Annual Summary
 
 Gross:$57,952
 
-Net:$48,548.432
+Net:$48,548
 
-Total Taxes:$9,403.568
+Total Taxes:$9,404
 
 Effective Rate:16.2%
 
-Disclaimer: This calculator provides estimates for informational purposes only. Actual paycheck amounts may vary based on additional factors and local regulations. For precise calculations, consult a tax or payroll professional.
+## Where is your money going?
 
-Where is your money going?
---------------------------
-
-*   FICA and State Insurance Taxes
-*   Post-Tax Deductions
-*   Take Home Salary
-*   Taxes
-
-Gross Paycheck: $
-
-2415
+Gross Paycheck: $2,415
 
 Taxes
 
-16.2
+16.2%
 
-%
-
-$
-
-392
+$392
 
 FICA and State Insurance Taxes
 
-7.6
+7.6%
 
-%
-
-$
-
-185
+$185
 
 Post-Tax Deductions
 
@@ -81,65 +68,76 @@ $0
 
 Take Home Salary
 
-83.8
+83.8%
 
-%
+$2,023
 
-$
+Disclaimer: This calculator provides estimates for informational purposes only. Actual paycheck amounts may vary based on additional factors and local regulations. For precise calculations, consult a tax or payroll professional.
 
-2023
+## Most Paycheck Friendly Places
 
-Paycheck Calculator By States
------------------------------
+Explore an interactive map view of paycheck friendliness across the U.S. using official county data from the U.S. Census ACS and USDA ERS. Toggle between ranking criteria to see how income growth, purchasing power, unemployment, and semi-monthly paycheck levels shape local results.
 
-North Dakota Paycheck Calculator
---------------------------------
+Currently showing
 
-Planning your budget in North Dakota starts with understanding how much of your paycheck actually reaches your bank account. Otto AI North Dakota Paycheck Calculator gives you a simple and fast way to estimate your take-home pay based on salary, deductions, and the latest tax rates in 2025. Whether you're paid hourly or on salary, Otto AI offers a user-friendly tool to calculate exactly what you'll take home after federal and state tax withholdings.
+**Paycheck Friendliness (2025)** North Dakota
 
-Otto AI interactive map highlights the most paycheck friendly counties across the U.S. Zoom between states and the national map to see specific data points for each region, or toggle between the four ranking criteria in our analysis to visualize how each factor impacts the rankings, including Semi-Monthly Paycheck, Purchasing Power, Unemployment Rate, and Income Growth.
+[Back to US Map](https://joinotto.com/calculator/paycheck)
 
-### How Your North Dakota Paycheck Is Calculated
+Least
 
-Your gross pay may be what you earn on paper, but your net pay is what truly matters. Otto AI paycheck calculator for North Dakota factors in all the components that impact your final take-home amount:
+Most
 
-*   **Federal Income Taxes:** Based on IRS tax brackets and filing status, this deduction varies based on your income level, marital status, and claimed allowances.
-*   **FICA Taxes:** 6.2% for Social Security and 1.45% for Medicare. High-income earners may also face an additional 0.9% Medicare tax.
-*   **North Dakota State Income Tax:** North Dakota has relatively low state income tax rates, ranging from 1.10% to 2.90% for 2025 depending on your income bracket.
-*   **No Local Taxes:** North Dakota does not have local income taxes, making tax calculations a bit more straightforward.
-*   **Pre-Tax Contributions:** Voluntary deductions like 401(k), health insurance premiums, HSA, or FSA plans also reduce your taxable income.
+### Top 10 North Dakota Counties for Paycheck Friendliness (2025)
 
-Otto AI North Dakota tax calculator pulls all this data together and presents it in a clear, detailed summary so you know exactly where your money is going.
+2025 edition. Income and rent use ACS 2024; unemployment uses USDA county data for 2023.
 
-### What You’ll Need to Use Otto AI ND Paycheck Calculator
+| Rank | County, State | Income Growth | Purchasing Power | Unemployment Rate | Semi-Monthly Paycheck | Score |
+|---|---|---|---|---|---|---|
+| 1 | Billings, ND | 6.84% | 5.82 | 1.70% | $3,616.92 | 93.36 |
+| 2 | LaMoure, ND | 14.80% | 4.39 | 1.80% | $3,361.00 | 92.24 |
+| 3 | Foster, ND | 5.30% | 4.69 | 1.80% | $3,659.63 | 91.77 |
+| 4 | Dunn, ND | 3.17% | 4.41 | 1.10% | $4,070.38 | 90.26 |
+| 5 | Stark, ND | 4.59% | 3.67 | 1.50% | $3,518.71 | 86.77 |
+| 6 | Slope, ND | 14.00% | 5.65 | 2.40% | $2,968.75 | 84.88 |
+| 7 | Richland, ND | 4.01% | 4.25 | 1.70% | $3,143.00 | 84.39 |
+| 8 | Divide, ND | 2.86% | 3.46 | 1.20% | $3,827.17 | 83.36 |
+| 9 | McLean, ND | 2.12% | 4.44 | 2.40% | $3,482.63 | 82.78 |
+| 10 | Bottineau, ND | 1.85% | 4.45 | 2.40% | $3,541.67 | 82.72 |
 
-*   Annual or hourly income
-*   Pay frequency (weekly, biweekly, monthly, etc.)
-*   Filing status (single, married filing jointly, etc.)
-*   Number of allowances or dependents
-*   Voluntary deductions like retirement contributions or insurance premiums
+## Paycheck Calculator By States
 
-The result? A real-time estimate of your net pay after taxes and deductions, down to the dollar.
+[Alabama](https://joinotto.com/calculator/paycheck/alabama) [Alaska](https://joinotto.com/calculator/paycheck/alaska) [Arizona](https://joinotto.com/calculator/paycheck/arizona) [Arkansas](https://joinotto.com/calculator/paycheck/arkansas) [California](https://joinotto.com/calculator/paycheck/california) [Colorado](https://joinotto.com/calculator/paycheck/colorado) [Connecticut](https://joinotto.com/calculator/paycheck/connecticut) [Delaware](https://joinotto.com/calculator/paycheck/delaware) [District of Columbia](https://joinotto.com/calculator/paycheck/district-of-columbia) [Florida](https://joinotto.com/calculator/paycheck/florida) [Georgia](https://joinotto.com/calculator/paycheck/georgia) [Hawaii](https://joinotto.com/calculator/paycheck/hawaii) [Idaho](https://joinotto.com/calculator/paycheck/idaho) [Illinois](https://joinotto.com/calculator/paycheck/illinois) [Indiana](https://joinotto.com/calculator/paycheck/indiana) [Iowa](https://joinotto.com/calculator/paycheck/iowa) [Kansas](https://joinotto.com/calculator/paycheck/kansas) [Kentucky](https://joinotto.com/calculator/paycheck/kentucky) [Louisiana](https://joinotto.com/calculator/paycheck/louisiana) [Maine](https://joinotto.com/calculator/paycheck/maine) [Maryland](https://joinotto.com/calculator/paycheck/maryland) [Massachusetts](https://joinotto.com/calculator/paycheck/massachusetts) [Michigan](https://joinotto.com/calculator/paycheck/michigan) [Minnesota](https://joinotto.com/calculator/paycheck/minnesota) [Mississippi](https://joinotto.com/calculator/paycheck/mississippi) [Missouri](https://joinotto.com/calculator/paycheck/missouri) [Montana](https://joinotto.com/calculator/paycheck/montana) [Nebraska](https://joinotto.com/calculator/paycheck/nebraska) [Nevada](https://joinotto.com/calculator/paycheck/nevada) [New Hampshire](https://joinotto.com/calculator/paycheck/new-hampshire) [New Jersey](https://joinotto.com/calculator/paycheck/new-jersey) [New Mexico](https://joinotto.com/calculator/paycheck/new-mexico) [New York](https://joinotto.com/calculator/paycheck/new-york) [North Carolina](https://joinotto.com/calculator/paycheck/north-carolina) [North Dakota](https://joinotto.com/calculator/paycheck/north-dakota) [Ohio](https://joinotto.com/calculator/paycheck/ohio) [Oklahoma](https://joinotto.com/calculator/paycheck/oklahoma) [Oregon](https://joinotto.com/calculator/paycheck/oregon) [Pennsylvania](https://joinotto.com/calculator/paycheck/pennsylvania) [Rhode Island](https://joinotto.com/calculator/paycheck/rhode-island) [South Carolina](https://joinotto.com/calculator/paycheck/south-carolina) [South Dakota](https://joinotto.com/calculator/paycheck/south-dakota) [Tennessee](https://joinotto.com/calculator/paycheck/tennessee) [Texas](https://joinotto.com/calculator/paycheck/texas) [Utah](https://joinotto.com/calculator/paycheck/utah) [Vermont](https://joinotto.com/calculator/paycheck/vermont) [Virginia](https://joinotto.com/calculator/paycheck/virginia) [Washington](https://joinotto.com/calculator/paycheck/washington) [West Virginia](https://joinotto.com/calculator/paycheck/west-virginia) [Wisconsin](https://joinotto.com/calculator/paycheck/wisconsin) [Wyoming](https://joinotto.com/calculator/paycheck/wyoming)
 
-### Why Choose Otto AI for Your North Dakota Paycheck Calculations?
-
-*   Up-to-date tax rates: Fully compliant with 2025 federal and North Dakota tax guidelines
-*   Customizable inputs: Hourly or salaried, one job or multiple, dependents or none—Otto AI adjusts accordingly
-*   Easy to use: Built for individuals, contractors, and employees alike
-*   Mobile and desktop friendly: Calculate your paycheck anytime, anywhere
-*   Complete transparency: See where every dollar goes—taxes, benefits, and contributions
-
-Whether you're negotiating a salary, comparing job offers, or planning your monthly budget, Otto AI North Dakota paycheck tax calculator puts you in control of your earnings.
-
-From Formation to Tax Filing,
-
-Otto AI Takes Care of It All
------------------------------------------------------------
+## From Formation to Tax Filing, Otto AI Takes Care of It All
 
 Everything you need to manage, organize, and grow your business with ease.
 
-North Dakota Paycheck Calculator FAQs
--------------------------------------
+### [Entity Management](https://joinotto.com/entity-management)
+
+Easily handle formation, incorporation, S Corp setup, and compliance.
+
+### [Invoicing](https://joinotto.com/invoicing)
+
+Create, send, and manage invoices. Track payments and assure timely cash flow.
+
+### [Bookkeeping](https://joinotto.com/bookkeeping)
+
+Automate your bookkeeping, track expenses, and stay tax-ready year-round.
+
+### [Taxes](https://joinotto.com/tax)
+
+Simplify your taxes with automated tracking, write-off identification, and accurate estimations.
+
+### [Reports](https://joinotto.com/reporting)
+
+Get clear, real-time financial insights and professional-grade reports for your business.
+
+### [AI Accounting Software](https://joinotto.com/accounting)
+
+All in one accounting software for small businesses to handle your books, taxes, invoices, and contracts.
+
+## North Dakota Paycheck Calculator FAQs
 
 North Dakota’s state income tax rates range from 1.10% to 2.90%, depending on your taxable income bracket and filing status.
 
@@ -153,9 +151,6 @@ Absolutely. You can enter pre-tax deductions like 401(k), health insurance, HSA/
 
 Using Otto AI North Dakota paycheck calculator, just input your salary, pay frequency, and deductions. The tool will show you your net monthly, biweekly, or weekly pay after all federal and state taxes.
 
-Streamline Accounting, Invoicing, and Contracts with Otto AI
-------------------------------------------------------------
+## Streamline Accounting, Invoicing, and Contracts with Otto AI
 
 Start using Otto AI today to send professional invoices, manage your contracts, and keep your accounting organized—all in one powerful platform.
-
-[Go Home](https://paycheck-calculator-updated.pages.dev/)

@@ -1,9 +1,10 @@
-Title: Arkansas Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Arkansas (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-ar
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Arkansas photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deduct the full cost of your professional equipment and essential accessories as allowed by Arkansas and federal law.
 
@@ -42,8 +42,7 @@ Deduct business-related software (Adobe Creative Cloud, Lightroom, Capture One) 
 
 $
 
-Studio or Office Space
-----------------------
+## Studio or Office Space
 
 Deduct expenses for your physical studio or home office used for business.
 
@@ -65,8 +64,7 @@ Premiums for liability, equipment, and errors & omissions insurance are deductib
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deduct business travel and transportation costs for shoots and meetings.
 
@@ -82,8 +80,7 @@ Deduct airfare, lodging, rental cars, ride-shares, parking, and 50% of meals for
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deduct payments to second shooters, editors, and freelance support.
 
@@ -93,8 +90,7 @@ Payments to assistants, editors, and second shooters are deductible. Issue Form 
 
 $
 
-Training & Education
---------------------
+## Training & Education
 
 Deduct costs to improve your skills and stay current in the industry.
 
@@ -110,8 +106,7 @@ Dues for organizations (PPA, ASMP) and subscriptions to trade publications or on
 
 $
 
-Marketing & Website
--------------------
+## Marketing & Website
 
 Deduct costs to promote your business and attract clients.
 
@@ -121,8 +116,7 @@ Deduct costs for online ads (Google, Facebook, Instagram), business cards, websi
 
 $
 
-Business Insurance
-------------------
+## Business Insurance
 
 Deduct insurance premiums that protect your business and equipment.
 
@@ -132,8 +126,7 @@ Premiums for liability, equipment, and errors & omissions insurance are deductib
 
 $
 
-Licensing & Permits
--------------------
+## Licensing & Permits
 
 Deduct required permits and fees for legal business operation.
 
@@ -143,8 +136,7 @@ Arkansas requires a sales tax permit (fee deductible) for photographers selling 
 
 $
 
-Props & Supplies
-----------------
+## Props & Supplies
 
 Deduct props, backdrops, and consumable supplies.
 
@@ -154,8 +146,7 @@ Deduct props, backdrops, and consumables (printer ink, photo paper, packaging) i
 
 $
 
-Financial Expenses
-------------------
+## Financial Expenses
 
 Deduct business-related bank fees, interest, and processing costs.
 
@@ -165,8 +156,7 @@ Deduct business bank account fees, credit card processing fees, and interest on 
 
 $
 
-Arkansas-Specific Tax Rules
----------------------------
+## Arkansas-Specific Tax Rules
 
 Key Arkansas rules for photographer taxes and compliance.
 

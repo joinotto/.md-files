@@ -1,79 +1,64 @@
-Title: Arizona Paycheck Calculator | Estimate AZ Take-Home Pay
+# Arizona Paycheck Calculator
 
-URL Source: https://joinotto.com/calculator/paycheck/arizona
+Use Otto AI Arizona paycheck calculator to determine how much of your salary or hourly wage you’ll keep after taxes.
 
-Markdown Content:
-Use Otto AI Arizona paycheck calculator to estimate your take-home pay after taxes. Accurate, fast & updated for 2025 tax rates in AZ.
+## WORK INFO
 
-Type Hourly Salary
-
-Annual Salary
+Type
 
 $
 
-$20K$200K
+$20K $200K
+
+$
 
 Your estimated semi-monthly take home pay:
 
-$2,119.27
+$1,977.69
 
 ### Paycheck Breakdown
 
-Gross Pay (semi-monthly):$2600.00
+Gross Pay (semi-monthly): $2,414.67
 
-Federal Income Tax:-$232.04
+Federal Income Tax:-207.09
 
-Social Security (6.2%):-$161.20
+Social Security (6.2%):-149.71
 
-Medicare (1.45%):-$37.70
+Medicare (1.45%):-35.01
 
-State Income Tax:-$49.79
+State Income Tax:-45.16
 
-Net Pay (semi-monthly):$2119.27
+Pre-tax Deductions:-0.00
+
+Post-tax Deductions:-0.00
+
+Net Pay (semi-monthly): $1,977.69
 
 #### Annual Summary
 
-Gross:$62,400
+Gross:$57,952
 
-Net:$50,862.4
+Net:$47,465
 
-Total Taxes:$11,537.6
+Total Taxes:$10,487
 
-Effective Rate:18.5%
+Effective Rate:18.1%
 
-Disclaimer: This calculator provides estimates for informational purposes only. Actual paycheck amounts may vary based on additional factors and local regulations. For precise calculations, consult a tax or payroll professional.
+## Where is your money going?
 
-Where is your money going?
---------------------------
-
-*   FICA and State Insurance Taxes
-*   Post-Tax Deductions
-*   Take Home Salary
-*   Taxes
-
-Gross Paycheck: $
-
-2600
+Gross Paycheck: $2,415
 
 Taxes
 
-18.5
+18.1%
 
-%
-
-$
-
-481
+$437
 
 FICA and State Insurance Taxes
 
-7.7
+7.6%
 
-%
-
-$
-
-199
+$185
 
 Post-Tax Deductions
 
@@ -83,88 +68,76 @@ $0
 
 Take Home Salary
 
-81.5
+81.9%
 
-%
+$1,978
 
-$
+Disclaimer: This calculator provides estimates for informational purposes only. Actual paycheck amounts may vary based on additional factors and local regulations. For precise calculations, consult a tax or payroll professional.
 
-2119
+## Most Paycheck Friendly Places
 
-Paycheck Calculator By States
------------------------------
+Explore an interactive map view of paycheck friendliness across the U.S. using official county data from the U.S. Census ACS and USDA ERS. Toggle between ranking criteria to see how income growth, purchasing power, unemployment, and semi-monthly paycheck levels shape local results.
 
-Arizona Paycheck Calculator
----------------------------
+Currently showing
 
-Whether you're starting a new job in Arizona or just want to understand how much you'll take home each pay period, Otto AI Arizona paycheck calculator helps you quickly estimate your net income after taxes and deductions.
+**Paycheck Friendliness (2025)** Arizona
 
-Otto AI interactive map highlights the most paycheck friendly counties across the U.S. Zoom between states and the national map to see specific data points for each region, or toggle between the four ranking criteria in our analysis to visualize how each factor impacts the rankings, including Semi-Monthly Paycheck, Purchasing Power, Unemployment Rate, and Income Growth.
+[Back to US Map](https://joinotto.com/calculator/paycheck)
 
-### Understanding Your Arizona Paycheck
+Least
 
-Your gross income is just the start. What really matters is your net pay — what's left after taxes and deductions. Otto AI paycheck calculator Arizona provides a full breakdown including:
+Most
 
-*   Federal income tax
-*   FICA taxes (Social Security + Medicare)
-*   Arizona state income tax
-*   Voluntary deductions (401(k), insurance, etc.)
+### Top 10 Arizona Counties for Paycheck Friendliness (2025)
 
-Stay informed about your actual earnings with our smart and simple AZ paycheck calculator.
+2025 edition. Income and rent use ACS 2024; unemployment uses USDA county data for 2023.
 
-### How to Calculate Your Take-Home Pay in Arizona
+| Rank | County, State | Income Growth | Purchasing Power | Unemployment Rate | Semi-Monthly Paycheck | Score |
+|---|---|---|---|---|---|---|
+| 1 | Greenlee, AZ | -5.42% | 4.58 | 2.90% | $2,965.17 | 66.34 |
+| 2 | Maricopa, AZ | 4.42% | 2.18 | 3.40% | $3,720.83 | 53.60 |
+| 3 | Graham, AZ | 0.00% | 3.00 | 3.70% | $2,805.21 | 45.47 |
+| 4 | Pinal, AZ | 3.45% | 2.18 | 4.10% | $3,344.42 | 44.34 |
+| 5 | Yavapai, AZ | 5.31% | 2.15 | 3.60% | $2,900.54 | 42.64 |
+| 6 | Pima, AZ | 3.51% | 2.42 | 3.80% | $2,929.79 | 42.10 |
+| 7 | Coconino, AZ | 4.61% | 2.06 | 4.20% | $3,040.25 | 40.55 |
+| 8 | Gila, AZ | 4.90% | 2.51 | 4.30% | $2,582.75 | 35.01 |
+| 9 | Yuma, AZ | 4.07% | 2.64 | 13.20% | $2,619.83 | 33.00 |
+| 10 | Santa Cruz, AZ | 2.99% | 2.78 | 7.60% | $2,300.71 | 26.47 |
 
-Otto AI Arizona tax calculator helps you understand your paycheck by walking you through these key steps:
+## Paycheck Calculator By States
 
-*   Start with Your Gross Pay
+[Alabama](https://joinotto.com/calculator/paycheck/alabama) [Alaska](https://joinotto.com/calculator/paycheck/alaska) [Arizona](https://joinotto.com/calculator/paycheck/arizona) [Arkansas](https://joinotto.com/calculator/paycheck/arkansas) [California](https://joinotto.com/calculator/paycheck/california) [Colorado](https://joinotto.com/calculator/paycheck/colorado) [Connecticut](https://joinotto.com/calculator/paycheck/connecticut) [Delaware](https://joinotto.com/calculator/paycheck/delaware) [District of Columbia](https://joinotto.com/calculator/paycheck/district-of-columbia) [Florida](https://joinotto.com/calculator/paycheck/florida) [Georgia](https://joinotto.com/calculator/paycheck/georgia) [Hawaii](https://joinotto.com/calculator/paycheck/hawaii) [Idaho](https://joinotto.com/calculator/paycheck/idaho) [Illinois](https://joinotto.com/calculator/paycheck/illinois) [Indiana](https://joinotto.com/calculator/paycheck/indiana) [Iowa](https://joinotto.com/calculator/paycheck/iowa) [Kansas](https://joinotto.com/calculator/paycheck/kansas) [Kentucky](https://joinotto.com/calculator/paycheck/kentucky) [Louisiana](https://joinotto.com/calculator/paycheck/louisiana) [Maine](https://joinotto.com/calculator/paycheck/maine) [Maryland](https://joinotto.com/calculator/paycheck/maryland) [Massachusetts](https://joinotto.com/calculator/paycheck/massachusetts) [Michigan](https://joinotto.com/calculator/paycheck/michigan) [Minnesota](https://joinotto.com/calculator/paycheck/minnesota) [Mississippi](https://joinotto.com/calculator/paycheck/mississippi) [Missouri](https://joinotto.com/calculator/paycheck/missouri) [Montana](https://joinotto.com/calculator/paycheck/montana) [Nebraska](https://joinotto.com/calculator/paycheck/nebraska) [Nevada](https://joinotto.com/calculator/paycheck/nevada) [New Hampshire](https://joinotto.com/calculator/paycheck/new-hampshire) [New Jersey](https://joinotto.com/calculator/paycheck/new-jersey) [New Mexico](https://joinotto.com/calculator/paycheck/new-mexico) [New York](https://joinotto.com/calculator/paycheck/new-york) [North Carolina](https://joinotto.com/calculator/paycheck/north-carolina) [North Dakota](https://joinotto.com/calculator/paycheck/north-dakota) [Ohio](https://joinotto.com/calculator/paycheck/ohio) [Oklahoma](https://joinotto.com/calculator/paycheck/oklahoma) [Oregon](https://joinotto.com/calculator/paycheck/oregon) [Pennsylvania](https://joinotto.com/calculator/paycheck/pennsylvania) [Rhode Island](https://joinotto.com/calculator/paycheck/rhode-island) [South Carolina](https://joinotto.com/calculator/paycheck/south-carolina) [South Dakota](https://joinotto.com/calculator/paycheck/south-dakota) [Tennessee](https://joinotto.com/calculator/paycheck/tennessee) [Texas](https://joinotto.com/calculator/paycheck/texas) [Utah](https://joinotto.com/calculator/paycheck/utah) [Vermont](https://joinotto.com/calculator/paycheck/vermont) [Virginia](https://joinotto.com/calculator/paycheck/virginia) [Washington](https://joinotto.com/calculator/paycheck/washington) [West Virginia](https://joinotto.com/calculator/paycheck/west-virginia) [Wisconsin](https://joinotto.com/calculator/paycheck/wisconsin) [Wyoming](https://joinotto.com/calculator/paycheck/wyoming)
 
-Input your annual salary or hourly wage, hours worked per week, and pay frequency.
-*   Federal Taxes
-
-Otto AI estimates your federal income tax using up-to-date IRS tax brackets.
-*   FICA Withholdings
-
-You’ll pay 6.2% toward Social Security and 1.45% toward Medicare—totaling 7.65% of your gross wages.
-*   Arizona State Tax
-
-Arizona uses a flat state income tax rate. Our Arizona tax calculator reflects current rates and helps estimate your state withholding accurately.
-*   Optional Deductions
-
-Add pre-tax contributions (like retirement plans or HSAs) and post-tax deductions for a personalized result.
-
-### Arizona Income Tax Overview
-
-Arizona's income tax rates range from 2.59% to 4.5%. The state also has local taxes in some areas. Use our calculator to estimate your take-home pay.
-
-### $30 an Hour is How Much a Year After Taxes in Arizona?
-
-If you earn $30 an hour and work full time in Arizona (40 hours/week, 52 weeks/year), your annual gross salary is $62,400. After federal and state deductions, your take-home pay will be lower — and Otto AI helps you calculate that amount instantly.
-
-### Why Use Otto AI Arizona Take-Home Pay Calculator?
-
-*   Instant results, no guesswork
-*   Up-to-date tax rates
-*   Works for hourly or salaried employees
-*   Helps you plan for tax season and budget accurately
-*   Whether you're relocating, starting a new job, or reviewing your finances, the Arizona paycheck calculator from Otto AI gives you the insights you need.
-
-From Formation to Tax Filing,
-
-Otto AI Takes Care of It All
------------------------------------------------------------
+## From Formation to Tax Filing, Otto AI Takes Care of It All
 
 Everything you need to manage, organize, and grow your business with ease.
 
-### Entity Management
+### [Entity Management](https://joinotto.com/entity-management)
 
 Easily handle formation, incorporation, S Corp setup, and compliance.
 
-![Image 1: AI Accounting](https://assets.joinotto.com/entity-management-1mage.webp)
+### [Invoicing](https://joinotto.com/invoicing)
 
-[### Invoicing Create, send, and manage invoices. Track payments and assure timely cash flow. ![Image 2: Invoicing](https://assets.joinotto.com/otto-invoice-image.webp)](https://joinotto.com/invoicing)[### Bookkeeping Automate your bookkeeping, track expenses, and stay tax-ready year-round. ![Image 3: Bookkeeping](https://assets.joinotto.com/otto-bookkeeping-image.webp)](https://joinotto.com/bookkeeping)[### Taxes Simplify your taxes with automated tracking, write-off identification, and accurate estimations. ![Image 4: Taxes](https://assets.joinotto.com/otto-tax-image.webp)](https://joinotto.com/tax)[### Reports Get clear, real-time financial insights and professional-grade reports for your business. ![Image 5: Reports](https://assets.joinotto.com/otto-report-image.webp)](https://joinotto.com/reporting)[### AI Accounting Software All in one accounting software for small businesses to handle your books, taxes, invoices, and contracts. ![Image 6: AI Accounting](https://assets.joinotto.com/entity-management-1mage.webp)](https://joinotto.com/accounting)
+Create, send, and manage invoices. Track payments and assure timely cash flow.
 
-Arizona Paycheck Calculator FAQs
---------------------------------
+### [Bookkeeping](https://joinotto.com/bookkeeping)
+
+Automate your bookkeeping, track expenses, and stay tax-ready year-round.
+
+### [Taxes](https://joinotto.com/tax)
+
+Simplify your taxes with automated tracking, write-off identification, and accurate estimations.
+
+### [Reports](https://joinotto.com/reporting)
+
+Get clear, real-time financial insights and professional-grade reports for your business.
+
+### [AI Accounting Software](https://joinotto.com/accounting)
+
+All in one accounting software for small businesses to handle your books, taxes, invoices, and contracts.
+
+## Arizona Paycheck Calculator FAQs
 
 Arizona withholds a flat 2.5% income tax, plus federal taxes and FICA contributions.
 
@@ -178,9 +151,6 @@ Otto AI allows you to add pre-tax deductions so your results reflect actual take
 
 Otto AI uses up-to-date tax brackets and deduction rules to ensure your paycheck estimate is as accurate as possible.
 
-Streamline Accounting, Invoicing, and Contracts with Otto AI
-------------------------------------------------------------
+## Streamline Accounting, Invoicing, and Contracts with Otto AI
 
 Start using Otto AI today to send professional invoices, manage your contracts, and keep your accounting organized—all in one powerful platform.
-
-[Go Home](https://paycheck-calculator-updated.pages.dev/)

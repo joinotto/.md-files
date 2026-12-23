@@ -1,89 +1,71 @@
-Title: Sign PDFs Online | Free PDF Signature Tool Ireland
+# Sign PDF Documents in Ireland — Free Digital Tool
 
-URL Source: https://joinotto.com/en-ie/sign-pdf
+Built for Irish freelancers. Otto AI helps Irish creators sign PDFs, manage contracts, and track income in EUR.
 
-Markdown Content:
-Quickly add a digital signature to any PDF document, secure, free, and no sign-up required.
+## PDF Signature Tool
 
-Sign PDFs Online | Free PDF Signature Tool Ireland
+SIGN & MODIFY
 
 📄
 
 Drop your PDF file here or click to browse
 
-Supports PDF files up to 10MB
+Supports PDF files up to 10MB for immediate signing
 
-Page 1 of 1 Zoom: 100%
+Page 1 of 1
 
-📷
+Zoom: 100%
 
-Click to upload signature image
-
-PNG, JPG, or GIF files
-
-Sign PDFs on Phone, Tablet, or Desktop
---------------------------------------
+## Freelancer PDF Signing from Any Device
 
 Upload any PDF document, add your digital signature, and download the signed file instantly. No printing, scanning, or mailing required.
 
-### Digital PDF Signing Made Simple
+### Hassle-Free PDF Signing for Freelancers
 
-Our PDF signature tool simplifies document signing. Upload your PDF, place your signature, and download the completed document immediately—no printing or scanning required.
+Effortlessly sign your PDFs using our tool. Upload, sign, and download instantly—no printers or scanners required.
 
-*   Upload any PDF file directly from your device
+* Seamlessly upload PDF files from any device
+* Select to draw, type, or upload your signature
+* Download your signed PDF immediately
+* 100% free—no account necessary
 
-*   Draw, type, or upload your signature
+### All-In-One PDF Form Filler and Signature Tool
 
-*   Download your signed document instantly
+Use Otto AI to fill and sign PDFs effortlessly. Insert text, dates, and checkmarks with ease.
 
-*   Free to use with no account required
+* Easily add forms, dates, check marks, or notes
+* Place signatures exactly where needed
+* Perfect for contracts, applications, waivers, and more
+* Boost efficiency—eliminate paperwork hassles
 
-![Image 1: Otto AI Bookkeeping Software](https://assets.joinotto.com/bookkeeping-section-1.webp)
+### Trustworthy Digital Signing for Freelancers
 
-![Image 2: Bookkeeping Status](https://assets.joinotto.com/bookkeeping-software-section-2.webp)
+Experience total privacy with secure local file processing. Your data never leaves your device.
 
-### Complete PDF Form Filler and Signer
+* Ensure security with local file processing
+* Your data is never stored or shared
+* Ideal for legal papers, freelance contracts, NDAs
+* Sign with peace of mind every time
 
-Complete forms and add signatures in one tool. Otto AI lets you fill out PDF forms with text, dates, and checkmarks before signing your document.
+### Sign PDFs Anywhere, Anytime with Ease
 
-*   Fill out forms, add dates, checkmarks, or notes
+Sign PDFs effortlessly on any device. Otto AI works flawlessly across desktops, tablets, and mobiles without additional software.
 
-*   Place signatures exactly where needed
+* Fully compatible with Chrome, Safari, Firefox, and more
+* Draw signatures easily on touchscreens
+* Mobile-optimized—sign PDFs anytime, anywhere
+* Enjoy 24/7 free access
 
-*   Works on contracts, applications, waivers, and more
+### Streamline Freelance Contracts & Agreements in Ireland
 
-*   Save time and skip the paperwork hassle
+For freelancers and self-employed creators in Ireland, managing client agreements, proposals, and invoices in EUR requires fast, reliable document signing. Under local e-signature regulations like the Electronic Commerce Act 2000 and EU eIDAS, digital PDF signatures are legally binding.
 
-### Trusted Secure Digital Signatures
+* Legally compliant PDF signatures in Ireland
+* Faster contract turnaround for payments in EUR
+* Zero installation — 100% browser-based security
+* Free for independent contractors & small business owners
 
-Your documents are protected with secure local processing. Otto AI processes files in your browser without uploading them to servers, ensuring complete privacy.
-
-*   Fully secure with local file processing
-
-*   No data stored or shared ever
-
-*   Ideal for legal forms, freelance contracts, NDAs
-
-*   Peace of mind with every signature
-
-![Image 3: AI Expense Tracking](https://assets.joinotto.com/financial-visibility-bookkeeping-section-3.webp)
-
-![Image 4: Financial Insights](https://assets.joinotto.com/real-team-bookkeeping-section-4.webp)
-
-### Sign PDFs on Any Device
-
-Sign PDFs from any device, anywhere. Otto AI works seamlessly on desktop computers, tablets, and smartphones without requiring any software installation.
-
-*   Compatible with Chrome, Safari, Firefox, and more
-
-*   Touchscreen-friendly for drawing signatures
-
-*   Mobile-optimized for signing on the go
-
-*   Always free and accessible 24/7
-
-3-Step Guide to Signing PDFs Online
------------------------------------
+## Simple 3-Step PDF Signing Process
 
 Upload your PDF, add your signature, and download the signed document in seconds with our intuitive PDF signing tool, no printer or scanner required.
 
@@ -91,113 +73,22 @@ Upload your PDF, add your signature, and download the signed document in seconds
 
 Step
 
-Select Your PDF Document
+Choose Your PDF File
 
-Click "Sign PDF" and upload your document directly from your device. Otto AI supports all PDF formats and works with contracts, forms, applications, and more.
+Upload your contract, invoice, or PDF form directly from your device in Ireland with zero sign-up required.
 
 2
 
 Step
 
-Sign Your Document
+Add Your Digital Signature
 
-Draw your signature with a mouse or finger, type your name, or upload a pre-saved signature image. Position it exactly where needed on your document.
+Draw, type, or upload your digital signature to execute contracts with clients paying in EUR.
 
 3
 
 Step
 
-Save Your Signed PDF
+Download Your Completed PDF
 
-Once satisfied with your signature placement, download your signed PDF instantly. Use it for contracts, legal documents, or any business paperwork.
-
-One Platform: From Entity Setup 
-
-to Closing Reports
-----------------------------------------------------
-
-Comprehensive financial solutions for your business needs.
-
-Sign PDF FAQs
--------------
-
-### Is there a free way to sign PDFs online?
-
-
-
-Absolutely. Otto AI's free PDF signature tool lets you sign documents online at no cost. Upload your PDF, place your signature, and get your signed file in seconds.
-
-### Will my PDFs be secure when signing online?
-
-
-
-Your documents are completely secure. All processing happens locally in your browser, so your PDFs never leave your device or get stored on any server.
-
-### Do I need to print and scan documents to sign them?
-
-
-
-No registration necessary. You can use Otto AI's PDF signing tool right away without creating an account or providing any personal details.
-
-### What signature options are available?
-
-
-
-Otto AI offers multiple signature methods: type your name with different fonts, draw your signature with a mouse or finger, or upload an existing signature image.
-
-### Can I edit PDF forms before signing?
-
-
-
-Yes, you can fill out PDF forms with Otto AI. Add text, dates, checkboxes, and other fields before adding your signature to complete the document.
-
-### Must I register before using the PDF signer?
-
-
-
-Not at all. Otto AI's PDF signing tool works immediately without any sign-up, registration, or account creation required.
-
-### Will it work on my mobile phone?
-
-
-
-Yes, Otto AI is designed for mobile devices. You can sign PDFs on your phone or tablet using any web browser without installing an app.
-
-### What PDF documents can be signed?
-
-
-
-You can sign any PDF document including contracts, forms, applications, legal papers, tax forms, and other official documents. Otto AI supports all standard PDF formats.
-
-[![Image 5](https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg)![Image 6: Made in Webflow](https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg)](https://webflow.com/?utm_campaign=brandjs)
-
-Your PDF is ready
------------------
-
-Enter your details to download your signed document.
-
- We'll also save it to your Otto workspace for future reuse.
-
-### Unlock a complete signing workflow
-
-When you download, you also unlock these free tools inside Otto AI.
-
-*   Unlimited PDF Signing
-
-Sign any PDF. Add your signature, dates, initials and fields instantly.
-
-*   Automation and AI Assistance
-
-Auto-fill contracts. Let AI prepare templates. Get reminders for pending signatures.
-
-*   Document Organization
-
-Keep all your signed and unsigned PDFs organized by client or project.
-
-*   Contracts and eSignatures
-
-Generate contracts. Reuse your saved signature. Get documents signed faster.
-
-[Explore my free Otto tools](https://app.joinotto.com/auth/signup?utm_source=sign-pdf&utm_medium=pop-up&utm_campaign=pdf-download)
-
-[![Image 7](https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg)![Image 8: Made in Webflow](https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg)](https://webflow.com/?utm_campaign=brandjs)
+Instantly download your signed, legally compliant PDF document ready to send to clients across Ireland and globally.

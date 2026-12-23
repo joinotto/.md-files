@@ -1,9 +1,10 @@
-Title: Hawaii Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Hawaii (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-hi
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Hawaii photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Cameras
 
@@ -46,8 +46,7 @@ Props, backdrops, memory cards, batteries, printer ink, photo paper, and other c
 
 $
 
-Studio or Office Space
-----------------------
+## Studio or Office Space
 
 Studio rent and utilities
 
@@ -61,8 +60,7 @@ If you use part of your home exclusively and regularly for business, you may ded
 
 $
 
-Travel and Transportation
--------------------------
+## Travel and Transportation
 
 Mileage and vehicle expenses
 
@@ -76,8 +74,7 @@ Airfare (including inter-island flights), hotels, car rentals, baggage shipping,
 
 $
 
-Subcontractors and Assistants
------------------------------
+## Subcontractors and Assistants
 
 Second shooters, assistants, and editors
 
@@ -85,8 +82,7 @@ Payments to second shooters, assistants, editors, and other independent contract
 
 $
 
-Training, Education, and Professional Development
--------------------------------------------------
+## Training, Education, and Professional Development
 
 Workshops, courses, and conferences
 
@@ -100,8 +96,7 @@ Dues for organizations (PPA, ASMP), trade publications, and online learning plat
 
 $
 
-Marketing, Advertising, and Website Costs
------------------------------------------
+## Marketing, Advertising, and Website Costs
 
 Advertising and promotional materials
 
@@ -115,8 +110,7 @@ Website design, hosting, domain registration, gallery platforms, and SEO service
 
 $
 
-Business Insurance
-------------------
+## Business Insurance
 
 Liability, equipment, and business property insurance
 
@@ -124,8 +118,7 @@ Premiums for business liability, equipment, errors & omissions, and property ins
 
 $
 
-Licensing, Permits, and Professional Fees
------------------------------------------
+## Licensing, Permits, and Professional Fees
 
 Hawaii GET license and annual fees
 
@@ -145,8 +138,7 @@ Fees paid to accountants, attorneys, and bookkeepers for business services are f
 
 $
 
-Taxes Paid
-----------
+## Taxes Paid
 
 Hawaii GET and use tax
 
@@ -160,8 +152,7 @@ Payroll taxes, unemployment insurance, and temporary disability insurance paid f
 
 $
 
-Bank Fees, Loan Interest, and Financial Expenses
-------------------------------------------------
+## Bank Fees, Loan Interest, and Financial Expenses
 
 Bank fees and merchant processing
 
@@ -175,8 +166,7 @@ Interest paid on business loans or equipment financing is deductible. Hawaii fol
 
 $
 
-Depreciation and Section 179
-----------------------------
+## Depreciation and Section 179
 
 Section 179 expensing and depreciation
 
@@ -190,8 +180,7 @@ Hawaii offers a 4% Capital Goods Excise Tax Credit for qualifying business equip
 
 $
 
-State-Specific Tax Rules
-------------------------
+## State-Specific Tax Rules
 
 GET on digital goods and services
 
@@ -211,8 +200,7 @@ Hawaii offers a refundable film tax credit (22% on Oahu, 27% on Neighbor Islands
 
 $
 
-Record-Keeping and Compliance
------------------------------
+## Record-Keeping and Compliance
 
 Documentation and IRS forms
 

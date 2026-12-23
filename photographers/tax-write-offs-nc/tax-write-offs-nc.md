@@ -1,9 +1,10 @@
-Title: North Carolina Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in North Carolina (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-nc
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how North Carolina photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -42,8 +42,7 @@ As of July 1, 2024, NC no longer requires photographers to pay the $50 annual st
 
 $
 
-Vehicle Expenses
-----------------
+## Vehicle Expenses
 
 Deductions for vehicle expenses
 
@@ -71,8 +70,7 @@ Trips to regular work locations are non-deductible commuting. Drives from home o
 
 $
 
-Business Travel
----------------
+## Business Travel
 
 Deductions for business-related travel
 
@@ -100,8 +98,7 @@ Use federal per diem rates or keep actual receipts. NC allows either approach. M
 
 $
 
-Home Office Deduction
----------------------
+## Home Office Deduction
 
 Deductions for home office deduction
 
@@ -129,8 +126,7 @@ Renters can deduct office portion of rent, utilities, and renters insurance. NC 
 
 $
 
-Studio & Outside Office Expenses
---------------------------------
+## Studio & Outside Office Expenses
 
 Deductions for studio & outside office expenses
 
@@ -158,8 +154,7 @@ Local property taxes on studio equipment or lease-related fees are deductible. N
 
 $
 
-Supplies, Props & Small Equipment
----------------------------------
+## Supplies, Props & Small Equipment
 
 Deductions for supplies, props & small equipment
 
@@ -187,8 +182,7 @@ Most NC photographers can expense supplies immediately if average gross receipts
 
 $
 
-Marketing, Advertising & Website
---------------------------------
+## Marketing, Advertising & Website
 
 Deductions for marketing, advertising & website
 
@@ -216,8 +210,7 @@ Booth fees are advertising expenses; travel and lodging to shows count under tra
 
 $
 
-Education & Professional Development
-------------------------------------
+## Education & Professional Development
 
 Deductions for education & professional development
 
@@ -245,8 +238,7 @@ Dues to PPA, WPPI, and other professional groups are deductible unless used for 
 
 $
 
-Insurance (Liability, Equipment & Health)
------------------------------------------
+## Insurance (Liability, Equipment & Health)
 
 Deductions for insurance
 
@@ -274,8 +266,7 @@ If you work from home, allocate a portion of homeowners or renters insurance to 
 
 $
 
-Contract Labor & Hiring Assistants
-----------------------------------
+## Contract Labor & Hiring Assistants
 
 Deductions for contract labor & hiring assistants
 
@@ -303,8 +294,7 @@ Intern stipends are deductible if paid. Payroll and contractor payment software/
 
 $
 
-Business Meals & Entertainment
-------------------------------
+## Business Meals & Entertainment
 
 Deductions for business meals & entertainment
 
@@ -332,8 +322,7 @@ Meals ≥ $75 require a receipt; smaller amounts still need notes. Document who,
 
 $
 
-Miscellaneous & Other Deductions
---------------------------------
+## Miscellaneous & Other Deductions
 
 Deductions for miscellaneous expenses
 

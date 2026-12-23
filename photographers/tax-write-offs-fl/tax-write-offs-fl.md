@@ -1,9 +1,10 @@
-Title: Florida Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Florida (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-fl
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Florida photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -42,8 +42,7 @@ Florida counties assess tangible personal property (TPP) tax on business equipme
 
 $
 
-Studio/Office Rent, Utilities & Insurance FL
---------------------------------------------
+## Studio/Office Rent, Utilities & Insurance FL
 
 Deductions for studio and office expenses in FL
 
@@ -71,8 +70,7 @@ Premiums for business liability, gear insurance, and renters insurance are fully
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -106,8 +104,7 @@ If renting a car in Florida for business, you’ll pay a $2/day rental surcharge
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors and assistants
 
@@ -141,8 +138,7 @@ Florida allows you to deduct wages paid to a spouse or child in your business, f
 
 $
 
-Training, Education & Professional Development
-----------------------------------------------
+## Training, Education & Professional Development
 
 Deductions for training, education & professional development
 
@@ -176,8 +172,7 @@ College classes may qualify if they maintain your current profession. Florida do
 
 $
 
-Marketing, Advertising & Website Cost
--------------------------------------
+## Marketing, Advertising & Website Cost
 
 Deductions for marketing, advertising & website cost
 
@@ -211,8 +206,7 @@ If you sell ad-related products (e.g., branded prints, promo DVDs), you must col
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing & permits
 
@@ -246,8 +240,7 @@ LLCs and corporations pay annual state fees: $138.75 for LLCs, $150 for corps. T
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for props, backdrops & consumable supplies
 
@@ -281,8 +274,7 @@ Business-use items like pens, paper, and folders are deductible. Florida treats 
 
 $
 
-Bank Fees, Loan Interest & Financial Expenses
----------------------------------------------
+## Bank Fees, Loan Interest & Financial Expenses
 
 Deductions for bank fees, loan interest & financial expenses
 

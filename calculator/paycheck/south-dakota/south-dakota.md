@@ -1,17 +1,16 @@
-Title: South Dakota Paycheck Calculator | Estimate Take-Home Pay
+# South Dakota Paycheck Calculator
 
-URL Source: https://joinotto.com/calculator/paycheck/south-dakota
+Otto AI South Dakota paycheck calculator is a simple and accurate tool that breaks down your gross pay, federal deductions, and contributions to give you a clear estimate of your net income.
 
-Markdown Content:
-Use Otto AI South Dakota paycheck calculator to estimate your net pay. No state income tax. Includes federal taxes, Social Security, and pre-tax deductions.
+## WORK INFO
 
-Type Hourly Salary
-
-Annual Salary
+Type
 
 $
 
-$20K$200K
+$20K $200K
+
+$
 
 Your estimated semi-monthly take home pay:
 
@@ -19,59 +18,47 @@ $2,022.85
 
 ### Paycheck Breakdown
 
-Gross Pay (semi-monthly):$2414.67
+Gross Pay (semi-monthly): $2,414.67
 
-Federal Income Tax:-$207.09
+Federal Income Tax:-207.09
 
-Social Security (6.2%):-$149.71
+Social Security (6.2%):-149.71
 
-Medicare (1.45%):-$35.01
+Medicare (1.45%):-35.01
 
-Net Pay (semi-monthly):$2022.85
+State Income Tax:-0.00
+
+Pre-tax Deductions:-0.00
+
+Post-tax Deductions:-0.00
+
+Net Pay (semi-monthly): $2,022.85
 
 #### Annual Summary
 
 Gross:$57,952
 
-Net:$48,548.432
+Net:$48,548
 
-Total Taxes:$9,403.568
+Total Taxes:$9,404
 
 Effective Rate:16.2%
 
-Disclaimer: This calculator provides estimates for informational purposes only. Actual paycheck amounts may vary based on additional factors and local regulations. For precise calculations, consult a tax or payroll professional.
+## Where is your money going?
 
-Where is your money going?
---------------------------
-
-*   FICA and State Insurance Taxes
-*   Post-Tax Deductions
-*   Take Home Salary
-*   Taxes
-
-Gross Paycheck: $
-
-2415
+Gross Paycheck: $2,415
 
 Taxes
 
-16.2
+16.2%
 
-%
-
-$
-
-392
+$392
 
 FICA and State Insurance Taxes
 
-7.6
+7.6%
 
-%
-
-$
-
-185
+$185
 
 Post-Tax Deductions
 
@@ -81,68 +68,76 @@ $0
 
 Take Home Salary
 
-83.8
+83.8%
 
-%
+$2,023
 
-$
+Disclaimer: This calculator provides estimates for informational purposes only. Actual paycheck amounts may vary based on additional factors and local regulations. For precise calculations, consult a tax or payroll professional.
 
-2023
+## Most Paycheck Friendly Places
 
-Paycheck Calculator By States
------------------------------
+Explore an interactive map view of paycheck friendliness across the U.S. using official county data from the U.S. Census ACS and USDA ERS. Toggle between ranking criteria to see how income growth, purchasing power, unemployment, and semi-monthly paycheck levels shape local results.
 
-South Dakota Paycheck Calculator
---------------------------------
+Currently showing
 
-Wondering how much of your paycheck you'll actually take home in South Dakota? Otto AI South Dakota paycheck calculator is a simple and accurate tool that breaks down your gross pay, federal deductions, and contributions to give you a clear estimate of your net income. With no state income tax, South Dakota is one of the most tax-friendly states for workers. Whether you earn hourly or a salary, Otto AI ensures you get a transparent view of your paycheck.
+**Paycheck Friendliness (2025)** South Dakota
 
-Otto AI interactive map highlights the most paycheck friendly counties across the U.S. Zoom between states and the national map to see specific data points for each region, or toggle between the four ranking criteria in our analysis to visualize how each factor impacts the rankings, including Semi-Monthly Paycheck, Purchasing Power, Unemployment Rate, and Income Growth.
+[Back to US Map](https://joinotto.com/calculator/paycheck)
 
-### What Affects Your Paycheck in South Dakota?
+Least
 
-Although South Dakota doesn't charge state income tax, you'll still see deductions on your paycheck for federal obligations and other withholdings. Otto AI paycheck calculator South Dakota takes all of these into account for a complete picture of your take-home pay.
+Most
 
-*   **Federal Income Tax**
+### Top 10 South Dakota Counties for Paycheck Friendliness (2025)
 
-Federal income taxes are based on IRS tax brackets, which range from 10% to 37% depending on your income and filing status. Otto AI automatically applies the most current brackets and considers your W-4 allowances to accurately calculate your tax liability.
-*   **FICA Taxes**
+2025 edition. Income and rent use ACS 2024; unemployment uses USDA county data for 2023.
 
-Every paycheck includes deductions for: Social Security: 6.2% of your wages up to the IRS wage base limit; Medicare: 1.45% of your wages; Additional Medicare Tax: 0.9% for individuals earning over $200,000. These mandatory federal taxes are applied to all income and are reflected in every pay period.
-*   **Pre-Tax Deductions**
+| Rank | County, State | Income Growth | Purchasing Power | Unemployment Rate | Semi-Monthly Paycheck | Score |
+|---|---|---|---|---|---|---|
+| 1 | Douglas, SD | 10.65% | 4.11 | 1.90% | $3,601.75 | 92.53 |
+| 2 | Stanley, SD | 13.91% | 3.84 | 1.80% | $3,654.67 | 92.32 |
+| 3 | Sanborn, SD | 12.71% | 4.53 | 1.80% | $3,281.25 | 91.41 |
+| 4 | Harding, SD | 7.59% | 6.43 | 1.90% | $3,351.71 | 91.37 |
+| 5 | Hamlin, SD | 4.70% | 4.54 | 1.80% | $3,629.21 | 90.84 |
+| 6 | Marshall, SD | 7.80% | 4.33 | 2.50% | $3,256.50 | 87.46 |
+| 7 | Union, SD | 6.54% | 3.49 | 2.10% | $3,734.83 | 87.34 |
+| 8 | Miner, SD | 4.89% | 4.93 | 1.70% | $3,172.50 | 87.06 |
+| 9 | Kingsbury, SD | 5.38% | 4.50 | 1.90% | $3,083.33 | 85.39 |
+| 10 | Deuel, SD | 4.47% | 5.39 | 2.80% | $3,463.00 | 85.37 |
 
-If you contribute to employer-sponsored plans, your taxable income is lowered, which means less tax is withheld and more net pay for you. These include: 401(k)/403(b) retirement plans; Health Savings Account (HSA); Flexible Spending Account (FSA); Employer-sponsored insurance premiums. Otto AI South Dakota take home pay calculator accounts for all your pre-tax contributions to provide a true estimate of your post-tax pay.
+## Paycheck Calculator By States
 
-### How to Use Otto AI South Dakota Salary Calculator
+[Alabama](https://joinotto.com/calculator/paycheck/alabama) [Alaska](https://joinotto.com/calculator/paycheck/alaska) [Arizona](https://joinotto.com/calculator/paycheck/arizona) [Arkansas](https://joinotto.com/calculator/paycheck/arkansas) [California](https://joinotto.com/calculator/paycheck/california) [Colorado](https://joinotto.com/calculator/paycheck/colorado) [Connecticut](https://joinotto.com/calculator/paycheck/connecticut) [Delaware](https://joinotto.com/calculator/paycheck/delaware) [District of Columbia](https://joinotto.com/calculator/paycheck/district-of-columbia) [Florida](https://joinotto.com/calculator/paycheck/florida) [Georgia](https://joinotto.com/calculator/paycheck/georgia) [Hawaii](https://joinotto.com/calculator/paycheck/hawaii) [Idaho](https://joinotto.com/calculator/paycheck/idaho) [Illinois](https://joinotto.com/calculator/paycheck/illinois) [Indiana](https://joinotto.com/calculator/paycheck/indiana) [Iowa](https://joinotto.com/calculator/paycheck/iowa) [Kansas](https://joinotto.com/calculator/paycheck/kansas) [Kentucky](https://joinotto.com/calculator/paycheck/kentucky) [Louisiana](https://joinotto.com/calculator/paycheck/louisiana) [Maine](https://joinotto.com/calculator/paycheck/maine) [Maryland](https://joinotto.com/calculator/paycheck/maryland) [Massachusetts](https://joinotto.com/calculator/paycheck/massachusetts) [Michigan](https://joinotto.com/calculator/paycheck/michigan) [Minnesota](https://joinotto.com/calculator/paycheck/minnesota) [Mississippi](https://joinotto.com/calculator/paycheck/mississippi) [Missouri](https://joinotto.com/calculator/paycheck/missouri) [Montana](https://joinotto.com/calculator/paycheck/montana) [Nebraska](https://joinotto.com/calculator/paycheck/nebraska) [Nevada](https://joinotto.com/calculator/paycheck/nevada) [New Hampshire](https://joinotto.com/calculator/paycheck/new-hampshire) [New Jersey](https://joinotto.com/calculator/paycheck/new-jersey) [New Mexico](https://joinotto.com/calculator/paycheck/new-mexico) [New York](https://joinotto.com/calculator/paycheck/new-york) [North Carolina](https://joinotto.com/calculator/paycheck/north-carolina) [North Dakota](https://joinotto.com/calculator/paycheck/north-dakota) [Ohio](https://joinotto.com/calculator/paycheck/ohio) [Oklahoma](https://joinotto.com/calculator/paycheck/oklahoma) [Oregon](https://joinotto.com/calculator/paycheck/oregon) [Pennsylvania](https://joinotto.com/calculator/paycheck/pennsylvania) [Rhode Island](https://joinotto.com/calculator/paycheck/rhode-island) [South Carolina](https://joinotto.com/calculator/paycheck/south-carolina) [South Dakota](https://joinotto.com/calculator/paycheck/south-dakota) [Tennessee](https://joinotto.com/calculator/paycheck/tennessee) [Texas](https://joinotto.com/calculator/paycheck/texas) [Utah](https://joinotto.com/calculator/paycheck/utah) [Vermont](https://joinotto.com/calculator/paycheck/vermont) [Virginia](https://joinotto.com/calculator/paycheck/virginia) [Washington](https://joinotto.com/calculator/paycheck/washington) [West Virginia](https://joinotto.com/calculator/paycheck/west-virginia) [Wisconsin](https://joinotto.com/calculator/paycheck/wisconsin) [Wyoming](https://joinotto.com/calculator/paycheck/wyoming)
 
-*   Input your income – Choose hourly or annual salary
-*   Select pay frequency – Weekly, biweekly, semi-monthly, or monthly
-*   Enter your tax filing details – Marital status, dependents, W-4 allowances
-*   Add deductions – Contributions for retirement, health plans, etc.
-*   Get your results – View your take-home pay, deductions, and withholdings
-
-Whether you're a remote worker, part-time employee, or full-time salaried professional, Otto AI adapts to every scenario for accurate calculations.
-
-### Benefits of Using Otto AI for Your SD Paycheck Estimate
-
-*   ✔️ Based on the latest federal tax brackets and payroll regulations
-*   ✔️ Includes Social Security and Medicare deductions
-*   ✔️ Adjusts for pre-tax contributions and W-4 allowances
-*   ✔️ No state income tax makes your calculation easier
-*   ✔️ Works for hourly and salaried employees
-*   ✔️ Mobile and desktop friendly interface
-
-Otto AI is your reliable partner for understanding payroll and budgeting with confidence.
-
-From Formation to Tax Filing,
-
-Otto AI Takes Care of It All
------------------------------------------------------------
+## From Formation to Tax Filing, Otto AI Takes Care of It All
 
 Everything you need to manage, organize, and grow your business with ease.
 
-South Dakota Paycheck Calculator FAQs
--------------------------------------
+### [Entity Management](https://joinotto.com/entity-management)
+
+Easily handle formation, incorporation, S Corp setup, and compliance.
+
+### [Invoicing](https://joinotto.com/invoicing)
+
+Create, send, and manage invoices. Track payments and assure timely cash flow.
+
+### [Bookkeeping](https://joinotto.com/bookkeeping)
+
+Automate your bookkeeping, track expenses, and stay tax-ready year-round.
+
+### [Taxes](https://joinotto.com/tax)
+
+Simplify your taxes with automated tracking, write-off identification, and accurate estimations.
+
+### [Reports](https://joinotto.com/reporting)
+
+Get clear, real-time financial insights and professional-grade reports for your business.
+
+### [AI Accounting Software](https://joinotto.com/accounting)
+
+All in one accounting software for small businesses to handle your books, taxes, invoices, and contracts.
+
+## South Dakota Paycheck Calculator FAQs
 
 No. South Dakota is one of the few U.S. states that does not levy any state income tax, which means more take-home pay for workers.
 
@@ -156,9 +151,6 @@ Contributions to retirement accounts like a 401(k) are pre-tax, which reduces yo
 
 Otto AI uses up-to-date tax data, applies accurate federal and FICA deductions, includes benefits and retirement contributions, and simplifies your salary breakdown—all without the need for state income tax calculations.
 
-Streamline Accounting, Invoicing, and Contracts with Otto AI
-------------------------------------------------------------
+## Streamline Accounting, Invoicing, and Contracts with Otto AI
 
 Start using Otto AI today to send professional invoices, manage your contracts, and keep your accounting organized—all in one powerful platform.
-
-[Go Home](https://paycheck-calculator-updated.pages.dev/)

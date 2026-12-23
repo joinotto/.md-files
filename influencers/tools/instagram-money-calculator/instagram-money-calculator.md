@@ -1,0 +1,108 @@
+# Instagram Money Calculator
+
+Estimate your Instagram earnings per post, per month, and per year. Get instant payout ranges based on your followers, engagement rate, niche, and audience region.
+
+## Calculate Your Earnings
+
+Followers
+
+Average Engagement Rate (%)
+
+Posts per Month
+
+Content Type
+
+Niche
+
+Audience Region
+
+Monetization Method
+
+Average Views per Reel
+
+Followers: 50,000
+
+ER: 3.5%
+
+Niche: General
+
+Region: US/CA
+
+Posts/mo: 12
+
+Assumptions & Methodology +
+
+**CPM Range:** $5 - $25 per 1,000 impressions (varies by niche and region)
+
+**Conversion Rate:** Based on engagement rate multiplier (higher ER = better conversion)
+
+**Payout Ranges:** Estimates include sponsored post rates, affiliate commissions, and bonus earnings
+
+**What's Included:** Base CPM rates, engagement multipliers, niche premiums, regional adjustments, and monetization method factors
+
+*These are estimates only. Actual earnings may vary based on brand deals, negotiation skills, content quality, and market conditions.*
+
+### Estimated Earnings Per Post
+
+$0 - $1
+
+### Estimated Monthly Earnings
+
+$5 - $16
+
+### Estimated Yearly Earnings
+
+$60 - $186
+
+**Note:** These are estimated ranges only. Actual earnings depend on brand negotiations, content performance, and market conditions. No guarantees.
+
+## Find Your Instagram Earnings Estimate in Seconds
+
+Powerful. Simple. Tailored to Instagram Creators & Influencers.
+
+### Tailored for Instagram Creators, Influencers and Brands
+
+You're not just checking numbers. You're understanding your Instagram account's earning potential with clear, creator-ready insights. Our tool is built for:
+
+* Instagram influencers estimating sponsored post rates
+* Reels creators comparing engagement-based earnings
+* Agencies evaluating influencer potential
+* Brands assessing influencer ROI and campaign budgets
+
+### Built for Accuracy, Insights and Smarter Decisions
+
+You need more than guesses. You need realistic projections that guide your Instagram strategy and growth. This calculator delivers:
+
+* Auto-calculated per post, monthly, and yearly earnings
+* Realistic CPM ranges based on niche and region
+* Instant updates as you adjust inputs
+* Clear earning estimates with range bars for quick scanning
+
+### Designed for Growth and Creator Business Success
+
+You're forecasting your Instagram income, planning your next steps and building a stronger creator business with confidence. Otto AI supports:
+
+* Instagram creators seeking revenue clarity
+* Influencers prepping media kits and rate cards
+* Agencies managing multiple influencers
+* Anyone needing fast Instagram earning insights
+
+## How to Calculate Your Instagram Earnings
+
+1
+
+Step
+
+Enter your followers, engagement rate, posts per month, niche, and audience region. The calculator updates your earnings estimates instantly.
+
+2
+
+Step
+
+Check your estimated per post, monthly, and yearly earnings displayed on the right. The values update in real time as you adjust inputs, with visual range bars for quick scanning.
+
+3
+
+Step
+
+Test different scenarios by adjusting inputs and toggling monetization methods. Use the projections to plan growth, price sponsored posts, or forecast Instagram revenue.

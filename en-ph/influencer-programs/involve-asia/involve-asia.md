@@ -1,65 +1,68 @@
-Title: Involve Asia Affiliate Program – Join & Earn Today
+# Involve Asia Influencer Program Guide for Philippines Creators
 
-URL Source: https://joinotto.com/en-ph/influencer-programs/involve-asia
+Complete overview of requirements, commission structure. Application process for this influencer program. Designed for Filipino influencers. Otto AI helps Philippine creators track commissions in PHP and manage their freelance finances.
 
-Markdown Content:
-Complete overview of requirements, commission structure, and application 
+[COMMISSION](https://joinotto.com/invoicing/templates/google-docs?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=google-docs)
 
-process for this influencer program.
+5-20% per sale
+
+[MIN FOLLOWERS](https://joinotto.com/invoicing/templates/classic?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=classic)
+
+500-1000+
+
+[APPROVAL TIME](https://joinotto.com/invoicing/templates/dj?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=dj)
+
+3-7 days
+
+[AVAILABILITY](https://joinotto.com/invoicing/templates/photographer?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=photographer)
+
+Global
 
 WHAT YOU GET
 
-Program Benefits & Perks
-------------------------
+## Program Benefits & Perks
 
 This offers to approved creators in their influencer partnership programs.
-
-![Image 1: Program icon](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/66d97a20596549691557e699_otto_ai_creators_finance_team.webp)
 
 ### Earnings Potential
 
 Commission structure and payment details
 
-*   10% base commission on all sales
-*   15% commission for top performers
-*   30-day cookie tracking window
-*   Monthly payout via PayPal or direct deposit
-*   $50 minimum payout threshold
-
-![Image 2: Program icon](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/66d97a20bb3df6592b9aef13_otto_ai_creators_join_community.webp)
+* 10% base commission on all sales
+* 15% commission for top performers
+* 30-day cookie tracking window
+* Monthly payout via PayPal or direct deposit
+* $50 minimum payout threshold
 
 ### Creator Perks
 
 Additional benefits and exclusive access
 
-*   Free product seeding for approved creators
-*   20% personal discount code
-*   Early access to new product launches
-*   Exclusive limited edition products
-*   Invitations to this pop-up events
+* Free product seeding for approved creators
+* 20% personal discount code
+* Early access to new product launches
+* Exclusive limited edition products
+* Invitations to this pop-up events
 
-![Image 3: Program icon](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/66d97b6a51091b0802a36876_checked.webp)
-
-### Tools & Support
+### Tools &. Support
 
 Resources to help you succeed
 
-*   Real-time analytics dashboard with conversion tracking
-*   High-quality product photos and videos
-*   Dedicated affiliate manager support
-*   Monthly performance reports and insights
-*   Access to private creator community
+* Real-time analytics dashboard with conversion tracking
+* High-quality product photos and videos
+* Dedicated affiliate manager support
+* Monthly performance reports and insights
+* Access to private creator community
 
-Let's Create a Pitch For This Brand
------------------------------------
+## Let's Create a Pitch For This Brand
 
-Create a professionally crafted pitch email in second. Just fill in your details and 
-
-we’ll generate a compelling application that stands out.
+Create a professionally crafted pitch email in second. Just fill in your details and we’ll generate a compelling application that stands out.
 
 Enter your details below for a free pitch:
 
-Pitch Strategy (optional) [](https://joinotto.com/en-ph/influencer-programs/involve-asia#)
+Show statistics information
+
+Show strategies
 
 Output Preview
 
@@ -67,45 +70,37 @@ Once complete, your Email/DM pitch will be displayed here for you to copy...
 
 Eligibility
 
-Who Can Apply
--------------
+## Who Can Apply
 
 Requirements and criteria for this creator program.
 
-![Image 4: Program icon](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/66d97b6a51091b0802a36876_checked.webp)
-
 ### Eligibility Requirements
 
-*   Active account in eligible regions
-*   Minimum age: 18 years old
-*   Consistent posting schedule
-*   Engaged, authentic audience
-*   Minimum 1,000+ followers
-
-![Image 5: Program icon](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/66d97b6a51091b0802a36876_checked.webp)
+* Active account in eligible regions
+* Minimum age: 18 years old
+* Consistent posting schedule
+* Engaged, authentic audience
+* Minimum 1,000+ followers
 
 ### Platform Requirements
 
-*   Instagram, TikTok, YouTube, or Blog
-*   Public profile (not private)
-*   Content aligned with brand values
-*   Professional content quality
-*   FTC disclosure compliance
-
-![Image 6: Program icon](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/66d97b6a51091b0802a36876_checked.webp)
+* Instagram, TikTok, YouTube, or Blog
+* Public profile (not private)
+* Content aligned with brand values
+* Professional content quality
+* FTC disclosure compliance
 
 ### Content Expectations
 
-*   2-4 posts per month featuring brand
-*   Authentic product integration
-*   High-quality photos/videos
-*   Brand guideline adherence
-*   Transparent sponsored disclosures
+* 2-4 posts per month featuring brand
+* Authentic product integration
+* High-quality photos/videos
+* Brand guideline adherence
+* Transparent sponsored disclosures
 
 GETTING STARTED
 
-Application Process
--------------------
+## Application Process
 
 Step by step guide to applying for this creator program.
 
@@ -115,7 +110,7 @@ Step
 
 Apply Online
 
-Visit the site and click the Apply button to access the application form.
+Apply to the Involve Asia influencer program and select Philippines as your primary location.
 
 2
 
@@ -123,22 +118,27 @@ Step
 
 Submit Your Details
 
-Complete the form with your profile information and social media links, then submit your application.
+Share your affiliate links with your target audience in Philippines to drive sales.
 
 3
 
 Step
 
-Get Approved & Start Creating
+Get Approved &. Start Creating
 
-Wait 3–5 business days for review. Once approved, access your dashboard and begin earning.
+Monitor your Involve Asia earnings in PHP and automate tax management with Otto AI.
 
 BENCHMARKING
 
-How This Brand Compares
------------------------
+## How This Brand Compares
 
 See how this program stacks up against industry averages.
+
+Feature
+
+This Brand
+
+Industry Average
 
 Commission Rate
 
@@ -147,8 +147,6 @@ Commission Rate
 5–15%
 
 Cookie Duration
-
-30 days
 
 30 days
 
@@ -168,90 +166,119 @@ Approval Difficulty
 
 Medium
 
-Medium
+The Involve Asia Affiliate Program offers a unique opportunity for influencers in the Philippines to monetize their content by collaborating with popular brands and earning commissions on sales generated through their marketing efforts. Whether you are just starting or are an established influencer, this program provides the tools and support necessary to succeed.
 
-The Involve Asia Affiliate Program offers a unique opportunity for influencers in the United States to monetize their content by collaborating with popular brands and earning commissions on sales generated through their marketing efforts. Whether you are just starting or are an established influencer, this program provides the tools and support necessary to succeed.
+## How to Get Started
 
-How to Get Started
-------------------
+1. Make sure you meet eligibility criteria.
+2. Complete the application on the program's website.
+3. Prepare to create engaging content that resonates with your audience.
+4. Start sharing your unique affiliate links and track your earnings.
 
-1.   Make sure you meet eligibility criteria.
-2.   Complete the application on the program's website.
-3.   Prepare to create engaging content that resonates with your audience.
-4.   Start sharing your unique affiliate links and track your earnings.
+## Strategies for Success
 
-Strategies for Success
-----------------------
+* **Know Your Audience:** Tailor your content to meet the interests and needs of your followers.
+* **Engagement:** Foster a community by engaging with your audience in meaningful conversations.
+* **Content Variety:** Mix up your content types—include videos, blogs, and stories to enhance visibility.
+* **Utilize Analytics:** Regularly check your performance metrics to refine your strategies.
 
-*   **Know Your Audience:** Tailor your content to meet the interests and needs of your followers.
-*   **Engagement:** Foster a community by engaging with your audience in meaningful conversations.
-*   **Content Variety:** Mix up your content types—include videos, blogs, and stories to enhance visibility.
-*   **Utilize Analytics:** Regularly check your performance metrics to refine your strategies.
-
-Pros & Cons
------------
+## Pros & Cons
 
 ### Pros
 
-*   Simple application and approval process.
-*   Competitive commission structure.
-*   Opportunity for ongoing promotions and bonuses.
+* Simple application and approval process.
+* Competitive commission structure.
+* Opportunity for ongoing promotions and bonuses.
 
 ### Cons
 
-*   Base commission is lower compared to some industry standards.
-*   Dependent on sales performance for earnings.
+* Base commission is lower compared to some industry standards.
+* Dependent on sales performance for earnings.
 
-Use Cases
----------
+## Use Cases
 
-*   **Micro-Influencers:** Leverage personal stories to promote products and earn commissions.
-*   **Content Creators:** Use video content to drive engagement and sales.
-*   **Bloggers:** Create in-depth product reviews and drive traffic through affiliate links.
+* **Micro-Influencers:** Leverage personal stories to promote products and earn commissions.
+* **Content Creators:** Use video content to drive engagement and sales.
+* **Bloggers:** Create in-depth product reviews and drive traffic through affiliate links.
 
-FAQs
-----
+## FAQs
 
-**1. What are the eligibility requirements for the program?**
+**1. What are the eligibility requirements for the program?** To join the Involve Asia Affiliate Program, you must be at least 18 years old and have a minimum of 50 followers on any social media platform.
 
- To join the Involve Asia Affiliate Program, you must be at least 18 years old and have a minimum of 50 followers on any social media platform.
+**2. How does the payment process work?** Payments are processed via PayPal, with earnings typically calculated monthly once you reach the minimum payout threshold.
 
-**2. How does the payment process work?**
+**3. How long does the approval process take?** Application approvals generally take 3–5 days. You will receive an email notification once your application is processed.
 
- Payments are processed via PayPal, with earnings typically calculated monthly once you reach the minimum payout threshold.
+**4. What type of content is required?** You can create any type of promotional content that aligns with your audience's interests. Ensure you comply with FTC guidelines for sponsored posts.
 
-**3. How long does the approval process take?**
+**5. Is support available if I have questions?** Yes, the Involve Asia team provides dedicated support to assist influencers with any queries or challenges they may face.
 
- Application approvals generally take 3–5 days. You will receive an email notification once your application is processed.
+## Conclusion
 
-**4. What type of content is required?**
+The Involve Asia Affiliate Program presents a fantastic opportunity for influencers in the Philippines to earn through promoting diverse products. With a straightforward application process and generous commission rates, this program is not only accessible but also potentially lucrative.
 
- You can create any type of promotional content that aligns with your audience's interests. Ensure you comply with FTC guidelines for sponsored posts.
-
-**5. Is support available if I have questions?**
-
- Yes, the Involve Asia team provides dedicated support to assist influencers with any queries or challenges they may face.
-
-Conclusion
-----------
-
-The Involve Asia Affiliate Program presents a fantastic opportunity for influencers in the United States to earn through promoting diverse products. With a straightforward application process and generous commission rates, this program is not only accessible but also potentially lucrative.
-
-Let Otto AI Handle the Numbers
-------------------------------
+## Let Otto AI Handle the Numbers
 
 We manage your income, expenses, and taxes, while you focus on delivering incredible photography to your clients.
 
-Thank you! Your submission has been received!
+## Explore More
 
-Oops! Something went wrong while submitting the form.
+[Influencer Program](https://joinotto.com/en-ph/influencer-programs/adidas?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=tool_link&utm_campaign=interlinking&utm_content=adidas)
 
-Explore More
-------------
+Adidas Affiliate Program
 
-From formation to tax filing, 
+[Influencer Program](https://joinotto.com/en-ph/influencer-programs/agoda?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=agoda)
 
- Otto AI takes care of everything
------------------------------------------------------------------
+Agoda Affiliate Program
 
-Everything you need to manage, organize, and grow your business with ease.
+[Influencer Program](https://joinotto.com/en-ph/influencer-programs/booking-com?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=booking-com)
+
+Booking.com Affiliate Program
+
+[Influencer Program](https://joinotto.com/en-ph/influencer-programs/foodpanda?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=foodpanda)
+
+Foodpanda Influencer Program
+
+[Influencer Program](https://joinotto.com/en-ph/influencer-programs/gcash?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=gcash)
+
+GCash Affiliate Program
+
+[Influencer Program](https://joinotto.com/en-ph/influencer-programs/grab?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=grab)
+
+Grab Influencer Program
+
+[Influencer Program](https://joinotto.com/en-ph/influencer-programs/jollibee?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=jollibee)
+
+Jollibee Sponsorship Influencer Program
+
+[Influencer Program](https://joinotto.com/en-ph/influencer-programs/klook?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=klook)
+
+Klook Influencer Program
+
+## From formation to tax filing, Otto AI takes care of everything
+
+Everything you need to manage, organize. Grow your business with ease.
+
+### [Entity Management](https://joinotto.com/entity-management?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=entity-management)
+
+Easily handle formation, incorporation, S Corp setup. Compliance.
+
+### [AI Bookkeeping Software](https://joinotto.com/bookkeeping?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=bookkeeping)
+
+Smart financial assistant with a dedicated bookkeeping team and bookkeeper.
+
+### [Contracts](https://joinotto.com/contract?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=contract)
+
+Create, track. Securely e-sign contracts to ensure compliance and deadlines.
+
+### [Taxes](https://joinotto.com/tax?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=tax-filing)
+
+Confidently plan taxes with expert CPAs and smart tools to track deductions.
+
+### [Reports](https://joinotto.com/reporting?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=reporting)
+
+Real-time business reports show where you stand today and what to do next.
+
+### [AI Accounting Software](https://joinotto.com/accounting?utm_source=en-ph-influencer-programs-involve-asia&utm_medium=page_link&utm_campaign=interlinking&utm_content=accounting)
+
+All in one accounting software for small businesses to handle your books, taxes, invoices. Contracts.

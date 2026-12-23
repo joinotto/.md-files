@@ -1,9 +1,10 @@
-Title: Michigan Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Michigan (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-mi
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Michigan photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear (Section 179 or Depreciation)
-----------------------------------------------
+## Equipment & Gear (Section 179 or Depreciation)
 
 Deductions for photography equipment and related gear
 
@@ -48,8 +48,7 @@ Image editing software (e.g., Adobe), online galleries, and cloud tools are dedu
 
 $
 
-Studio/Office Rent, Utilities & Insurance in Michigan
------------------------------------------------------
+## Studio/Office Rent, Utilities & Insurance in Michigan
 
 Deductions for studio and office expenses
 
@@ -83,8 +82,7 @@ If your studio or office shares space with personal use (e.g., a garage or basem
 
 $
 
-Travel & Transportation in Michigan
------------------------------------
+## Travel & Transportation in Michigan
 
 Deductions for travel and transportation expenses
 
@@ -118,8 +116,7 @@ If you own or lease a vehicle used in business, depreciation or lease payments c
 
 $
 
-Contracted Labor & Assistants
------------------------------
+## Contracted Labor & Assistants
 
 Deductions for contracted labor
 
@@ -153,8 +150,7 @@ Michigan does not require state tax withholding on contractor payments. You are 
 
 $
 
-Training & Professional Development in Michigan
------------------------------------------------
+## Training & Professional Development in Michigan
 
 Deductions for training & professional development
 
@@ -188,8 +184,7 @@ Save course syllabi, confirmation emails, and payment records. Annotate why each
 
 $
 
-Marketing & Advertising
------------------------
+## Marketing & Advertising
 
 Deductions for marketing & advertising
 
@@ -223,8 +218,7 @@ Subscriptions to Mailchimp, Buffer, or other outreach tools qualify as marketing
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for insurance & licenses
 
@@ -258,8 +252,7 @@ Registration fees for copyrights, trademarks, and logos are business expenses. T
 
 $
 
-Props, Backdrops & Consumable Supplies (Business Use)
------------------------------------------------------
+## Props, Backdrops & Consumable Supplies (Business Use)
 
 Deductions for supplies & consumables
 
@@ -293,8 +286,7 @@ If you stock products like frames or albums for resale, track them as inventory.
 
 $
 
-Bank Fees, Loan Interest & Other Financial Expenses
----------------------------------------------------
+## Bank Fees, Loan Interest & Other Financial Expenses
 
 Deductions for financial expenses
 

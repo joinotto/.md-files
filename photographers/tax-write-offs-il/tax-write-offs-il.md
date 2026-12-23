@@ -1,9 +1,10 @@
-Title: Illinois Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Illinois (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-il
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Illinois photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -48,8 +48,7 @@ Sales tax on equipment is part of the asset’s basis and depreciated with it. U
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio and office expenses
 
@@ -83,8 +82,7 @@ Rent for a studio or office outside your home is fully deductible, including rel
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -118,8 +116,7 @@ Illinois honors federal deductions for vehicle and travel costs, including the s
 
 $
 
-Contracted Labor & Assistants
------------------------------
+## Contracted Labor & Assistants
 
 Deductions for contracted labor
 
@@ -153,8 +150,7 @@ Illinois conforms fully to federal rules on contract labor deductions. No state-
 
 $
 
-Training & Professional Development
------------------------------------
+## Training & Professional Development
 
 Deductions for training & professional development
 
@@ -182,8 +178,7 @@ Photography books, training guides, and even certification exam fees (like FAA d
 
 $
 
-Marketing & Advertising
------------------------
+## Marketing & Advertising
 
 Deductions for marketing & advertising
 
@@ -211,8 +206,7 @@ Commissions to planners or venues and networking event fees (if used to promote 
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for insurance & licenses
 
@@ -240,8 +234,7 @@ Any legal or service platform costs for maintaining compliance—like hiring som
 
 $
 
-Props, Backdrops & Consumable Supplies (Business Use)
------------------------------------------------------
+## Props, Backdrops & Consumable Supplies (Business Use)
 
 Deductions for supplies & consumables
 
@@ -269,8 +262,7 @@ Costs for print boxes, USB drives, shipping envelopes, or branded tape used to d
 
 $
 
-Other Financial Costs
----------------------
+## Other Financial Costs
 
 Deductions for financial expenses
 
@@ -298,8 +290,7 @@ Includes overdraft charges, currency exchange fees (for international shoots), l
 
 $
 
-Other State-Specific Deductions
--------------------------------
+## Other State-Specific Deductions
 
 Deductions for other deductions & credits
 

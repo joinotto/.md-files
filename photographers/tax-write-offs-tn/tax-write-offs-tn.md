@@ -1,9 +1,10 @@
-Title: Tennessee Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in Tennessee (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-tn
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Tennessee photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -36,8 +36,7 @@ Temporary rentals (camera bodies, lights, etc.) are 100% deductible. Lease-to-ow
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio/office rent, utilities & insurances
 
@@ -59,8 +58,7 @@ Deduct items like printer ink, stationery, shipping costs, Adobe CC, gallery ser
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel & transportation
 
@@ -82,8 +80,7 @@ Uber, taxis, public transit, and parking fees for local work travel are fully de
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors & assistants
 
@@ -99,8 +96,7 @@ Paying a referral fee (e.g., to a planner for client leads) or sales commission 
 
 $
 
-Training, Education & Professional Development
-----------------------------------------------
+## Training, Education & Professional Development
 
 Deductions for training, education & professional development
 
@@ -122,8 +118,7 @@ You can deduct certification costs like drone licenses or PPA exams. Mentorships
 
 $
 
-Marketing, Advertising & Website Costs
---------------------------------------
+## Marketing, Advertising & Website Costs
 
 Deductions for marketing, advertising & website costs
 
@@ -145,8 +140,7 @@ Print costs for brochures, welcome kits, thank-you cards, lookbooks, or branded 
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing & permits
 
@@ -174,8 +168,7 @@ Deduct fees for business bank accounts, credit card interest, loan origination, 
 
 $
 
-Education & Professional Development
-------------------------------------
+## Education & Professional Development
 
 Deductions for education & professional development
 
@@ -209,8 +202,7 @@ Business-related taxes (excluding federal income/self-employment tax) and admini
 
 $
 
-Other (Niche or Business-Specific Deductions)
----------------------------------------------
+## Other (Niche or Business-Specific Deductions)
 
 Deductions for Other niche or business-specific
 

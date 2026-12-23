@@ -1,211 +1,263 @@
-Title: Otto AI for Videographers | Invoicing, Bookkeeping, and Contracts Made Easy
+# Simplify Your Finances with Otto AI — Perfect for Videographers
 
-URL Source: https://joinotto.com/videographers
-
-Markdown Content:
-Otto AI is modernising Finance
-
-Your Finances, Under Control.
------------------------------
+Videographer Software
 
 Smart, simple finances for videographers — focus on your footage, not the invoices, receipts, and late-night tax panic.
 
-In Good Company
+Free Invoicing
 
-"Otto gets what creative businesses need—simplicity, speed, and no distractions."
+Free Contracts
 
-Cali
+Tax Support
 
-Founder · Sorry Dad Co.
+LLC Set Up
 
-Entity Management
+Complete
 
-Set Up Your Video Business Like a Pro
--------------------------------------
+Last Invoiced
 
-Otto AI helps videographers form an LLC or S-Corp in minutes. You get protection, tax benefits, and the ability to look professional when clients ask for a W-9 and you pretend to know what that means.
+2 days ago
 
-[Explore Entity Management](https://joinotto.com/videographers#)
+O
+
+Your Creator Business
+
+Managed with Otto
+
+All Set
+
+Entity
+
+LLC Filed
 
 Bookkeeping
 
-Bookkeeping That Keeps Up With Post-Production Chaos
-----------------------------------------------------
+Up to Date
 
-Track expenses from gear, software, travel, assistants, and rentals. Otto AI connects to your accounts, logs every transaction, and categorizes it automatically—so you never have to label another memory card purchase manually.
+Invoices
 
-[Get Started With Bookkeeping](https://joinotto.com/bookkeeping)
-
-Invoicing
-
-Invoicing That Fits Your Workflow
----------------------------------
-
-Bill for pre-production, shoot days, editing, revisions, deliverables, and licensing. Otto AI helps you create invoices that show clients exactly what they are paying for, whether it is a full production or a one-day shoot.
-
-[Create an Invoice](https://joinotto.com/invoicing)
+3 Sent
 
 Contracts
 
-Contracts That Protect Your Time and Footage
---------------------------------------------
-
-Use Otto AI’s contract templates for wedding, commercial, music, and corporate video work. Cover revision limits, delivery timelines, and usage rights. Clients sign digitally, and you stay protected from scope creep and unpaid overtime.
-
-[Explore Contracts](https://joinotto.com/contract)
+2 Active
 
 Taxes
 
-Tax Support for Real-World Shooters
------------------------------------
-
-Otto AI tracks every deductible from camera lenses and stabilizers to mileage and music licensing fees. At tax time, you can hand off a clean file to your accountant or file yourself without losing your mind.
-
-[Organize Your Taxes](https://joinotto.com/tax)
+Quarterly Estimated
 
 Reports
 
-See Which Clients and Projects Are Profitable
----------------------------------------------
+Monthly Ready
 
-Otto AI helps you break down revenue by project type, client, and service. Find out what makes the most money and where you are overspending. Make data-driven decisions about which jobs are worth your time.
+5,000+ Videographers
 
-[Generate a Report](https://joinotto.com/reporting)
+Trust Otto
 
-Clear the clutter.
-------------------
+50,000+
 
-Otto is your all-in-one financial tool.
+Invoices Created
 
-![Image 1: otto](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679b65f56908a6ba5bef9554_otto-logo.svg)
+4.9/5
 
-![Image 2](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/6799fc368bca152f973999a6_SVG.webp)![Image 3: Freshbooks](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679cc861eb3dc6e7bb09c318_freshbooks_logo.svg.svg)
+Creator Rating
 
-![Image 4](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/6799fc368bca152f973999a6_SVG.webp)![Image 5: Turbotax](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679b66b7bdb58fa5b123ea15_turbotax.svg.svg)
+100%
 
-![Image 6](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/6799fc368bca152f973999a6_SVG.webp)![Image 7: Rocket Money](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679b66b7eceebed9063d912a_rocket-money.svg.svg)
+Free Forever
 
-![Image 8](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/6799fc368bca152f973999a6_SVG.webp)![Image 9: Xero](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679cc8604f2e644f193de145_xero_logo.svg.svg)
+Secure
 
-![Image 10](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/6799fc368bca152f973999a6_SVG.webp)![Image 11: ZB](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679cc861e3ad6a15cf1edf8e_Logo.svg.svg)
+SOC 2 Compliant
 
-![Image 12](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/6799fc368bca152f973999a6_SVG.webp)![Image 13: Quicken](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679cc861f994c36ea18be1a3_QLogo.png.svg)
+Before vs After
 
-![Image 14](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/6799fc368bca152f973999a6_SVG.webp)![Image 15: Docusign](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679cc8616c4851798b4ca069_Logo.svg%20(1).svg)
+## Streamline Your Videography Operations
 
-Otto AI is all you need
+Overcoming financial chaos and focusing on creativity
 
-
+Manual bookkeeping
 
-Bookkeeping
+Automated expense tracking
 
-
+Stressful invoicing
 
-TaxES
+Seamless invoice generation
 
-
+Complex tax calculations
 
-Invoicing
+Easy tax management
 
-
+Generic contracts
 
-Contracts
+Tailored video contracts
 
-
+Confusing client billing
 
-Entity Management
+Detailed client billing
 
-
+No project profit insight
 
-Reports
+Clear profitability reports
 
-The reviews are in.
--------------------
+Your Videographers Business Toolkit
 
-Straight from our users—how Otto is changing the way creative businesses manage money.
+## The Tools That Run Your Business
 
-![Image 16: Preston Tietjen](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679c8946861427f706101290_peston-tietjen.svg)
+Six essential services purpose-built for how Videographers earn, spend, and grow.
 
-Owner of Photography Business
+### [Entity Management](https://joinotto.com/entity-management)
 
-### "Otto's real-time insights have been incredible for cash flow management and decision-making. The platform is user-friendly, and the team is extremely on top of everything.”
+Set up an LLC or S-Corp for your Videographers business. Protect personal assets and unlock tax advantages designed for your industry.
 
-**Preston Tietjen,** Creative Producer & Founder
+### [Bookkeeping](https://joinotto.com/bookkeeping)
 
-**favorite features**
+Automated bookkeeping built for your business. Categorize expenses, track deductions, and stay organized without effort.
 
-*   Tracking expenses
+### [Invoicing](https://joinotto.com/invoicing)
 
-*   Generate Invoice
+Send professional invoices to clients in seconds. Look professional and get paid faster with a streamlined workflow.
 
-*   Organized
+### [Contracts](https://joinotto.com/contract)
 
-![Image 17: Sophia Yeshi](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679c89dce30600fd0a5dced8_sophia-yeshi.svg)
+Protect your partnerships with professional contract templates built for client deals and collaborations.
 
-Owner of Design Company
+### [Taxes](https://joinotto.com/tax)
 
-### “I’m excited to help Otto reach more creators because every creative deserves access to the tools and support they need to grow their businesses and focus on what they love—creating.”
+Industry-specific tax guidance so you know what you owe, what to deduct, and how to stay ready for tax season year-round.
 
-**Sophia Yeshi,** Illustrator & Designer
+### [Reports](https://joinotto.com/reporting)
 
-**Creator’s favorite features**
+Monthly financial reports showing your business performance. See revenue trends, expenses, and profit at a glance.
 
-*   Tracking expenses
+## More Time Creating. Less Time Managing.
 
-*   Organizing Invoice
+Otto does the heavy lifting so you can focus on what matters most — your work.
 
-![Image 18: Kai Byrd](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679c8945b90c4a35f6e564c8_kai-byrd.svg)
+### Save Hours Every Month
 
-Owner of Production Company
+Stop juggling spreadsheets, receipts, and manual bookkeeping. Otto automates the busywork so you can focus on your work.
 
-### "Keeping my finances stable is crucial, and Otto helps me earn more and pay less in taxes. With its focus on creatives, I keep more of what I earn, fueling my business and creativity."
+### Get Paid Faster
 
-**Kai Byrd,** Photographer, Creative Director
+Professional invoices and automatic reminders mean clients pay you sooner. No more chasing down payments.
 
-**favorite features**
+### Stay Tax Ready
 
-*   Tracking expenses
+Track deductions specific to Videographers creators, understand what you owe, and have tax-ready records whenever you need them.
 
-*   Generate Invoice
+### Look Professional To Clients
 
-*   Organized
+Send polished invoices and contracts that make clients take you seriously. Professional presentation builds trust and wins deals.
 
-### $5,000+
+### Entity Set Up & Management
 
-![Image 19: Rectangle](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679b745c2d2e093f2a207c15_Rectangle.webp)
+Set up an LLC or S-Corp for your Videographers business with guided support. Protect personal assets and unlock industry-specific tax advantages.
 
-average annual tax savings
+### Know Your Performance
 
-### 10 hours
+Monthly financial reports show exactly how your business is performing. Make smarter decisions with real data.
 
-![Image 20: Rectangle](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679b745c2d2e093f2a207c15_Rectangle.webp)
+## Get Started with Otto AI Today
 
-saved monthly
+Take control of your videography finances with tools built specifically for you.
 
-### 100% of users feel
+Available in all 50 states
 
-![Image 21: Rectangle](https://cdn.prod.website-files.com/66d80d61bcbc2701c640232c/679b745c2d2e093f2a207c15_Rectangle.webp)
+Simple Setup
 
-more in control with Otto AI
+## How Otto AI Works for Videographers
+
+Three simple steps to financial peace of mind
+
+01
+
+### Sign Up Easily
+
+Join with your email or Google account.
+
+02
+
+### Connect Your Accounts
+
+Sync your financial accounts for seamless tracking.
+
+03
+
+### Automate Your Finances
+
+Let Otto AI handle invoicing, bookkeeping, and taxes.
+
+04
+
+### Stay Organized
+
+Track expenses and manage contracts effortlessly.
+
+05
+
+### Gain Insights
+
+Use reporting features to make informed decisions.
+
+## Videographers FAQs
+
+### Can I invoice for pre-production, shoot days, and editing separately?
 
 Yes, Otto AI lets you create line-item invoices that show clients exactly what each part of the project costs.
 
+### Can I track expenses from gear rentals and software subscriptions?
+
 Yes, Otto AI categorizes all of it, whether it is a lighting rental or your monthly editing platform.
+
+### What about second shooters, assistants, and freelancers I hire?
 
 Otto AI helps you log payments and track expenses so you stay compliant and organized.
 
+### Does Otto AI offer contracts for video-specific projects?
+
 Yes, including clauses for usage, licensing, revisions, and delivery formats.
+
+### Can I tag expenses to individual projects or clients?
 
 Yes, you can track where every dollar goes and assign it to the correct shoot.
 
+### What if I work with international clients?
+
 Otto AI supports multiple currencies and international payments, so you can keep shooting globally.
+
+### Does Otto AI help me prepare for quarterly taxes?
 
 Yes, it tracks your estimated taxes and keeps your deductible items sorted for each quarter.
 
+### Can I use Otto AI for retainer clients or ongoing contracts?
+
 Yes, Otto AI supports recurring invoices and project tracking over long-term relationships.
+
+### Can I upload receipts from set?
 
 Yes, just snap a photo, upload it, and Otto AI will log it automatically.
 
+### Is Otto AI good for videographers who shoot part-time?
+
 Yes, whether you are freelancing on weekends or running a studio full-time, Otto AI adjusts to your pace.
 
-[![Image 22](https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg)![Image 23: Made in Webflow](https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg)](https://webflow.com/?utm_campaign=brandjs)
+Customer Testimonials
+
+## User Reviews
+
+Trusted by videographers for a reason
+
+## Transform Your Videography Business
+
+Otto AI makes managing your finances effortless.
+
+Free to start • No credit card required • Cancel anytime
+
+## Run Your Creative Business with Otto AI
+
+Join thousands of creators who use Otto AI for invoicing, bookkeeping, taxes, contracts and more.
+
+[Invoicing](https://joinotto.com/invoicing?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=invoicing) [Bookkeeping](https://joinotto.com/bookkeeping?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=bookkeeping) [Accounting](https://joinotto.com/accounting?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=accounting) [Tax Filing](https://joinotto.com/tax?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=tax-filing) [Contracts](https://joinotto.com/contract?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=contract) [Payments](https://joinotto.com/payments?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=payments) [Payroll](https://joinotto.com/payroll?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=payroll) [Reporting](https://joinotto.com/reporting?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=reporting) [Cash Flow](https://joinotto.com/cash-flow?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=cash-flow) [Entity Management](https://joinotto.com/entity-management?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=entity-management) [Catch-Up Bookkeeping](https://joinotto.com/catch-up-bookkeeping?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=catch-up-bookkeeping) [Monthly Bookkeeping](https://joinotto.com/monthly-bookkeeping?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=monthly-bookkeeping) [LLC Formation](https://joinotto.com/llc-formation?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=llc-formation) [S-Corp Election](https://joinotto.com/s-corp?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=s-corp) [File With Experts](https://joinotto.com/tax/file-with-experts?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=file-with-experts) [Quarterly Taxes](https://joinotto.com/tax/quarterly-taxes?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=quarterly-taxes) [Tax Forms](https://joinotto.com/tax/forms?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=tax-forms) [Tax Write-Offs](https://joinotto.com/tax-write-offs?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=tax-write-offs) [IRS Tax Extension](https://joinotto.com/tax/irs-tax-extension?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=irs-tax-extension) [Tax Estimator](https://joinotto.com/tax/estimator?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=tax-estimator) [Tax 2025](https://joinotto.com/tax/2025?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=tax-2025) [Calculators](https://joinotto.com/calculator?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=calculator) [Templates](https://joinotto.com/templates?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=templates) [Free Tools](https://joinotto.com/tools?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=tools) [Influencer Programs](https://joinotto.com/influencer-programs?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=influencer-programs) [Pricing](https://joinotto.com/pricing?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=pricing) [YouTubers](https://joinotto.com/youtubers?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=youtubers) [TikTokers](https://joinotto.com/tiktokers?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=tiktokers) [Influencers](https://joinotto.com/influencers?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=influencers) [Photographers](https://joinotto.com/photographers?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=photographers) [Content Creators](https://joinotto.com/content-creators?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=content-creators) [Coaches](https://joinotto.com/coaches?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=coaches) [Graphic Designers](https://joinotto.com/graphic-designers?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=graphic-designers) [UGC Creators](https://joinotto.com/ugc-creators?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=ugc-creators) [Music Producers](https://joinotto.com/music-producers?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=music-producers) [Illustrators](https://joinotto.com/illustrators?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=illustrators) [Wedding Photographers](https://joinotto.com/wedding-photographers?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=wedding-photographers) [Event Photographers](https://joinotto.com/event-photographers?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=event-photographers) [Automation](https://joinotto.com/automation?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=automation) [Bill Pay](https://joinotto.com/bill-pay?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=bill-pay) [CPA Consultation](https://joinotto.com/cpa-consultation?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=cpa-consultation) [EIN Federal Tax ID](https://joinotto.com/ein-federal-tax-identification?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=ein) [How It Works](https://joinotto.com/how-it-works?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=how-it-works) [About](https://joinotto.com/about?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=about) [Blog](https://joinotto.com/blog?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=blog) [Communication](https://joinotto.com/communication?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=communication) [Tax Compliance](https://joinotto.com/tax-compliance?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=tax-compliance) [Tax Expert](https://joinotto.com/tax/tax-expert-do-your-taxes?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=tax-expert) [File Your Own Taxes](https://joinotto.com/tax/file-your-own-taxes?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=file-own-taxes) [1099 Form](https://joinotto.com/tax/forms/1099?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=1099-form)
+
+[Get Started Free →](https://app.joinotto.com/auth/signup?utm_source=videographers&utm_medium=cta_section&utm_campaign=interlinking&utm_content=get-started-free)

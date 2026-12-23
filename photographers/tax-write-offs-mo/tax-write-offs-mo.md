@@ -1,9 +1,10 @@
-Title: Missouri Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Missouri (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-mo
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Missouri photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -36,8 +36,7 @@ Missouri applies sales tax to gear purchases—no exemption for photographers. P
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio and office expenses
 
@@ -59,8 +58,7 @@ Premiums for property, liability, and gear insurance are deductible. Missouri do
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -82,8 +80,7 @@ Parking at venues, toll roads, and airport transport are deductible travel expen
 
 $
 
-Contracted Labor & Assistants
------------------------------
+## Contracted Labor & Assistants
 
 Deductions for contracted labor
 
@@ -105,8 +102,7 @@ Even if you pay less than $600 and no 1099 is required, the expense is still ded
 
 $
 
-Training & Professional Development
------------------------------------
+## Training & Professional Development
 
 Deductions for training & professional development
 
@@ -140,8 +136,7 @@ If you take training required for a local permit or specific service (e.g., dron
 
 $
 
-Marketing & Advertising
------------------------
+## Marketing & Advertising
 
 Deductions for marketing & advertising
 
@@ -175,8 +170,7 @@ Branded mugs, USBs, or thank-you gifts are deductible up to $25 per client (or 1
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for insurance & licenses
 
@@ -210,8 +204,7 @@ Registering for a Missouri sales tax license is free, but related costs like bon
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for supplies & consumables
 
@@ -245,8 +238,7 @@ Supplies like lens wipes, backdrop cleaner, compressed air, and cloths used in s
 
 $
 
-Financial Costs
----------------
+## Financial Costs
 
 Deductions for financial expenses
 
@@ -274,8 +266,7 @@ Local gross receipts taxes, business license renewals, and LLC maintenance fees 
 
 $
 
-Other (Miscellaneous & Missouri-Specific)
------------------------------------------
+## Other (Miscellaneous & Missouri-Specific)
 
 Deductions for other deductions & credits
 

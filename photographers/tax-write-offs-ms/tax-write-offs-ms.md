@@ -1,9 +1,10 @@
-Title: Mississippi Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Mississippi (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-ms
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Mississippi photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -42,8 +42,7 @@ Mississippi does not require a separate depreciation schedule. Report deductions
 
 $
 
-Studio/Office Rent, Utilities & Insurance MS
---------------------------------------------
+## Studio/Office Rent, Utilities & Insurance MS
 
 Deductions for studio and office expenses in MS
 
@@ -65,8 +64,7 @@ A separate business phone or internet line is 100% deductible. If using personal
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -94,8 +92,7 @@ Gas costs (including fuel tax) are deductible under actual expense method. Renta
 
 $
 
-Contracted Labor
-----------------
+## Contracted Labor
 
 Deductions for contracted labor
 
@@ -117,8 +114,7 @@ Classify helpers correctly—contractors operate independently, employees are un
 
 $
 
-Training & Professional Development
------------------------------------
+## Training & Professional Development
 
 Deductions for training & professional development
 
@@ -146,8 +142,7 @@ Trade books, magazines, and subscriptions like PPA or educational platforms are 
 
 $
 
-Marketing & Advertising
------------------------
+## Marketing & Advertising
 
 Deductions for marketing & advertising
 
@@ -187,8 +182,7 @@ Trade show fees, bridal expo booths, and display prints are deductible. Printing
 
 $
 
-Insurance & Licenses
---------------------
+## Insurance & Licenses
 
 Deductions for insurance & licenses
 
@@ -210,8 +204,7 @@ Dues paid to photography associations and chambers of commerce are deductible. P
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for supplies & consumables
 
@@ -233,8 +226,7 @@ Expenses for stock music, digital backgrounds, or downloadable overlays used in 
 
 $
 
-Financial Expenses
-------------------
+## Financial Expenses
 
 Deductions for financial expenses
 
@@ -256,8 +248,7 @@ Fees for tax prep, bookkeeping, and legal contract review are deductible. Missis
 
 $
 
-Other (Miscellaneous & Mississippi-Specific)
---------------------------------------------
+## Other (Miscellaneous & Mississippi-Specific)
 
 Deductions for other deductions & credits
 

@@ -1,9 +1,10 @@
-Title: Utah Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in Utah (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-ut
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Utah photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -42,8 +42,7 @@ Utah counties assess personal property tax on gear. If your total business prope
 
 $
 
-Home Office & Studio Expenses
------------------------------
+## Home Office & Studio Expenses
 
 Deductions for home office and studio expenses
 
@@ -65,8 +64,7 @@ Home office must be exclusive and your principal place of business. Keep floorpl
 
 $
 
-Vehicle & Mileage
------------------
+## Vehicle & Mileage
 
 Deductions for vehicle and mileage expenses
 
@@ -88,8 +86,7 @@ If a business owns the vehicle, register it commercially and deduct uniform fees
 
 $
 
-Travel & Lodging
-----------------
+## Travel & Lodging
 
 Deductions for travel and lodging expenses
 
@@ -111,8 +108,7 @@ Keep itineraries, proof of business purpose, and receipts for travel expenses. B
 
 $
 
-Meals & Entertainment
----------------------
+## Meals & Entertainment
 
 Deductions for meals and entertainment expenses
 
@@ -134,8 +130,7 @@ If you pass meal costs to clients, include them in your invoice and collect Utah
 
 $
 
-Supplies & Printing
--------------------
+## Supplies & Printing
 
 Deductions for supplies and printing expenses
 
@@ -163,8 +158,7 @@ Props, tools, or test prints are not exempt and sales tax applies. Deduct total 
 
 $
 
-Advertising & Marketing
------------------------
+## Advertising & Marketing
 
 Deductions for advertising and marketing expenses
 
@@ -186,8 +180,7 @@ If you exchange photos for ad space, report the value as income and expense—de
 
 $
 
-Insurance & Professional Services
----------------------------------
+## Insurance & Professional Services
 
 Deductions for insurance and professional services
 
@@ -209,8 +202,7 @@ Photography association dues are deductible. Utah does not tax these memberships
 
 $
 
-Education & Subscriptions
--------------------------
+## Education & Subscriptions
 
 Deductions for education and subscriptions
 
@@ -232,8 +224,7 @@ Utah offers no special credits for business education. Deduct these expenses on 
 
 $
 
-Licenses, Fees & Taxes
-----------------------
+## Licenses, Fees & Taxes
 
 Deductions for licenses, fees & taxes
 

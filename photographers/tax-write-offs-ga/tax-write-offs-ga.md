@@ -1,9 +1,10 @@
-Title: Georgia Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Georgia (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-ga
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Georgia photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear Essentials
----------------------------
+## Equipment & Gear Essentials
 
 Deductions for photography equipment and related gear
 
@@ -42,8 +42,7 @@ While Georgia has no state-level business property tax, most counties levy a tan
 
 $
 
-Studio/Office Expenses
-----------------------
+## Studio/Office Expenses
 
 Deductions for studio and office expenses
 
@@ -71,8 +70,7 @@ If your studio is subject to local property tax or tangible asset tax (common in
 
 $
 
-Business Travel, Vehicles & Transportation
-------------------------------------------
+## Business Travel, Vehicles & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -100,8 +98,7 @@ You may deduct depreciation for business-use vehicles or elect Section 179. Geor
 
 $
 
-Subcontractors, Assistants & Freelancers
-----------------------------------------
+## Subcontractors, Assistants & Freelancers
 
 Deductions for contracted labor
 
@@ -129,8 +126,7 @@ Maintain contractor W-9s, invoices, and payment records (bank statements or proc
 
 $
 
-Training, Education & Development
----------------------------------
+## Training, Education & Development
 
 Deductions for training & professional development
 
@@ -158,8 +154,7 @@ Only training that improves or maintains skills in your existing business qualif
 
 $
 
-Marketing, Branding & Online Presence
--------------------------------------
+## Marketing, Branding & Online Presence
 
 Deductions for marketing & advertising
 
@@ -187,8 +182,7 @@ Design services for logos, newsletters, portfolio books, and framed samples are 
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for insurance & licenses
 
@@ -216,8 +210,7 @@ Startup and maintenance costs—like Georgia LLC formation ($100), annual regist
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for supplies & consumables
 
@@ -245,8 +238,7 @@ Photographers can avoid sales tax on materials resold to clients (e.g. albums, p
 
 $
 
-Business Financial Fees, Interest & Banking Costs
--------------------------------------------------
+## Business Financial Fees, Interest & Banking Costs
 
 Deductions for financial expenses
 
@@ -274,8 +266,7 @@ Loan principal repayments are not deductible, and fees on personal bank or credi
 
 $
 
-Other State-Specific Deductions
--------------------------------
+## Other State-Specific Deductions
 
 Other deductions specific to Georgia
 

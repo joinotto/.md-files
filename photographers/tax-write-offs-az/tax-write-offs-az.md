@@ -1,9 +1,10 @@
-Title: Arizona Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Arizona (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-az
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Arizona photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -48,8 +48,7 @@ Arizona does not offer a general small business investment tax credit for equipm
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio and office expenses
 
@@ -83,8 +82,7 @@ Arizona does not impose additional restrictions or require separate documentatio
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -118,8 +116,7 @@ Arizona does not impose unique travel deduction rules or require separate forms.
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors and assistants
 
@@ -153,8 +150,7 @@ Some credits exist for hiring certain groups (e.g., TANF recipients), but if you
 
 $
 
-Training, Education & Professional Development
-----------------------------------------------
+## Training, Education & Professional Development
 
 Deductions for training, education & professional development
 
@@ -188,8 +184,7 @@ Fees for joining photography associations or local business chambers are fully d
 
 $
 
-Marketing, Advertising & Website Cost
--------------------------------------
+## Marketing, Advertising & Website Cost
 
 Deductions for marketing, advertising & website cost
 
@@ -223,8 +218,7 @@ If marketing materials are printed in Arizona, sales tax applies and is included
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing & permits
 
@@ -258,8 +252,7 @@ State and federal income taxes are not deductible on Schedule C or on your Arizo
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for props, backdrops & consumable supplies
 
@@ -293,8 +286,7 @@ When you buy props or consumables for use—not resale—you must pay Arizona sa
 
 $
 
-Bank Fees, Loan Interest & Financial Expenses
----------------------------------------------
+## Bank Fees, Loan Interest & Financial Expenses
 
 Deductions for bank fees, loan interest & financial expenses
 
@@ -328,8 +320,7 @@ Late payment fees, international transaction charges, and currency conversion fe
 
 $
 
-Other State-Specific Deductions or Benefits
--------------------------------------------
+## Other State-Specific Deductions or Benefits
 
 Other state-specific deductions or benefits
 

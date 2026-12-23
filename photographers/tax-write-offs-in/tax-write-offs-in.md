@@ -1,9 +1,10 @@
-Title: Indiana Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Indiana (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-in
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Indiana photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear Essentials
----------------------------
+## Equipment & Gear Essentials
 
 Deductions for photography equipment and related gear
 
@@ -48,8 +48,7 @@ Indiana requires separate tracking for equipment that exceeds federal Section 17
 
 $
 
-Studio/Office Expenses
-----------------------
+## Studio/Office Expenses
 
 Deductions for studio and office expenses
 
@@ -83,8 +82,7 @@ Indiana offers a personal renter deduction (up to $3,000), but you can not doubl
 
 $
 
-Travel & Transportation in Indiana
-----------------------------------
+## Travel & Transportation in Indiana
 
 Deductions for travel and transportation expenses
 
@@ -118,8 +116,7 @@ Meals with clients or during travel are 50% deductible. Indiana matches the fede
 
 $
 
-Subcontractors & Assistants Deductions
---------------------------------------
+## Subcontractors & Assistants Deductions
 
 Deductions for contracted labor
 
@@ -153,8 +150,7 @@ Indiana DOR may request contractor proof during audits. Maintain contracts, proo
 
 $
 
-Training, Education & Development
----------------------------------
+## Training, Education & Development
 
 Deductions for training & professional development
 
@@ -188,8 +184,7 @@ Memberships in photography associations (e.g. PPA), local business networks, or 
 
 $
 
-Marketing & Advertising Costs
------------------------------
+## Marketing & Advertising Costs
 
 Deductions for marketing & advertising
 
@@ -217,8 +212,7 @@ Fees for vendor platforms, marketplace listings, or social media boosting are al
 
 $
 
-Insurance, Licensing & Permits
-------------------------------
+## Insurance, Licensing & Permits
 
 Deductions for insurance & licenses
 
@@ -252,8 +246,7 @@ Indiana does not charge a fee for registering for sales tax, but any incidental 
 
 $
 
-Props, Backdrops & Consumable Supplies (Business Use)
------------------------------------------------------
+## Props, Backdrops & Consumable Supplies (Business Use)
 
 Deductions for supplies & consumables
 
@@ -287,8 +280,7 @@ Prints, albums, frames, or photo books you produce and deliver are deductible as
 
 $
 
-Financial and Miscellaneous Expenses
-------------------------------------
+## Financial and Miscellaneous Expenses
 
 Deductions for financial expenses
 

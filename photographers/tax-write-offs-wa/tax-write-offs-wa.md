@@ -1,9 +1,10 @@
-Title: Washington Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in Washington (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-wa
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Washington photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -42,8 +42,7 @@ All business gear is subject to local personal property tax in WA. File a listin
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio/office rent, utilities, and insurance
 
@@ -65,8 +64,7 @@ Commercial rent in WA is not subject to retail sales tax, but if leasing from a 
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -94,8 +92,7 @@ Washington B&O tax does not allow expense deductions for travel costs like gas o
 
 $
 
-Subcontractors & Assistants
----------------------------
+## Subcontractors & Assistants
 
 Deductions for subcontractors and assistants
 
@@ -123,8 +120,7 @@ You cannot use a reseller permit to exempt subcontractor services from sales tax
 
 $
 
-Training, Education & Professional Development
-----------------------------------------------
+## Training, Education & Professional Development
 
 Deductions for training, education, and professional development expenses
 
@@ -152,8 +148,7 @@ Washington B&O tax does not allow deductions for educational costs or profession
 
 $
 
-Marketing, Advertising & Website Costs
---------------------------------------
+## Marketing, Advertising & Website Costs
 
 Deductions for marketing, advertising, and website expenses
 
@@ -175,8 +170,7 @@ Fees for hosting, domain names, and custom design are usually not taxed, but sub
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing, and permits
 
@@ -204,8 +198,7 @@ Washington allows photographers to use a reseller permit to buy items like photo
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for props, backdrops, and consumable supplies
 
@@ -239,8 +232,7 @@ If you buy props or supplies from out-of-state vendors who do not charge WA sale
 
 $
 
-Bank Fees, Loan Interest & Financial Expenses
----------------------------------------------
+## Bank Fees, Loan Interest & Financial Expenses
 
 Deductions for bank fees, loan interest, and financial expenses
 

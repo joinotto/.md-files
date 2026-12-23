@@ -1,9 +1,10 @@
-Title: Ohio Tax Write-Offs for Photographers | Otto
+# Tax Write-Offs for Photographers in Ohio (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-oh
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Ohio photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear Essentials
----------------------------
+## Equipment & Gear Essentials
 
 Deductions for photography equipment and related gear
 
@@ -48,8 +48,7 @@ Maintain receipts, usage logs, and Form 4562 for depreciation. If you expense mo
 
 $
 
-Studio, Utilities & Insurance
------------------------------
+## Studio, Utilities & Insurance
 
 Deductions for studio and office expenses
 
@@ -83,8 +82,7 @@ Only the business-use portion of utilities, space, or insurance is deductible. O
 
 $
 
-Travel & Transportation in Ohio
--------------------------------
+## Travel & Transportation in Ohio
 
 Deductions for travel and transportation expenses
 
@@ -118,8 +116,7 @@ Business meals during overnight trips are 50% deductible. This includes meals wi
 
 $
 
-Subcontractors & Assistants Deductions
---------------------------------------
+## Subcontractors & Assistants Deductions
 
 Deductions for contracted labor
 
@@ -153,8 +150,7 @@ Payments to contractors reduce net business income—lowering your Ohio tax thro
 
 $
 
-Training & Professional Development in Ohio
--------------------------------------------
+## Training & Professional Development in Ohio
 
 Deductions for training & professional development
 
@@ -188,8 +184,7 @@ Dues for photography associations (like PPA or local guilds) are fully deductibl
 
 $
 
-Marketing & Advertising Costs
------------------------------
+## Marketing & Advertising Costs
 
 Deductions for marketing & advertising
 
@@ -217,8 +212,7 @@ A dedicated business phone line, Zoom subscription, or portion of internet used 
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for insurance & licenses
 
@@ -246,8 +240,7 @@ State vendor licenses, LLC registration, park/photo shoot permits, and local bus
 
 $
 
-Props, Backdrops & Consumable Supplies (Business Use)
------------------------------------------------------
+## Props, Backdrops & Consumable Supplies (Business Use)
 
 Deductions for supplies & consumables
 
@@ -281,8 +274,7 @@ Use the IRS $2,500 safe harbor to deduct small tools and supplies without deprec
 
 $
 
-Bank Fees, Loan Interest & Financial Credits
---------------------------------------------
+## Bank Fees, Loan Interest & Financial Credits
 
 Deductions for financial expenses
 

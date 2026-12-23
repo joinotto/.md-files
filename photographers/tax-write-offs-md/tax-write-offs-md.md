@@ -1,9 +1,10 @@
-Title: Maryland Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Maryland (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-md
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Maryland photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear Essentials
----------------------------
+## Equipment & Gear Essentials
 
 Deductions for photography equipment and related gear
 
@@ -42,8 +42,7 @@ All businesses must file an annual personal property return, even if exempt. Mar
 
 $
 
-Studio/Office Expenses
-----------------------
+## Studio/Office Expenses
 
 Deductions for studio and office expenses
 
@@ -65,8 +64,7 @@ Liability, property, and studio insurance are fully deductible. Maryland imposes
 
 $
 
-Business Travel, Vehicles & On-the-Go Expenses
-----------------------------------------------
+## Business Travel, Vehicles & On-the-Go Expenses
 
 Deductions for travel and transportation expenses
 
@@ -88,8 +86,7 @@ If bonus depreciation was used for vehicles federally, Maryland requires addback
 
 $
 
-Subcontractors, Assistants & Freelancers
-----------------------------------------
+## Subcontractors, Assistants & Freelancers
 
 Deductions for contracted labor
 
@@ -111,8 +108,7 @@ Misclassified workers may trigger penalties. Maryland evaluates contractor statu
 
 $
 
-Training, Education & Development
----------------------------------
+## Training, Education & Development
 
 Deductions for training & professional development
 
@@ -134,8 +130,7 @@ Subscriptions to industry magazines or sites are deductible. Travel for business
 
 $
 
-Marketing, Branding & Online Presence
--------------------------------------
+## Marketing, Branding & Online Presence
 
 Deductions for marketing & advertising
 
@@ -157,8 +152,7 @@ Costs for logo design, sample albums, and event sponsorships qualify as marketin
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for insurance & licenses
 
@@ -180,8 +174,7 @@ Fees for professional licenses or required certifications are deductible if tied
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for supplies & consumables
 
@@ -209,8 +202,7 @@ Use resale certificates when buying items for resale. Maryland taxes photography
 
 $
 
-Financial Fees, Interest & Banking Costs
-----------------------------------------
+## Financial Fees, Interest & Banking Costs
 
 Deductions for financial expenses
 
@@ -232,8 +224,7 @@ Credit card annual fees and applicable late fees tied to business transactions a
 
 $
 
-Other Maryland-Specific Deductions
-----------------------------------
+## Other Maryland-Specific Deductions
 
 Other deductions specific to Maryland
 

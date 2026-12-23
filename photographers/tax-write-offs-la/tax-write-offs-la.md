@@ -1,9 +1,10 @@
-Title: Louisiana Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Louisiana (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-la
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Louisiana photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -42,8 +42,7 @@ Louisiana has no statewide property tax, but parishes may assess tax on business
 
 $
 
-Studio/Office Rent, Utilities & Insurance LA
---------------------------------------------
+## Studio/Office Rent, Utilities & Insurance LA
 
 Deductions for studio and office expenses in LA
 
@@ -59,8 +58,7 @@ You can deduct part of your home expenses if used exclusively and regularly for 
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -100,8 +98,7 @@ When renting vehicles or booking hotels in Louisiana, the sales tax paid is incl
 
 $
 
-Contracted Labor
-----------------
+## Contracted Labor
 
 Deductions for contracted labor
 
@@ -135,8 +132,7 @@ Misclassifying employees as contractors can trigger penalties. Use IRS guideline
 
 $
 
-Training & Professional Development
------------------------------------
+## Training & Professional Development
 
 Deductions for training & professional development
 
@@ -170,8 +166,7 @@ Membership dues for organizations like PPA or local photographer guilds are dedu
 
 $
 
-Marketing & Advertising
------------------------
+## Marketing & Advertising
 
 Deductions for marketing & advertising
 
@@ -211,8 +206,7 @@ Sample albums, trade show materials, and expo booth fees are deductible. Louisia
 
 $
 
-Insurance & Licenses
---------------------
+## Insurance & Licenses
 
 Deductions for insurance & licenses
 
@@ -228,8 +222,7 @@ Occupational licenses, shoot permits, and LLC fees are deductible. Most Louisian
 
 $
 
-Supplies & Consumables
-----------------------
+## Supplies & Consumables
 
 Deductions for supplies & consumables
 
@@ -245,8 +238,7 @@ Items like printer paper, shipping supplies, presets, and software subscriptions
 
 $
 
-Financial Expenses
-------------------
+## Financial Expenses
 
 Deductions for financial expenses
 
@@ -262,8 +254,7 @@ Interest on business loans or credit cards is deductible if related to your busi
 
 $
 
-Other Deductions & Credits
---------------------------
+## Other Deductions & Credits
 
 Deductions for other deductions & credits
 

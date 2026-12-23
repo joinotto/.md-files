@@ -1,9 +1,10 @@
-Title: Connecticut Tax Write-Offs for Photographers
+# Tax Write-Offs for Photographers in Connecticut (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-ct
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
-Markdown Content:
 Discover how Connecticut photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -13,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear Deductions
----------------------------
+## Equipment & Gear Deductions
 
 Deductions for photography equipment and related gear
 
@@ -48,8 +48,7 @@ Image editing software, storage subscriptions, and apps used for photography are
 
 $
 
-Studio/Office Rent, Utilities & Insurance in Connecticut
---------------------------------------------------------
+## Studio/Office Rent, Utilities & Insurance in Connecticut
 
 Deductions for studio and office expenses
 
@@ -83,8 +82,7 @@ Repairs or upkeep to leased studio spaces—like repainting, lighting fixes, or 
 
 $
 
-Travel & Transportation in Connecticut
---------------------------------------
+## Travel & Transportation in Connecticut
 
 Deductions for travel and transportation expenses
 
@@ -118,8 +116,7 @@ If you lease a car or deduct depreciation, follow federal guidelines for caps an
 
 $
 
-Contracted Labor & Assistants
------------------------------
+## Contracted Labor & Assistants
 
 Deductions for contracted labor
 
@@ -153,8 +150,7 @@ If you control a worker’s schedule, provide equipment, or set strict rules, th
 
 $
 
-Training & Professional Development in Connecticut
---------------------------------------------------
+## Training & Professional Development in Connecticut
 
 Deductions for training & professional development
 
@@ -188,8 +184,7 @@ Keep records showing the course name, provider, and business purpose. If audited
 
 $
 
-Marketing & Advertising Costs
------------------------------
+## Marketing & Advertising Costs
 
 Deductions for marketing & advertising
 
@@ -223,8 +218,7 @@ If printed materials (like brochures or postcards) are produced in Connecticut, 
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for insurance & licenses
 
@@ -258,8 +252,7 @@ Fees to attorneys for contract review or accountants for tax prep are deductible
 
 $
 
-Props, Backdrops & Consumable Supplies (Business Use)
------------------------------------------------------
+## Props, Backdrops & Consumable Supplies (Business Use)
 
 Deductions for supplies & consumables
 
@@ -293,8 +286,7 @@ CT sales tax (6.35%) applies to items you buy and resell. Use a resale certifica
 
 $
 
-Bank Fees, Loan Interest & Financial Expenses
----------------------------------------------
+## Bank Fees, Loan Interest & Financial Expenses
 
 Deductions for financial expenses
 

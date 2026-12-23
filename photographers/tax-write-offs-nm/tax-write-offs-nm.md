@@ -1,12 +1,10 @@
-Title: Tax Write-Offs for Photographers Across the US | Otto
+# Tax Write-Offs for Photographers in New Mexico (2025)
 
-URL Source: https://joinotto.com/photographers/tax-write-offs-nm
-
-Markdown Content:
-Tax Write-Offs for Photographers in New Mexico (2025)
------------------------------------------------------
+[Sign In](https://app.joinotto.com/auth/signin)[Get Started For Free](https://app.joinotto.com/auth/signup)
 
 Discover how New Mexico photographers can take advantage of every tax deduction available in 2025 to maximize savings and grow their business.
+
+[Get Started For Free](https://app.joinotto.com/auth/signup)[Book a Demo](https://app.joinotto.com/auth/signin)
 
 ### Your Estimated Tax Savings
 
@@ -16,8 +14,7 @@ Potential annual tax savings based on your inputs
 
 No write-offs entered yet. Start by adding expenses below.
 
-Equipment & Gear
-----------------
+## Equipment & Gear
 
 Deductions for photography equipment and related gear
 
@@ -45,8 +42,7 @@ Camera and gear repairs are deductible business expenses. New Mexico accepts all
 
 $
 
-Studio/Office Rent, Utilities & Insurance
------------------------------------------
+## Studio/Office Rent, Utilities & Insurance
 
 Deductions for studio and office expenses
 
@@ -80,8 +76,7 @@ Premiums for business liability insurance policies—including general liability
 
 $
 
-Travel & Transportation
------------------------
+## Travel & Transportation
 
 Deductions for travel and transportation expenses
 
@@ -109,8 +104,7 @@ Meals during business travel are 50% deductible. NM conforms to federal treatmen
 
 $
 
-Subcontractors & Assistants & Freelancers
------------------------------------------
+## Subcontractors & Assistants & Freelancers
 
 Deductions for contracted labor
 
@@ -138,8 +132,7 @@ Smaller contractor payments (under $600) are still deductible. NM allows all rea
 
 $
 
-Training, Education & Professional Development
-----------------------------------------------
+## Training, Education & Professional Development
 
 Deductions for training & professional development
 
@@ -167,8 +160,7 @@ Travel to attend qualifying business workshops is deductible. NM adheres to fede
 
 $
 
-Marketing & Advertising
------------------------
+## Marketing & Advertising
 
 Deductions for marketing & advertising
 
@@ -196,8 +188,7 @@ Hiring a marketing coach, designer, or software tools for promotions is deductib
 
 $
 
-Props, Backdrops & Consumable Supplies
---------------------------------------
+## Props, Backdrops & Consumable Supplies
 
 Deductions for props, backdrops, and consumable supplies
 
@@ -225,8 +216,7 @@ Postage, boxes, and delivery-related packaging costs are deductible. NM includes
 
 $
 
-Business Insurance, Licensing & Permits
----------------------------------------
+## Business Insurance, Licensing & Permits
 
 Deductions for business insurance, licensing, and permits
 
@@ -254,8 +244,7 @@ If bonding or insurance is required to pull permits (e.g., for public venue shoo
 
 $
 
-Bank Fees, Loan Interest & Financial Costs
-------------------------------------------
+## Bank Fees, Loan Interest & Financial Costs
 
 Deductions for bank fees, loan interest, and financial costs
 
@@ -283,8 +272,7 @@ Fees paid to accountants, tax preparers, and attorneys for business services (LL
 
 $
 
-Other Mexico-Specific Deductions
---------------------------------
+## Other Mexico-Specific Deductions
 
 Deductions for other deductions & credits
 

@@ -1,12 +1,48 @@
-[Home](https://joinotto.com/)
+# AI Accounting Software for Freelancers and Creators
 
-AI Accounting Software
+[Home](https://joinotto.com/)AI Accounting Software
 
 Built for creators
 
-AI + real finance experts handle your books, taxes, invoices, and compliance — so you don't have to.
+## Accounting that actually keeps up with creators
+
+See live profit and loss, cash flow forecasts, and tax-ready reports as transactions come in, with a real CPA behind every number.
+
+[Get Started →](https://app.joinotto.com/auth/signup?utm_source=accounting&utm_medium=cta&utm_campaign=conversion&utm_content=hero-get-started)
+
+Otto Dashboard
+
+Total Revenue
+
+$98,760+15.7%
+
+YouTube AdSense
+
+Revenue
+
++$4,100.00
+
+Video Editing Software
+
+Software
+
+-$89.99
+
+Sponsorship Deal
+
+Revenue
+
++$7,000.00
+
+Equipment Upgrade
+
+Equipment
+
+-$1,500.00
 
 Software + a Real Finance Team
+
+## AI Accounting Software combines intelligent automation with hands-on finance pros
 
 So your accounts are accurate, your questions get answers, and your business is always ready for what's next.
 
@@ -54,6 +90,8 @@ Response time
 
 Under 2 hours
 
+## Capture & Reconcile Everything
+
 You shouldn't have to track deposits across six platforms or spend weekends searching for receipts.
 
 Otto AI Accounting Software automates the busywork, catches what others miss, and keeps your financial records clean without the clutter.
@@ -94,21 +132,31 @@ Transactions processed daily
 
 INCLUDED AT NO EXTRA COST
 
-Catch-up bookkeeping Global search Unlimited receipts Historical imports Multi-platform sync
+Catch-up bookkeepingGlobal searchUnlimited receiptsHistorical importsMulti-platform sync
+
+## Stay Compliant Without the Calendar Creep
 
 Otto AI handles tax filings, vendor paperwork, and ongoing compliance so nothing gets missed and nothing piles up.
+
+#### Federal + state tax return prep
 
 +
 
 Optional, full-service filing included
 
+#### Quarterly tax planning sessions
+
 +
 
 With licensed CPAs who understand creators
 
+#### Entity management
+
 +
 
 Documents, ownership, compliance tasks automated
+
+#### Continuous audit checks
 
 +
 
@@ -128,21 +176,35 @@ Never worry about
 
 Compliance coverage
 
+## Get Instant Clarity, Not Just Reports
+
 Static balance sheets and vague numbers don't help you run a company.
 
 Otto AI Accounting Software gives you live, decision-ready insights and lets you ask the questions that matter.
+
+#### Live updating P&L
 
 See real-time profitability changes
 
 See revenue, expenses, and profit update in real-time as transactions come in.
 
+#### Cash flow dashboard
+
 Know exactly what's coming in and out
+
+#### KPI widgets
 
 Surface trends and anomalies automatically
 
+#### AI explain this line
+
 Get context for every transaction
 
+#### Multi-entity views
+
 Manage multiple businesses in one place
+
+#### Document vault
 
 Secure backups with automated organization
 
@@ -162,14 +224,58 @@ Export
 
 Any format
 
+## How Otto is different
+
 Built for creators, not generic bookkeeping.
+
+Category
+
+Otto
+
+DIY tools (QuickBooks)
+
+Traditional accountants
+
+Time saved
+
+Saves 10+ hours/month
+
+DIY setup and cleanup
+
+Slow email back-and-forth
+
+Visibility
+
+Live dashboard anytime
+
+You build reports yourself
+
+Monthly snapshots only
+
+Automation
+
+Auto-categorization + checks
+
+Mostly manual tagging
+
+Manual bookkeeping process
+
+Support
+
+AI + real finance experts
+
+Tool support only
+
+One person, limited bandwidth
+
+## Otto AI Accounting Software vs Other Platforms
 
 Other Accounting Software Locks you into brittle spreadsheets, surprise fees, and endless tab switching.
 
 Otto AI Accounting Software Brings bank feeds, auto categorization, reconciliations, and expert review together in a single, intuitive dashboard Replaces Xero, Freshbooks, Wave, Quickbooks, Trullion & more.
 
 | Feature | Otto AI | Finally | Fincent | FreshBooks |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Bank & Credit-Card Integration |  |  |  |  |
 | 24/7 Bank-Feed Reconciliation (Continuous Close) |  |  |  |  |
 | Automatic Transaction Categorization |  |  |  |  |
@@ -196,7 +302,7 @@ Otto AI Accounting Software Brings bank feeds, auto categorization, reconciliati
 | Tax Returns & Preparation |  |  |  |  |
 | Catch-Up Bookkeeping |  |  |  |  |
 
-Comprehensive financial solutions for your business needs.
+## Accounting FAQs
 
 What is Accounting?
 
@@ -261,6 +367,8 @@ SECURE 256-bit
 SOC 2 Compliant
 
 BBB ACCREDITED
+
+## You're running a creator business, not just earning money.
 
 Otto handles your accounting so you can focus on growth. Set up in minutes. Save hours every week.
 

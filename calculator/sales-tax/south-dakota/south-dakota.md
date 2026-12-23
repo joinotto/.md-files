@@ -1,140 +1,161 @@
-Title: South Dakota Sales Tax Calculator and Local Rates 2025
+# Calculate South Dakota Sales Tax with Accuracy and Speed
 
-URL Source: https://joinotto.com/calculator/sales-tax/south-dakota
+Effortlessly compute sales tax in South Dakota with precision. Our South Dakota Sales Tax Calculator ensures compliance, optimizes invoicing, and simplifies business accounting for self-employed professionals.
 
-Markdown Content:
-South Dakota Sales Tax Calculator – Accurate, Instant Tax Calculations
-----------------------------------------------------------------------
+Live Calculator
 
-Easily calculate sales tax in South Dakota with precision. The South Dakota Sales Tax Calculator helps you stay compliant, streamline invoicing, and simplify your business accounting.
+## Quickly Estimate Your Sales Tax
 
-Enter your amount
-
-Enter your sales tax rate %
+Input any amount, toggle between tax-included and tax-excluded modes, or use handy presets for swift calculations.
 
 %
 
-Amount includes sales tax Amount excludes sales tax
+State Data Explorer
 
-Amount of sales tax:$40.31
+## State & Local Sales Tax Rates
 
-Price before tax:$959.69
+Switch years, explore our interactive map, and expand tables to compare state sales tax rates comprehensively.
 
-Sales Tax Calculator By States
-------------------------------
+Louisiana selected
 
-| City | Total Sales Tax Rate |
-| --- | --- |
-| Sioux Falls | 6.5% |
-| Rapid City | 6.5% |
-| Aberdeen | 6.5% |
-| Brookings | 6.5% |
-| Watertown | 6.5% |
-| Mitchell | 6.5% |
-| Pierre | 6.5% |
-| Huron | 6.5% |
-| Spearfish | 6.5% |
+### Louisiana
 
-| County | Total Sales Tax Rate |
-| --- | --- |
-| Minnehaha County | 6.5% |
-| Pennington County | 6.5% |
-| Brown County | 6.5% |
-| Brookings County | 6.5% |
-| Codington County | 6.5% |
-| Davison County | 6.5% |
-| Hughes County | 6.5% |
-| Lawrence County | 6.5% |
+Louisiana has a 10.11% combined state and average local sales tax rate in 2026.
 
-How to Use Our South Dakota Sales Tax Calculator
-------------------------------------------------
+State sales tax rate
+
+5.00%
+
+Average local rate
+
+5.11%
+
+Max local rate
+
+7.00%
+
+Combined rate
+
+10.11%
+
+Combined rate indicator
+
+0.00% 10.11%
+
+Year insight
+
+Louisiana is the highest combined-rate state in 2026 at 10.11%.
+
+### Expand or Collapse Table
+
+Tables update automatically when you switch years or select a state from the map.
+
+| State | State rate | Avg. local | Max local | Combined | Rank |
+|---|---|---|---|---|---|
+| [Alabama](https://joinotto.com/calculator/sales-tax/alabama) | 4.00% | 5.46% | 11.00% | 9.46% | 5 |
+| [Alaska](https://joinotto.com/calculator/sales-tax/alaska) | 0.00% | 1.82% | 7.85% | 1.82% | 46 |
+| [Arizona](https://joinotto.com/calculator/sales-tax/arizona) | 5.60% | 2.92% | 5.30% | 8.52% | 11 |
+| [Arkansas](https://joinotto.com/calculator/sales-tax/arkansas) | 6.50% | 2.96% | 6.125% | 9.46% | 4 |
+| [California](https://joinotto.com/calculator/sales-tax/california) | 7.25% | 1.74% | 5.25% | 8.99% | 7 |
+| [Colorado](https://joinotto.com/calculator/sales-tax/colorado) | 2.90% | 4.99% | 9.10% | 7.89% | 16 |
+| [Connecticut](https://joinotto.com/calculator/sales-tax/connecticut) | 6.35% | 0.00% | 0.00% | 6.35% | 33 |
+| [Delaware](https://joinotto.com/calculator/sales-tax/delaware) | 0.00% | 0.00% | 0.00% | 0.00% | 47 |
+| [Florida](https://joinotto.com/calculator/sales-tax/florida) | 6.00% | 0.98% | 2.00% | 6.98% | 28 |
+| [Georgia](https://joinotto.com/calculator/sales-tax/georgia) | 4.00% | 3.49% | 5.00% | 7.49% | 18 |
+| [Hawaii](https://joinotto.com/calculator/sales-tax/hawaii) | 4.00% | 0.50% | 0.50% | 4.50% | 45 |
+| [Idaho](https://joinotto.com/calculator/sales-tax/idaho) | 6.00% | 0.03% | 3.00% | 6.03% | 37 |
+| [Illinois](https://joinotto.com/calculator/sales-tax/illinois) | 6.25% | 2.71% | 4.75% | 8.96% | 8 |
+| [Indiana](https://joinotto.com/calculator/sales-tax/indiana) | 7.00% | 0.00% | 0.00% | 7.00% | 24 |
+| [Iowa](https://joinotto.com/calculator/sales-tax/iowa) | 6.00% | 0.94% | 2.00% | 6.94% | 29 |
+| [Kansas](https://joinotto.com/calculator/sales-tax/kansas) | 6.50% | 2.19% | 4.25% | 8.69% | 9 |
+| [Kentucky](https://joinotto.com/calculator/sales-tax/kentucky) | 6.00% | 0.00% | 0.00% | 6.00% | 38 |
+| [Louisiana](https://joinotto.com/calculator/sales-tax/louisiana) | 5.00% | 5.11% | 7.00% | 10.11% | 1 |
+| [Maine](https://joinotto.com/calculator/sales-tax/maine) | 5.50% | 0.00% | 0.00% | 5.50% | 44 |
+| [Maryland](https://joinotto.com/calculator/sales-tax/maryland) | 6.00% | 0.00% | 0.00% | 6.00% | 38 |
+| [Massachusetts](https://joinotto.com/calculator/sales-tax/massachusetts) | 6.25% | 0.00% | 0.00% | 6.25% | 35 |
+| [Michigan](https://joinotto.com/calculator/sales-tax/michigan) | 6.00% | 0.00% | 0.00% | 6.00% | 38 |
+| [Minnesota](https://joinotto.com/calculator/sales-tax/minnesota) | 6.875% | 1.26% | 3.00% | 8.14% | 15 |
+| [Mississippi](https://joinotto.com/calculator/sales-tax/mississippi) | 7.00% | 0.06% | 1.00% | 7.06% | 23 |
+| [Missouri](https://joinotto.com/calculator/sales-tax/missouri) | 4.225% | 4.22% | 5.763% | 8.44% | 12 |
+| [Montana](https://joinotto.com/calculator/sales-tax/montana) | 0.00% | 0.00% | 0.00% | 0.00% | 47 |
+| [Nebraska](https://joinotto.com/calculator/sales-tax/nebraska) | 5.50% | 1.48% | 2.00% | 6.98% | 27 |
+| [Nevada](https://joinotto.com/calculator/sales-tax/nevada) | 6.85% | 1.39% | 1.525% | 8.24% | 13 |
+| [New Hampshire](https://joinotto.com/calculator/sales-tax/new-hampshire) | 0.00% | 0.00% | 0.00% | 0.00% | 47 |
+| [New Jersey](https://joinotto.com/calculator/sales-tax/new-jersey) | 6.625% | -0.02% | 3.313% | 6.60% | 30 |
+| [New Mexico](https://joinotto.com/calculator/sales-tax/new-mexico) | 4.875% | 2.79% | 4.5625% | 7.67% | 17 |
+| [New York](https://joinotto.com/calculator/sales-tax/new-york) | 4.00% | 4.54% | 4.875% | 8.54% | 10 |
+| [North Carolina](https://joinotto.com/calculator/sales-tax/north-carolina) | 4.75% | 2.25% | 2.75% | 7.00% | 26 |
+| [North Dakota](https://joinotto.com/calculator/sales-tax/north-dakota) | 5.00% | 2.09% | 3.75% | 7.09% | 22 |
+| [Ohio](https://joinotto.com/calculator/sales-tax/ohio) | 5.75% | 1.54% | 2.25% | 7.29% | 21 |
+| [Oklahoma](https://joinotto.com/calculator/sales-tax/oklahoma) | 4.50% | 4.56% | 7.00% | 9.06% | 6 |
+| [Oregon](https://joinotto.com/calculator/sales-tax/oregon) | 0.00% | 0.00% | 0.00% | 0.00% | 47 |
+| [Pennsylvania](https://joinotto.com/calculator/sales-tax/pennsylvania) | 6.00% | 0.34% | 2.00% | 6.34% | 34 |
+| [Rhode Island](https://joinotto.com/calculator/sales-tax/rhode-island) | 7.00% | 0.00% | 0.00% | 7.00% | 24 |
+| [South Carolina](https://joinotto.com/calculator/sales-tax/south-carolina) | 6.00% | 1.49% | 3.00% | 7.49% | 19 |
+| [South Dakota](https://joinotto.com/calculator/sales-tax/south-dakota) | 4.20% | 1.91% | 4.50% | 6.11% | 36 |
+| [Tennessee](https://joinotto.com/calculator/sales-tax/tennessee) | 7.00% | 2.61% | 2.75% | 9.61% | 2 |
+| [Texas](https://joinotto.com/calculator/sales-tax/texas) | 6.25% | 1.95% | 2.00% | 8.20% | 14 |
+| [Utah](https://joinotto.com/calculator/sales-tax/utah) | 6.10% | 1.32% | 4.70% | 7.42% | 20 |
+| [Vermont](https://joinotto.com/calculator/sales-tax/vermont) | 6.00% | 0.39% | 1.00% | 6.39% | 32 |
+| [Virginia](https://joinotto.com/calculator/sales-tax/virginia) | 5.30% | 0.47% | 2.70% | 5.77% | 41 |
+| [Washington](https://joinotto.com/calculator/sales-tax/washington) | 6.50% | 3.01% | 4.10% | 9.51% | 3 |
+| [West Virginia](https://joinotto.com/calculator/sales-tax/west-virginia) | 6.00% | 0.59% | 1.00% | 6.59% | 31 |
+| [Wisconsin](https://joinotto.com/calculator/sales-tax/wisconsin) | 5.00% | 0.72% | 2.90% | 5.72% | 42 |
+| [Wyoming](https://joinotto.com/calculator/sales-tax/wyoming) | 4.00% | 1.56% | 3.00% | 5.56% | 43 |
+| [District of Columbia](https://joinotto.com/calculator/sales-tax/district-of-columbia) | 6.00% | 0.00% | 0.00% | 6.00% | N/A |
+
+## Steps to Use the South Dakota Sales Tax Calculator
 
 1
 
-Enter your sale amount – Begin with the pre-tax total for your sale.
+1. Enter your sales amount – Begin with your pre-tax total.
 
 2
 
-Select your location – South Dakota sales tax rates vary by city, county, and district.
+2. Choose your location – Sales tax rates in South Dakota vary by location.
 
 3
 
-Calculate instantly – Get precise totals with our sales tax in South Dakota calculator.
+3. Get immediate results – Calculate precise tax totals using the South Dakota Sales Tax Calculator.
 
-Stop Guessing Your Sales Tax South Dakota Obligations
------------------------------------------------------
+## Otto AI Streamlines Everything from Business Formation to Tax Filing
 
-Whether you're selling in Los Angeles, San Francisco, or anywhere in between, Otto AI South Dakota sales tax calculator ensures you charge the correct amount every time, helping you avoid mistakes and build customer trust.
+Access all necessary tools to manage, organize, and expand your business effortlessly.
 
-![Image 1: Quickly Compute Sales Tax in South Dakota with Our South Dakota Sales Tax Calculator](https://assets.joinotto.com/bookkeeping-section-1.webp)
+### Entity Management
 
-### Quickly Compute Sales Tax in South Dakota with Our South Dakota Sales Tax Calculator
+Efficiently manage business formation, incorporation, S Corp configuration, and compliance.
 
-Whether your business is in Sioux Falls, Rapid City, or Aberdeen, the South Dakota Sales Tax Calculator ensures you apply the correct tax rate. Don't second-guess what is the sales tax in South Dakota—calculate it instantly and stay compliant with ease.
+### [Invoicing](https://joinotto.com/invoicing)
 
-*   Accurate calculations for any South Dakota location
+Create, dispatch, and control invoices effortlessly. Monitor payments to maintain a steady cash flow.
 
-*   Instant results for quick decision making
+### [Bookkeeping](https://joinotto.com/bookkeeping)
 
-*   Helps maintain compliance with state and local tax laws
+Experience a smart financial assistant coupled with a dedicated bookkeeping team.
 
-![Image 2: Understanding State and Local Sales Tax in South Dakota](https://assets.joinotto.com/bookkeeping-software-section-2.webp)
+### [Taxes](https://joinotto.com/tax)
 
-### Understanding State and Local Sales Tax in South Dakota
+Plan taxes confidently with expert CPAs and sophisticated tools for tracking deductions.
 
-The base state sales tax in South Dakota is 4.2%, which is applied broadly to tangible personal property and services. However, municipalities can impose additional local sales taxes, usually adding 1% to 2%, bringing the total rate up to 6.2% or higher in some locations. This makes it essential to understand both state and local tax rates when billing customers.
+### [Reports](https://joinotto.com/reporting)
 
-*   Base state rate of 4.2%
+Access real-time business reports that reveal your current standing and future steps.
 
-*   Local taxes can add 1-2% more
+### [AI Accounting Software](https://joinotto.com/accounting)
 
-*   Total rates up to 6.2% or higher
+Comprehensive accounting software for small businesses to manage books, taxes, invoices, and contracts.
 
-![Image 3: Stay Compliant and Avoid Errors with the SD Sales Tax Calculator](https://assets.joinotto.com/financial-visibility-bookkeeping-section-3.webp)
+## South Dakota Sales Tax Calculator FAQs
 
-### Stay Compliant and Avoid Errors with the SD Sales Tax Calculator
+South Dakota's state sales tax rate is 4.2%. Local taxes may increase total rates to 6.2% or more, subject to city-specific variations.
 
-Misapplying sales tax in South Dakota can expose your business to compliance risks, penalties, and potential audits from the South Dakota Department of Revenue. The SD Sales Tax Calculator automates this process by ensuring that each sale reflects the correct tax rate.
+Input the sales amount and location. The calculator then applies accurate combined state and local tax rates to deliver the total tax due.
 
-*   Reduces risk of compliance issues
-
-*   Helps avoid costly penalties
-
-*   Keeps your business audit-ready
-
-![Image 4: Streamline Invoicing and Checkout with the South Dakota Sales Tax Calculator](https://assets.joinotto.com/real-team-bookkeeping-section-4.webp)
-
-### Streamline Invoicing and Checkout with the South Dakota Sales Tax Calculator
-
-Billing accuracy is crucial for maintaining customer trust and smooth financial operations. The South Dakota Sales Tax Calculator integrates seamlessly with your invoicing process, automatically calculating the appropriate sales tax for each sale based on your customer's location.
-
-*   Simplifies the checkout process
-
-*   Ensures accurate invoicing
-
-*   Enhances customer satisfaction
-
-From Formation to Tax Filing, Otto AI Takes Care of It All
-----------------------------------------------------------
-
-Everything you need to manage, organize, and grow your business with ease.
-
-South Dakota Sales Tax Calculator FAQs
---------------------------------------
-
-The state sales tax rate in South Dakota is 4.2%, with additional local taxes that can raise the total rate to 6.2% or higher depending on the city.
-
-Enter the sale amount and location, and the calculator automatically applies the correct combined state and local tax rates to provide the total tax.
-
-Sales tax in South Dakota applies to tangible personal property, certain services, admissions, and utilities, among other taxable categories.
+South Dakota sales tax encompasses tangible personal property, specific services, admissions, utilities, and additional taxable items.
 
 Yes. Businesses meeting South Dakota's economic nexus thresholds must collect and remit sales tax on online sales delivered within the state.
 
-Filing frequency varies based on your tax liability and can be monthly, quarterly, or annually, as determined by the South Dakota Department of Revenue.
+Filing frequency is contingent upon your tax liability, with options for monthly, quarterly, or annual filing as directed by the South Dakota Department of Revenue.
 
-Yes. The SD Sales Tax Calculator keeps track of all sales and tax amounts, making it easy to generate reports for filing and audit preparation.
-
-Manage Accounting, Invoicing, and Contracts with Otto AI
---------------------------------------------------------
-
-Start using Otto AI today to calculate South Dakota sales tax, send professional invoices, manage your contracts, and keep your accounting organized—all in one powerful platform.
+Indeed, the SD Sales Tax Calculator logs sales and tax amounts, facilitating easy report generation for filing and audit purposes.
