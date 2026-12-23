@@ -6,10 +6,6 @@ Designed for Bahamian freelancers. Otto AI helps Bahamas creators sign PDFs and 
 
 Sign & Customize PDF Files
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDFs Up to 10MB in Size
 
 Page Navigation

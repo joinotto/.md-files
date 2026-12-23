@@ -6,10 +6,6 @@ Designed for Samoan freelancers. Otto AI helps Samoan creators sign PDFs and man
 
 EDIT & SIGN
 
-📄
-
-Drop your PDF file here or click to browse
-
 Upload PDFs up to 10MB in size
 
 Page 1 of 1

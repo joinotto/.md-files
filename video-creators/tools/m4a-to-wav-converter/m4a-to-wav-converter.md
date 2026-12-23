@@ -6,15 +6,7 @@ Process audio files securely in your browser with our M4A to WAV converter. No d
 
 **🔒 Your files are processed securely and not stored permanently.** No watermark. No sign-up required. Files are automatically deleted after processing.
 
-📁
-
-Drop your M4A file here
-
-or click to browse
-
 ### Conversion Settings
-
-Converting...
 
 -
 

@@ -4,16 +4,6 @@
 
 Convert HEIC images to JPG format securely in your browser. Fast, high-quality HEIC to JPEG converter with secure file processing and easy downloads. No downloads, no sign-ups, and zero watermarks.
 
-📱
-
-Drop your HEIC files here
-
-or click to browse (single or multiple files)
-
-### Conversion Settings
-
-Converting...
-
 ## Convert images in 3 simple steps
 
 No complicated software required. Our HEIC to JPG converter has your optimized JPG ready for sharing in seconds.

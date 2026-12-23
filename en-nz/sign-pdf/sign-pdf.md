@@ -6,10 +6,6 @@ Trusted by New Zealand freelancers. Otto AI helps NZ creators sign PDFs and mana
 
 SIGN & EDIT
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

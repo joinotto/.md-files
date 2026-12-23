@@ -6,10 +6,6 @@ Built for Singapore freelancers. Otto AI helps Singaporean creators sign PDFs, m
 
 SIGN & CUSTOMIZE
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

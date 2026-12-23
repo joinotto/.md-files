@@ -6,10 +6,6 @@ Compress videos online without losing quality. Reduce file size for YouTube, Ins
 
 **🔒 Your files are processed securely and not stored permanently.** No watermark. No sign-up required. Files are automatically deleted after processing.
 
-🎬
-
-Drop your video file here
-
 Supports MP4, MOV, AVI, MKV, WebM (max 500MB)
 
 ### Compression Settings

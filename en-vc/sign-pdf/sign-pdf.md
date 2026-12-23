@@ -6,10 +6,6 @@ Trusted by Saint Vincentian freelancers. Otto AI helps Saint Vincent creators si
 
 SIGN WITH IMAGE & CUSTEXTOMIZE
 
-📄
-
-Drop your PDF file here or click to browse
-
 PDF files up to 10MB supported
 
 Page 1 of 1 for PDF Signing

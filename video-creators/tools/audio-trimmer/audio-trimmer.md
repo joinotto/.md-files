@@ -4,10 +4,6 @@
 
 Trim audio files online for free. Cut MP3, WAV, and other audio clips quickly with an easy-to-use audio trimmer for creators and social media. No downloads, no sign-ups.
 
-🎵
-
-Drop your audio file here
-
 Supports MP3, WAV, M4A, AAC
 
 ### Trim Selection

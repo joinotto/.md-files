@@ -6,10 +6,6 @@ Trusted by Kiribati freelancers. Otto AI helps creators in Kiribati sign PDFs an
 
 SIGNATEXTURE & EDITEXTWITEXTHG
 
-📄
-
-Drop your PDF file here or click to browse
-
 Easily process PDF files up to 10MB
 
 CURRENTLY VIEWING PAGE 1

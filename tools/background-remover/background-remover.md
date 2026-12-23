@@ -4,12 +4,6 @@
 
 Remove background from photos instantly in your browser. Create transparent PNGs for product photos, logos, and graphics with zero upload.
 
-✨
-
-Drop your image here to remove background
-
-or click to browse from your device
-
 Transparent Preview
 
 Target Color to Remove

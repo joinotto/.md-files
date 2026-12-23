@@ -6,10 +6,6 @@ Built for Kenyan freelancers. Otto AI helps Kenyan creators sign PDFs, manage co
 
 SIGN & EDIT
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

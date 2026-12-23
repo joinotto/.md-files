@@ -6,10 +6,6 @@ Built for Saint Kitts freelancers. Otto AI helps Saint Kitts & Nevis creators si
 
 SIGN & EDIT
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

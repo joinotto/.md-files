@@ -6,10 +6,6 @@ Built for Irish freelancers. Otto AI helps Irish creators sign PDFs, manage cont
 
 SIGN & MODIFY
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB for immediate signing
 
 Page 1 of 1

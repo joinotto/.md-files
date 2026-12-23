@@ -4,17 +4,9 @@
 
 Process OGG audio files securely in your browser with our OGG to MP3 converter. No downloads, no sign-ups, and zero watermarks. Experience lightning-fast conversion.
 
-🎵
-
-Drop your OGG file here
-
-or click to browse
-
 ### Conversion Settings
 
 Higher bitrate = better audio quality but larger file size. MP3 format ensures maximum compatibility across devices.
-
-Converting...
 
 -
 

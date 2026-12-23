@@ -6,10 +6,6 @@ Trim videos online in seconds. Cut start and end of your video without uploading
 
 **🔒 Your video is processed in your browser. No upload required.** Trim only what you need — no quality loss. Works best for short clips and quick edits.
 
-🎬
-
-Drop your video file here
-
 Supports MP4, MOV, WebM • Max 500MB recommended
 
 ### Trim Your Video

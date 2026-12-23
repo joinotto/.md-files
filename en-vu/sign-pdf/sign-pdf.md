@@ -6,10 +6,6 @@ Built for Vanuatuan freelancers. Otto AI helps Vanuatu creators sign PDFs and ma
 
 SIGN & CUSTOMIZE
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

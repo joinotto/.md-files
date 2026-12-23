@@ -6,15 +6,7 @@ Convert WAV to MP4 online for free. Turn audio into video format for better comp
 
 **🔒 Your files are processed securely and not stored permanently.** No watermark. No sign-up required. Files are automatically deleted after processing.
 
-🎵
-
-Drop your WAV file here
-
-or click to browse
-
 ### Conversion Settings
-
-Converting...
 
 -
 

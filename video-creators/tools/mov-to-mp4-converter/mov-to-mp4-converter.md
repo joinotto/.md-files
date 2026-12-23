@@ -6,15 +6,7 @@ Process versatile media files securely in your browser with our MOV to MP4 conve
 
 **🔒 Your files are processed securely and not stored permanently.** No watermark. No sign-up required. Files are automatically deleted after processing.
 
-📁
-
-Drop your MOV file here
-
-or click to browse
-
 ### Conversion Settings
-
-Converting...
 
 -
 

@@ -6,10 +6,6 @@ Built for Papua New Guinean freelancers. Otto AI helps PNG creators sign PDFs an
 
 SIGN & EDIT
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

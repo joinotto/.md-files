@@ -6,10 +6,6 @@ Built for Seychellois freelancers. Otto AI helps Seychelles creators sign PDFs a
 
 SIGN & EDIT
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

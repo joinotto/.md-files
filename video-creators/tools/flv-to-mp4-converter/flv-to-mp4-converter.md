@@ -6,15 +6,7 @@ Convert FLV files to MP4 online for free. Fast, secure, and compatible with all 
 
 **🔒 Your files are processed securely and not stored permanently.** No watermark. No sign-up required. Files are automatically deleted after processing.
 
-📁
-
-Drop your FLV file here
-
-or click to browse
-
 ### Conversion Settings
-
-Converting...
 
 -
 

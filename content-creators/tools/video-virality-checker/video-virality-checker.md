@@ -6,8 +6,6 @@ Drop your TikTok, Reel, or Short and get an instant virality score. Find out if 
 
 ### Drop your video here
 
-or click to browse
-
 MP4, MOV, WebM up to 500MB
 
 ### Paste your video URL
@@ -219,8 +217,6 @@ Yes! After analyzing your video, you can share your virality score directly to s
 Our tool provides specific recommendations based on your analysis. Common improvements include stronger hooks in the first 3 seconds, faster pacing, using trending audio, adding emotional elements, and creating looping content for better retention.
 
 ## Ready to Go Viral?
-
-Drop your video and get your free virality score. No sign-up required.
 
 ## Run Your Creative Business with Otto AI
 

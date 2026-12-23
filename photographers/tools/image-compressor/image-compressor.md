@@ -4,10 +4,6 @@
 
 No complicated software required. Our image compressor has your optimized JPG, PNG, or WebP ready for sharing in seconds.
 
-🗜️
-
-Drop your images here
-
 Supports JPG, PNG, and WebP files up to 10MB each
 
 ### Compression Settings

@@ -6,10 +6,6 @@ Designed for Trinidadian freelancers. Otto AI helps Trinidad & Tobago creators s
 
 SIGN & EDIT
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

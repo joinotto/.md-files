@@ -4,15 +4,7 @@
 
 Easily extract audio from your MKV files by converting them to MP3 format. Otto's tool is free, fast, and secure, ensuring high-quality audio output.
 
-📁
-
-Drop your MKV file here
-
-or click to browse
-
 ### Conversion Settings
-
-Processing...
 
 -
 

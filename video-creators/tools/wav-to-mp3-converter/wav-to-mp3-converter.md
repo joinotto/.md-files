@@ -4,15 +4,7 @@
 
 Process audio files securely in your browser. No downloads, no sign-ups, and absolutely zero watermarks. Experience lightning-fast conversion with quality control.
 
-🎵
-
-Drop your WAV file here
-
-or click to browse (Max 100MB)
-
 ### Conversion Settings
-
-Converting...
 
 -
 

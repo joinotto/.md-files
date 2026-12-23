@@ -6,10 +6,6 @@ Designed for Dominican freelancers. Otto AI helps Dominica creators sign PDFs an
 
 SIGN & CUSTOMIZE
 
-📄
-
-Drop your PDF file here or click to browse
-
 Support PDFs up to 10MB easily
 
 Page 1 of 1

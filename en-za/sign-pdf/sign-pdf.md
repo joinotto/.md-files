@@ -6,10 +6,6 @@ Trusted by freelancers across South Africa. Otto AI helps South African creators
 
 SIGN & CUSTOMIZE
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDFs up to 10MB
 
 Page Page 1 of 1

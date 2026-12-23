@@ -6,10 +6,6 @@ Convert video to GIF online for free. Upload, trim, and create high-quality GIFs
 
 **🔒 Your video is processed in your browser. No upload required.** Convert videos to GIFs instantly with full control over quality, size, and timing.
 
-🎬
-
-Drop your video file here
-
 Supports MP4, MOV, WebM, AVI • Max 500MB recommended
 
 ### ⏱️ Trim Controls

@@ -6,15 +6,7 @@ Convert WebM to MP4 online for free. Fast, secure, and works on all devices. No 
 
 **🔒 Your files are processed securely and automatically deleted after conversion.** No watermark. No sign-up required. Privacy-first approach.
 
-📁
-
-Drop your WebM file here
-
-or click to browse
-
 ### Conversion Settings
-
-Converting...
 
 -
 

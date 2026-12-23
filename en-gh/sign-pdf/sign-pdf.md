@@ -6,10 +6,6 @@ Trusted by Ghanaian freelancers. Otto AI helps Ghanaian creators sign PDFs and m
 
 SIGN & MODIFY
 
-📄
-
-Drop your PDF file here or click to browse
-
 Accepts PDF Files Up to 10MB
 
 Page 1 of 1

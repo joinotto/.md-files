@@ -4,16 +4,6 @@
 
 Convert JPG and JPEG images to TIFF format securely in your browser. Perfect for printing, publishing, and professional workflows. No downloads, no sign-ups, and zero watermarks. Experience high-quality conversion with flexible compression options.
 
-🖼️
-
-Drop your JPG files here
-
-or click to browse (single or multiple files)
-
-### Conversion Settings
-
-Converting...
-
 ## Convert images in 3 simple steps
 
 No complicated software required. Our JPG to TIFF converter has your professional TIFF ready for printing in seconds.

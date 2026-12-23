@@ -4,12 +4,6 @@
 
 Convert MOV video files to MP3 audio securely in your browser. No downloads, no sign-ups, and absolutely zero watermarks. Experience lightning-fast MOV to MP3 convert processing.
 
-🎵
-
-Drop your MOV file here
-
-or click to browse
-
 ### Audio Extraction Settings
 
 to

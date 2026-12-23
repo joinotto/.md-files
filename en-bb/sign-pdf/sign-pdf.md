@@ -6,10 +6,6 @@ Trusted by Barbadian freelancers. Otto AI helps Barbados creators sign PDFs and 
 
 SIGN & EDIT DOCUMENTS
 
-📄
-
-Drop your PDF document here or click to upload
-
 Compatible with PDF files up to 10MB
 
 Page 1 of 1

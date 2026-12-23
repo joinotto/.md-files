@@ -6,10 +6,6 @@ Built for Jamaican freelancers. Otto AI helps Jamaican creators sign PDFs and ma
 
 Edit & Sign
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

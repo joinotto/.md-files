@@ -6,10 +6,6 @@ Built for Fijian freelancers. Otto AI helps Fijian creators sign PDFs and manage
 
 SIGN & EDIInsert Text
 
-📄
-
-Drop your PDF file here or click to browse
-
 Compatible with PDFs up to 10MB
 
 Page 1

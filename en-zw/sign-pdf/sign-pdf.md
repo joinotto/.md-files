@@ -6,10 +6,6 @@ Trusted by Zimbabwean freelancers. Otto AI helps Zimbabwean creators sign PDFs a
 
 SIGN & MODIFY
 
-📄
-
-Drop your PDF file here or click to browse
-
 Effortlessly handle PDF files up to 10MB
 
 Page 1 of 1

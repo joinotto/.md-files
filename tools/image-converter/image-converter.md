@@ -4,12 +4,6 @@
 
 Convert any image between JPG, PNG, WebP, AVIF, SVG, ICO, GIF, BMP, TIFF instantly in your browser. 100% private, zero upload required.
 
-🖼️
-
-Drop your image here
-
-or click to browse from your device
-
 Preview
 
 Target Format

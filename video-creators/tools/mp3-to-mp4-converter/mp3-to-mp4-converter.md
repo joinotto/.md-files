@@ -6,15 +6,7 @@ Turn your audio into shareable video content. Add images, waveforms, or colors. 
 
 **🔒 Your files are processed securely and not stored permanently.** No watermark. No sign-up required. Files are automatically deleted after processing.
 
-🎵
-
-Drop your MP3 file here
-
-or click to browse (Max 100MB)
-
 ### Video Settings
-
-Converting...
 
 -
 

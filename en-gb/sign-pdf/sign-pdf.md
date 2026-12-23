@@ -6,10 +6,6 @@ Built for UK freelancers. Otto AI helps British creators sign PDFs, manage contr
 
 ADD SIGNATURE & CUSTOMIZE
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB Easily
 
 Page 1 of 1

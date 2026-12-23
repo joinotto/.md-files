@@ -6,10 +6,6 @@ Trusted by Liberian freelancers. Otto AI helps Liberian creators sign PDFs and m
 
 SIGN & EDIT
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

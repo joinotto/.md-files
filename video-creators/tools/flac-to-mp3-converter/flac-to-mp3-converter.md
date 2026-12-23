@@ -4,12 +4,6 @@
 
 Process lossless audio files securely in your browser with our FLAC to MP3 converter. No downloads, no sign-ups, and zero watermarks. Experience lightning-fast conversion with adjustable quality settings.
 
-🎵
-
-Drop your FLAC file here
-
-or click to browse
-
 ### Conversion Settings
 
 Converting… please wait

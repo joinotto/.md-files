@@ -6,10 +6,6 @@ Designed for Saint Lucian freelancers. Otto AI helps Saint Lucia creators sign P
 
 Create & Modify
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports up to 10MB PDF files
 
 Page 1 of 1

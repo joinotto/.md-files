@@ -4,10 +4,6 @@
 
 Process your images securely in your browser with our Instagram Grid Maker. No downloads, no sign-ups, and zero watermarks. Experience lightning-fast splitting for your social media content.
 
-📸
-
-Drop your image here or click below to upload
-
 Supports JPG, PNG, WebP
 
 Columns

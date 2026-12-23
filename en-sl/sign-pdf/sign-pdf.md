@@ -6,10 +6,6 @@ Trusted by Sierra Leonean freelancers. Otto AI helps Sierra Leone creators sign 
 
 DIGITAL SIGNATURES
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

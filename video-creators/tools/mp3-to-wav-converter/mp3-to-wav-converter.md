@@ -4,15 +4,7 @@
 
 Process MP3 audio files securely in your browser with our MP3 to WAV converter. No downloads, no sign-ups, and zero watermarks.
 
-🎵
-
-Drop your MP3 file here
-
-or click to browse (max 50MB)
-
 ### Conversion Settings
-
-Converting...
 
 -
 

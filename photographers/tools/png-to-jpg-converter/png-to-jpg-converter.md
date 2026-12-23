@@ -4,16 +4,6 @@
 
 Convert PNG images to JPG format securely in your browser. Reduce file size while maintaining quality. No downloads, no sign-ups, and zero watermarks. Experience lightning-fast conversion.
 
-🖼️
-
-Drop your PNG files here
-
-or click to browse (single or multiple files)
-
-### Conversion Settings
-
-Converting...
-
 ## Convert images in 3 simple steps
 
 No complicated software required. Our PNG to JPG converter has your optimized JPG ready for sharing in seconds.

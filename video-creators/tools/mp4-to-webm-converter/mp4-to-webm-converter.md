@@ -4,15 +4,7 @@
 
 Quickly convert your MP4 videos to WebM format with our free online tool. Easy, secure, and no software needed. Try Otto's MP4 to WebM converter today!
 
-📁
-
-Drop your MP4 file here
-
-or click to browse
-
 ### Conversion Settings
-
-Processing...
 
 -
 

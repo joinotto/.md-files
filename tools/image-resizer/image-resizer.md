@@ -4,12 +4,6 @@
 
 Resize any image to exact dimensions instantly — right in your browser. Supports JPG, PNG, WebP, GIF, AVIF, BMP, SVG & more. Zero upload, 100% private.
 
-🖼️
-
-Drop your image here
-
-or click to browse from your device
-
 JPGPNGWebPGIFAVIFBMPSVGTIFFICO
 
 Preview

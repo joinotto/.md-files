@@ -4,15 +4,7 @@
 
 Easily convert your MP4 files to AVI format. Our tool offers fast processing, ensuring high-quality results without compromising speed.
 
-📁
-
-Drop your MP4 file here
-
-or click to browse
-
 ### Conversion Settings
-
-Processing...
 
 -
 

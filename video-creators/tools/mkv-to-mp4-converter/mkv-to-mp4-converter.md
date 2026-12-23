@@ -6,15 +6,7 @@ Convert MKV to MP4 online for free. Fast, secure, and high-quality MKV to MP4 co
 
 **🔒 Your files are processed securely and automatically deleted after conversion.** No watermark. No sign-up required. Privacy-first approach.
 
-📁
-
-Drop your MKV file here
-
-or click to browse
-
 ### Conversion Settings
-
-Converting...
 
 -
 

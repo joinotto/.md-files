@@ -6,10 +6,6 @@ Designed for Filipino freelancers. Otto AI helps Philippine creators sign PDFs a
 
 SIGN & CUSTOMIZE
 
-📄
-
-Drop your PDF file here or click to browse
-
 Compatible with PDF files up to 10MB
 
 Current Page 1 of 1

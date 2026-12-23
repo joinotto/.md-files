@@ -6,15 +6,7 @@ Process audio files securely in your browser. No downloads, no sign-ups, and abs
 
 **🔒 Your files are processed securely and not stored permanently.** No watermark. No sign-up required. Files are automatically deleted after processing.
 
-📁
-
-Drop your M4A file here
-
-or click to browse
-
 ### Conversion Settings
-
-Converting...
 
 -
 

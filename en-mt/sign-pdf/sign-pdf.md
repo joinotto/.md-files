@@ -7,10 +7,6 @@ Quickly add a digital signature to any PDF document, secure, free, and no sign-u
 
 Sign PDFs Online | Free PDF Signature Tool Malta
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1 Zoom: 100%

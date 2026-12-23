@@ -4,10 +4,6 @@
 
 Perfect for Instagram, YouTube, TikTok, and Facebook. Choose the right aspect ratio, adjust your crop, and export in seconds. No watermarks, no sign-ups.
 
-🎬
-
-Drop your video here
-
 Supports MP4, MOV, WebM (Max 500MB)
 
 Crop & Resize Your Video
@@ -23,8 +19,6 @@ Adjust horizontal crop position
 Adjust vertical crop position
 
 Keep important content within the center safe area
-
-Processing...
 
 -
 

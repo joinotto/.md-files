@@ -6,12 +6,6 @@ Convert MP4 to MP3 online for free. Extract high-quality audio from videos insta
 
 **🔒 Your files are processed securely and not stored permanently.** No watermark. No sign-up required. Files are automatically deleted after processing.
 
-📁
-
-Drop your MP4 file here
-
-or click to browse
-
 ### Conversion Settings
 
 Uploading...

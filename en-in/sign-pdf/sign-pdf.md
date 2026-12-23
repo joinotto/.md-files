@@ -6,10 +6,6 @@ Built for Indian freelancers. Otto AI helps Indian creators sign PDFs, manage co
 
 APPROVEATURE & EDIT
 
-📄
-
-Drop your PDF file here or click to browse
-
 Supports PDF files up to 10MB
 
 Page 1 of 1

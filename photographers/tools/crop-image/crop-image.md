@@ -4,10 +4,6 @@
 
 Crop images online for YouTube, Instagram, Facebook, TikTok, and more. Free image cropper with custom sizes, aspect ratios, and high-quality export. No downloads, no sign-ups, and zero watermarks.
 
-📸
-
-Drop your image here or click to upload
-
 Supports JPG, PNG, WEBP formats • Max 10MB • Drag & drop or paste from clipboard
 
 Zoom: 100%
