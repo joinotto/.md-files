@@ -1672,7 +1672,7 @@ Learn what essential financial reports a small business needs. Master balance sh
 
 Published October 17, 2026
 
-[Creators](https://joinotto.com/blog/fix-brokenthin-youtube-income-faq-pages-otto-icp-all-icps-tools-repos)
+[Creators](https://joinotto.com/blog/bookkeeping-for-youtubers)
 
 ### Bookkeeping for YouTubers: Income Tracking Guide 2026
 
